@@ -1,0 +1,72 @@
+/* Shared navigation styling used by every admin page. */
+body > aside {
+  background: #26170d !important;
+  border-right: 1px solid #3d291c !important;
+  color: #f7efea !important;
+}
+
+body > aside > div:first-child > div:first-child {
+  border-bottom: 1px solid rgb(61 41 28 / 60%);
+}
+
+body > aside nav {
+  gap: 0.75rem;
+}
+
+body > aside nav > div {
+  gap: 0.25rem;
+}
+
+body > aside nav > div > div:first-child {
+  color: rgb(211 196 187 / 60%) !important;
+  font: 600 11px/14px Inter, sans-serif !important;
+  letter-spacing: 0.03em;
+}
+
+body > aside nav a {
+  min-height: 34px;
+  box-sizing: border-box;
+  border-radius: 0.5rem !important;
+  padding: 0.375rem 0.5rem !important;
+  color: rgb(211 196 187 / 80%) !important;
+  font: 400 13px/18px Inter, sans-serif !important;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+body > aside nav a:hover {
+  background: rgb(61 41 28 / 70%) !important;
+  color: #fff !important;
+}
+
+body > aside nav a .material-symbols-outlined {
+  color: inherit !important;
+  font-size: 18px !important;
+}
+
+body > aside nav a.sidebar-link-active,
+body > aside nav a[aria-current="page"] {
+  background: #ffdcc5 !important;
+  color: #2b1707 !important;
+  font-weight: 600 !important;
+  box-shadow: 0 1px 2px rgb(43 23 7 / 14%);
+}
+
+body > aside nav a.sidebar-link-active:hover,
+body > aside nav a[aria-current="page"]:hover {
+  background: #ffdcc5 !important;
+  color: #2b1707 !important;
+}
+
+body > aside nav a.sidebar-link-active .material-symbols-outlined,
+body > aside nav a[aria-current="page"] .material-symbols-outlined {
+  color: #523826 !important;
+}
+
+body > aside .font-title-sm {
+  color: #fff8f5 !important;
+  font: 600 15px/20px Inter, sans-serif !important;
+}
+
+body > aside .font-data-mono {
+  color: rgb(255 220 197 / 80%) !important;
+}

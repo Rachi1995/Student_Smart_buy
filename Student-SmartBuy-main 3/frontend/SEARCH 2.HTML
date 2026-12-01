@@ -1,0 +1,916 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "primary": "#523826",
+          "primary-container": "#6b4f3b",
+          "on-primary": "#ffffff",
+          "on-primary-container": "#ffdcc5",
+          "primary-fixed": "#ffdcc5",
+          "primary-fixed-dim": "#e6bfa6",
+          "on-primary-fixed": "#2b1707",
+          "on-primary-fixed-variant": "#5c412e",
+          "secondary": "#755844",
+          "on-secondary": "#ffffff",
+          "secondary-container": "#ffd8be",
+          "on-secondary-container": "#7a5c48",
+          "tertiary": "#372415",
+          "tertiary-container": "#4f3929",
+          "on-tertiary": "#ffffff",
+          "on-tertiary-container": "#c2a38e",
+          "tertiary-fixed": "#ffdcc5",
+          "tertiary-fixed-dim": "#e1c0aa",
+          "background": "#fff8f5",
+          "on-background": "#1e1b18",
+          "surface": "#fff8f5",
+          "surface-bright": "#fff8f5",
+          "surface-dim": "#e0d9d3",
+          "surface-container-lowest": "#ffffff",
+          "surface-container-low": "#fbf2ed",
+          "surface-container": "#f5ece7",
+          "surface-container-high": "#efe6e2",
+          "surface-container-highest": "#e9e1dc",
+          "on-surface": "#1e1b18",
+          "on-surface-variant": "#4f453e",
+          "outline": "#81756d",
+          "outline-variant": "#d3c4bb",
+          "inverse-surface": "#33302c",
+          "inverse-on-surface": "#f7efea",
+          "inverse-primary": "#e6bfa6",
+          "error": "#ba1a1a",
+          "error-container": "#ffdad6",
+          "on-error": "#ffffff",
+          "on-error-container": "#93000a"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin": "1.5rem",
+          "space-lg": "1.5rem",
+          "gutter": "1.25rem",
+          "space-xs": "0.25rem",
+          "space-xl": "2.25rem",
+          "space-sm": "0.5rem",
+          "space-md": "1rem"
+        },
+        "fontFamily": {
+          "body-md": ["Inter"],
+          "label-sm": ["Inter"],
+          "headline-lg": ["Inter"],
+          "body-sm": ["Inter"],
+          "headline-lg-mobile": ["Inter"],
+          "display-lg": ["Inter"],
+          "headline-md": ["Inter"],
+          "data-mono": ["JetBrains Mono"],
+          "title-sm": ["Inter"],
+          "label-md": ["Inter"]
+        },
+        "fontSize": {
+          "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }],
+          "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }],
+          "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+          "body-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0em", "fontWeight": "400" }],
+          "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+          "data-mono": ["12px", { "lineHeight": "16px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+          "title-sm": ["15px", { "lineHeight": "20px", "letterSpacing": "-0.005em", "fontWeight": "600" }],
+          "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600" }]
+        }
+      }
+    }
+  }
+</script>  <link rel="stylesheet" href="sidebar.css">
+  <script src="js/api.js"></script>
+  <script src="sidebar.js" defer></script>
+</head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-inverse-surface text-inverse-on-surface z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col flex-1 min-h-0"><div class="px-space-md py-space-md flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-primary to-primary-container flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[20px]">school</span></div><div class="flex flex-col"><span class="font-title-sm text-title-sm tracking-tight text-inverse-on-surface font-bold">ScholarSavings</span><span class="font-data-mono text-[10px] text-primary-fixed uppercase tracking-wider font-semibold">Admin Portal v2.4</span></div></div></div><nav class="flex-1 overflow-y-auto px-space-sm py-space-xs space-y-space-md"><div class="space-y-space-xs"><div class="px-space-sm py-1 text-label-sm font-label-sm uppercase tracking-wider text-outline-variant/70">Core</div><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="dashboard" href="Admin_dashboard.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">grid_view</span><span class="font-body-sm text-body-sm">Dashboard</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="students" href="STUDENT.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">group</span><span class="font-body-sm text-body-sm">Students</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="verification" href="VERIFICATION.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">verified_user</span><span class="font-body-sm text-body-sm">Verification</span></div></a></div><div class="space-y-space-xs"><div class="px-space-sm py-1 text-label-sm font-label-sm uppercase tracking-wider text-outline-variant/70">Commerce &amp; AI</div><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="products" href="PRODUCTS.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">shopping_bag</span><span class="font-body-sm text-body-sm">Products</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="student-deals" href="STUDENTDEAL.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">sell</span><span class="font-body-sm text-body-sm">Student Deals</span></div></a><a class="flex items-center px-space-sm py-1.5 rounded bg-outline-variant text-on-surface font-bold transition-all group shadow-sm ring-1 ring-outline-variant/40" data-path="search-analytics" href="SEARCH 2.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px] text-primary">query_stats</span><span class="font-body-sm text-body-sm text-on-surface">Search Analytics</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="ai-monitoring" href="AI_MONITORING.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">memory</span><span class="font-body-sm text-body-sm">AI Monitoring</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="price-tracker" href="PRICE_TRACKING.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">trending_down</span><span class="font-body-sm text-body-sm">Price Tracker</span></div></a></div><div class="space-y-space-xs"><div class="px-space-sm py-1 text-label-sm font-label-sm uppercase tracking-wider text-outline-variant/70">System &amp; Ops</div><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="notifications" href="NOTIFICATION 2.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">notifications</span><span class="font-body-sm text-body-sm">Notifications</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="reports-exports" href="REPORT.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">description</span><span class="font-body-sm text-body-sm">Reports &amp; Exports</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="activity-logs" href="ACTIVITY_LOGS.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">history</span><span class="font-body-sm text-body-sm">Activity Logs</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="settings" href="SETTING.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">settings</span><span class="font-body-sm text-body-sm">Settings</span></div></a></div></nav></div><div class="p-space-sm space-y-space-xs"><div class="p-2.5 rounded-lg bg-surface-container-high/10 flex items-center justify-between"><div class="flex items-center gap-2"><div class="relative"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary font-headline-md text-[13px] font-bold">AD</div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-emerald-600 rounded-full ring-2 ring-inverse-surface"></span></div><div class="flex flex-col"><span class="font-label-md text-label-md text-inverse-on-surface font-semibold leading-tight">Admin</span></div></div><button class="text-outline-variant hover:text-error transition-colors" title="Sign out" type="button"><span class="material-symbols-outlined text-[20px]">logout</span></button></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-margin border-b border-outline-variant/30"><div class="flex items-center gap-space-md"><div class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface-variant"><span class="hover:text-on-surface cursor-pointer">ScholarSavings</span><span class="">/</span><span class="hover:text-on-surface cursor-pointer">Admin</span><span class="">/</span><span class="text-on-surface font-semibold">Module</span></div></div><div class="flex items-center gap-space-md"><div class="relative w-64 lg:w-80"><span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span><input class="w-full h-8 pl-8 pr-4 rounded-lg bg-surface-container-low text-body-sm font-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-primary shadow-none transition-all" placeholder="Search students, deals, telemetry..." type="text"></div><button class="h-8 px-space-md rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-semibold flex items-center gap-1 hover:bg-primary transition-colors shadow-none" type="button"><span class="material-symbols-outlined text-[16px]">add</span>+ New Deal</button><button class="relative p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-surface"></span></button><div class="flex items-center gap-2 pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[18px]">person</span></div></div></div></header><main class="relative w-full pt-16 bg-surface px-margin"><div class="flex flex-col w-full space-y-space-lg pb-12">
+<!-- Top Context Header & Actions -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="space-y-space-xs">
+<div class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface-variant">
+<span class="">ScholarSavings</span>
+<span class="text-outline-variant">/</span>
+<span class="">Admin</span>
+<span class="text-outline-variant">/</span>
+<span class="text-primary font-bold">Search Analytics</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+        Search Analytics &amp; Student Query Intelligence
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+        Analyze student shopping query volume, intent classifications (Exact SKU vs Requirement Search), top academic categories, and catalog resolution performance.
+      </p>
+</div>
+<!-- Controls -->
+<div class="flex items-center gap-space-sm self-start md:self-auto shrink-0">
+<div class="relative">
+<select class="h-10 pl-9 pr-8 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md cursor-pointer focus:outline-none appearance-none shadow-sm" id="dateFilter">
+<option value="30d">Last 30 Days</option>
+<option value="today">Today</option>
+<option value="7d">Last 7 Days</option>
+<option value="month">This Month</option>
+<option value="custom">Custom Range</option>
+</select>
+<span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-outline text-[18px] pointer-events-none">calendar_today</span>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-outline text-[18px] pointer-events-none">arrow_drop_down</span>
+</div>
+<button class="h-10 px-space-md rounded-lg bg-primary text-background font-label-md text-label-md flex items-center gap-space-xs hover:bg-primary-container shadow-sm transition-colors" id="exportCsvBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span class="">Export Search CSV</span>
+</button>
+</div>
+</div>
+<!-- Analytics KPI Cards (4 columns) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Card 1 -->
+<div class="rounded-xl p-space-md bg-surface-container shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Total Searches</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">search</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-display text-display text-primary tracking-tight font-bold">84,291</span>
+</div>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="px-1.5 py-0.5 rounded bg-primary-fixed text-primary font-label-sm text-label-sm font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">trending_up</span>+14.2%
+          </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">vs last period</span>
+</div>
+</div>
+<div class="font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+        Across student portal
+      </div>
+</div>
+<!-- Card 2 -->
+<div class="rounded-xl p-space-md bg-surface-container shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Today's Searches</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-display text-display text-primary tracking-tight font-bold">3,418</span>
+</div>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="px-1.5 py-0.5 rounded bg-primary-fixed text-primary font-label-sm text-label-sm font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">trending_up</span>+8.1%
+          </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">vs yesterday</span>
+</div>
+</div>
+<div class="font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+        Peak activity at 14:00 EST
+      </div>
+</div>
+<!-- Card 3 -->
+<div class="rounded-xl p-space-md bg-surface-container shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">This Week</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">date_range</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-display text-display text-primary tracking-tight font-bold">21,804</span>
+</div>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="px-1.5 py-0.5 rounded bg-primary-fixed text-primary font-label-sm text-label-sm font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">trending_up</span>+12.4%
+          </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">WoW velocity</span>
+</div>
+</div>
+<div class="font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+        Active midterm study surge
+      </div>
+</div>
+<!-- Card 4 -->
+<div class="rounded-xl p-space-md bg-surface-container shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">This Month</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">analytics</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-display text-display text-primary tracking-tight font-bold">84,291</span>
+</div>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-on-surface font-label-sm text-label-sm font-semibold">
+            94.8% resolution rate
+          </span>
+</div>
+</div>
+<div class="font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+        Monthly verified query ledger
+      </div>
+</div>
+</div>
+<!-- Secondary Metric Strip / Quick Intelligence Banner -->
+<div class="rounded-xl p-space-md bg-surface-container-low shadow-sm flex flex-col xl:flex-row items-stretch xl:items-center justify-between gap-space-md">
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md flex-1">
+<!-- Metric Item 1 -->
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">dataset</span>
+</div>
+<div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Avg. Results Yield</div>
+<div class="flex items-center gap-1.5">
+<span class="font-title-md text-title-md font-bold text-on-surface">18.4 items / search</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-primary">Verified</span>
+</div>
+</div>
+</div>
+<!-- Metric Item 2 -->
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">badge</span>
+</div>
+<div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Unique Active Students</div>
+<div class="font-title-md text-title-md font-bold text-on-surface">9,412 students</div>
+</div>
+</div>
+<!-- Metric Item 3 -->
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">search_off</span>
+</div>
+<div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Zero-Result Queries</div>
+<div class="flex items-center gap-1.5">
+<span class="font-title-md text-title-md font-bold text-on-surface">2.1%</span>
+<span class="px-1.5 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm">Gap Alert</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Search Type Split Bar Quick View -->
+<div class="xl:w-80 flex flex-col justify-center space-y-1.5 bg-surface-container p-3 rounded-lg">
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1 text-primary font-bold">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+          Exact SKU (58.4%)
+        </span>
+<span class="flex items-center gap-1 text-secondary font-bold">
+<span class="w-2 h-2 rounded-full bg-primary-fixed"></span>
+          Requirement (41.6%)
+        </span>
+</div>
+<div class="w-full h-2.5 rounded-full bg-surface-container-high overflow-hidden flex">
+<div class="h-full bg-primary transition-all duration-500" style="width: 58.4%;"></div>
+<div class="h-full bg-primary-fixed transition-all duration-500" style="width: 41.6%;"></div>
+</div>
+<div class="flex justify-between font-body-sm text-body-sm text-outline text-[11px]">
+<span class="">49,226 queries</span>
+<span class="">35,065 queries</span>
+</div>
+</div>
+</div>
+<!-- Main Two-Column Analytical Section (2/3 and 1/3) -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-md">
+<!-- Left Column: Volume Chart (2/3) -->
+<div class="lg:col-span-2 rounded-xl p-space-lg bg-surface-container shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Daily Search Activity &amp; Query Volume</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Volume tracking across 30-day term window with student query surges</p>
+</div>
+<!-- Chart Controls -->
+<div class="inline-flex rounded-lg bg-surface-container-high p-1 self-start sm:self-auto">
+<button class="chart-tab px-3 py-1 rounded bg-surface-container font-label-sm text-label-sm text-primary font-bold shadow-sm" data-tab="daily" type="button">Daily Volume</button>
+<button class="chart-tab px-3 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface" data-tab="weekly" type="button">Weekly Aggregation</button>
+<button class="chart-tab px-3 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface" data-tab="conversion" type="button">Query Conversion</button>
+</div>
+</div>
+<!-- High-Fidelity SVG Area Chart -->
+<div class="relative w-full h-72 pt-4">
+<!-- Live Tooltip Element -->
+<div class="absolute hidden z-20 px-3 py-2 rounded-lg bg-inverse-surface text-inverse-on-surface shadow-xl pointer-events-none transform -translate-x-1/2 -translate-y-full transition-all duration-75" id="chartTooltip">
+<div class="font-label-sm text-label-sm text-primary-fixed uppercase font-bold">Oct 24 • Midterm Surge</div>
+<div class="font-title-md text-title-md font-bold mt-0.5">3,418 searches</div>
+<div class="font-body-sm text-[11px] text-inverse-on-surface/80 flex items-center gap-2 mt-1">
+<span class="">2,012 Exact Direct</span>
+<span class="">•</span>
+<span class="">1,406 Requirements</span>
+</div>
+</div>
+<svg class="w-full h-full overflow-visible" preserveAspectRatio="none" viewBox="0 0 760 220">
+<defs>
+<linearGradient id="areaGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#523826" stop-opacity="0.32"></stop>
+<stop offset="60%" stop-color="#6b4f3b" stop-opacity="0.10"></stop>
+<stop offset="100%" stop-color="#fff8f5" stop-opacity="0.00"></stop>
+</linearGradient>
+<linearGradient id="lineStroke" x1="0" x2="1" y1="0" y2="0">
+<stop offset="0%" stop-color="#392312"></stop>
+<stop offset="100%" stop-color="#755844"></stop>
+</linearGradient>
+</defs>
+<!-- Subtle horizontal grid lines -->
+<line stroke="#d3c3bb" stroke-dasharray="3 3" stroke-opacity="0.35" x1="0" x2="760" y1="20" y2="20"></line>
+<line stroke="#d3c3bb" stroke-dasharray="3 3" stroke-opacity="0.35" x1="0" x2="760" y1="70" y2="70"></line>
+<line stroke="#d3c3bb" stroke-dasharray="3 3" stroke-opacity="0.35" x1="0" x2="760" y1="120" y2="120"></line>
+<line stroke="#d3c3bb" stroke-dasharray="3 3" stroke-opacity="0.35" x1="0" x2="760" y1="170" y2="170"></line>
+<line stroke="#d3c3bb" stroke-opacity="0.6" x1="0" x2="760" y1="200" y2="200"></line>
+<!-- Area fill -->
+<polygon fill="url(#areaGradient)" points="
+            0,180
+            28,172 56,165 84,168 112,154 140,140 168,145 196,132 224,118 252,126 280,105
+            308,98 336,112 364,88 392,76 420,84 448,64 476,58 504,72 532,48
+            560,40 588,52 616,34 644,28 672,36 700,24 728,18 760,20
+            760,200 0,200
+          "></polygon>
+<!-- Smooth Area Polyline -->
+<path d="
+            M 0,180
+            Q 28,172 56,165
+            T 112,154
+            T 168,145
+            T 224,118
+            T 280,105
+            T 336,112
+            T 392,76
+            T 448,64
+            T 504,72
+            T 560,40
+            T 616,34
+            T 672,36
+            T 728,18
+            L 760,20
+          " fill="none" stroke="url(#lineStroke)" stroke-linecap="round" stroke-width="3"></path>
+<!-- Interactive Highlight Marker (Oct 24) -->
+<g class="cursor-pointer" id="chartOct24Marker">
+<line stroke="#523826" stroke-dasharray="2 2" stroke-width="1.5" x1="644" x2="644" y1="20" y2="200"></line>
+<circle cx="644" cy="28" fill="#ffdcc5" r="6" stroke="#523826" stroke-width="3"></circle>
+</g>
+<!-- Additional data points -->
+<circle cx="280" cy="105" fill="#523826" r="3"></circle>
+<circle cx="448" cy="64" fill="#523826" r="3"></circle>
+<circle cx="560" cy="40" fill="#523826" r="3"></circle>
+<circle cx="728" cy="18" fill="#523826" r="4"></circle>
+</svg>
+<!-- X-axis Labels -->
+<div class="flex justify-between font-label-sm text-label-sm text-outline mt-2 px-1">
+<span class="">Sep 26</span>
+<span class="">Oct 02</span>
+<span class="">Oct 08</span>
+<span class="">Oct 14</span>
+<span class="">Oct 20</span>
+<span class="text-primary font-bold">Oct 24 (Today)</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between pt-2 text-on-surface-variant font-body-sm text-body-sm gap-2">
+<div class="flex items-center gap-4">
+<span class="flex items-center gap-1.5"><span class="w-3 h-1 rounded bg-primary"></span> Aggregate Queries</span>
+<span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-primary-fixed"></span> Peak Milestones</span>
+</div>
+<span class="text-outline font-label-sm text-label-sm">Query telemetry sync: Just now</span>
+</div>
+</div>
+<!-- Right Column: Popular Categories (1/3) -->
+<div class="rounded-xl p-space-lg bg-surface-container shadow-sm flex flex-col justify-between space-y-space-md">
+<div>
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Popular Categories</h2>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-primary font-bold">Academic Need</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Student demand breakdown across department gear specifications</p>
+</div>
+<!-- Categories Progress List -->
+<div class="space-y-space-md flex-1 flex flex-col justify-around py-1">
+<!-- Item 1 -->
+<div class="space-y-1">
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="font-semibold text-on-surface">Laptops &amp; Portable Computing</span>
+<span class="font-label-md text-label-md text-primary font-bold">32,410 (38.4%)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 38.4%;"></div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="space-y-1">
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="font-semibold text-on-surface">Noise Canceling Audio &amp; Tech</span>
+<span class="font-label-md text-label-md text-primary font-bold">18,920 (22.4%)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 22.4%;"></div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="space-y-1">
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="font-semibold text-on-surface">Tablets &amp; Digital Notetaking</span>
+<span class="font-label-md text-label-md text-primary font-bold">15,620 (18.5%)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 18.5%;"></div>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="space-y-1">
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="font-semibold text-on-surface">Campus Gear &amp; Ergonomics</span>
+<span class="font-label-md text-label-md text-primary font-bold">10,140 (12.0%)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 12.0%;"></div>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="space-y-1">
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="font-semibold text-on-surface">Software, Cloud &amp; Dev Tools</span>
+<span class="font-label-md text-label-md text-primary font-bold">7,201 (8.5%)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 8.5%;"></div>
+</div>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">lightbulb</span>
+<div class="font-body-sm text-body-sm text-on-surface-variant">
+<strong class="text-primary">Faculty syllabus shift:</strong> 34% rise in "GPU-accelerated" laptop queries for STEM courses.
+        </div>
+</div>
+</div>
+</div>
+<!-- Lower Two-Column Section -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-md">
+<!-- Left: Top Popular Student Queries Table (2/3) -->
+<div class="lg:col-span-2 rounded-xl p-space-lg bg-surface-container shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Top Popular Student Queries</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Highest volume search phrases recorded across academic semesters</p>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Ranked by volume</span>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead>
+<tr class="text-outline font-label-sm text-label-sm uppercase bg-surface-container-high/60 rounded">
+<th class="py-2.5 px-3 rounded-l">#</th>
+<th class="py-2.5 px-3">Search Query</th>
+<th class="py-2.5 px-3">Category Tag</th>
+<th class="py-2.5 px-3 text-right">Search Count</th>
+<th class="py-2.5 px-3 text-right">Result Yield</th>
+<th class="py-2.5 px-3 rounded-r text-right">Last Searched</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high/40 text-on-surface">
+<tr class="hover:bg-surface-container-low/70 transition-colors">
+<td class="py-3 px-3 font-bold text-primary">01</td>
+<td class="py-3 px-3 font-semibold flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[16px]">laptop_mac</span>
+                MacBook Air M3 16GB
+              </td>
+<td class="py-3 px-3">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-primary">Laptops</span>
+</td>
+<td class="py-3 px-3 text-right font-bold text-on-surface">6,842</td>
+<td class="py-3 px-3 text-right">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface">24 deals</span>
+</td>
+<td class="py-3 px-3 text-right text-outline text-[11px]">3 mins ago</td>
+</tr>
+<tr class="hover:bg-surface-container-low/70 transition-colors">
+<td class="py-3 px-3 font-bold text-primary">02</td>
+<td class="py-3 px-3 font-semibold flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[16px]">headphones</span>
+                Sony WH-1000XM5 headphones
+              </td>
+<td class="py-3 px-3">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-primary">Audio</span>
+</td>
+<td class="py-3 px-3 text-right font-bold text-on-surface">4,215</td>
+<td class="py-3 px-3 text-right">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface">18 deals</span>
+</td>
+<td class="py-3 px-3 text-right text-outline text-[11px]">11 mins ago</td>
+</tr>
+<tr class="hover:bg-surface-container-low/70 transition-colors">
+<td class="py-3 px-3 font-bold text-primary">03</td>
+<td class="py-3 px-3 font-semibold flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[16px]">tablet</span>
+                iPad Air stylus bundle engineering
+              </td>
+<td class="py-3 px-3">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-primary">Tablets</span>
+</td>
+<td class="py-3 px-3 text-right font-bold text-on-surface">3,980</td>
+<td class="py-3 px-3 text-right">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface">14 deals</span>
+</td>
+<td class="py-3 px-3 text-right text-outline text-[11px]">24 mins ago</td>
+</tr>
+<tr class="hover:bg-surface-container-low/70 transition-colors">
+<td class="py-3 px-3 font-bold text-primary">04</td>
+<td class="py-3 px-3 font-semibold flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-primary text-[16px]">psychology</span>
+                best budget laptop for computer science
+              </td>
+<td class="py-3 px-3">
+<span class="px-2 py-0.5 rounded bg-primary-fixed font-label-sm text-label-sm text-primary font-bold">Requirement</span>
+</td>
+<td class="py-3 px-3 text-right font-bold text-on-surface">3,110</td>
+<td class="py-3 px-3 text-right">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface">32 matches</span>
+</td>
+<td class="py-3 px-3 text-right text-outline text-[11px]">42 mins ago</td>
+</tr>
+<tr class="hover:bg-surface-container-low/70 transition-colors">
+<td class="py-3 px-3 font-bold text-primary">05</td>
+<td class="py-3 px-3 font-semibold flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[16px]">mouse</span>
+                Logitech MX Master 3S discount
+              </td>
+<td class="py-3 px-3">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-primary">Campus Gear</span>
+</td>
+<td class="py-3 px-3 text-right font-bold text-on-surface">2,840</td>
+<td class="py-3 px-3 text-right">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface">9 deals</span>
+</td>
+<td class="py-3 px-3 text-right text-outline text-[11px]">1 hr ago</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm pt-2">
+<span class="">Displaying Top 5 of 12,480 recorded query patterns</span>
+<button class="text-primary font-semibold hover:underline flex items-center gap-1" type="button">
+          View All Keywords <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Right: Search Intent & Type Breakdown (1/3) -->
+<div class="rounded-xl p-space-lg bg-surface-container shadow-sm flex flex-col justify-between space-y-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Search Intent &amp; Type</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cognitive query distribution &amp; conversion dynamics</p>
+</div>
+<!-- Donut Visualization SVG -->
+<div class="flex flex-col items-center justify-center my-2">
+<div class="relative w-44 h-44 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90" viewBox="0 0 100 100">
+<!-- Background circle track -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#eee7e1" stroke-width="12"></circle>
+<!-- Exact Product (58.4% -> circumference is 238.76, 58.4% = 139.43) -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#523826" stroke-dasharray="139.43 238.76" stroke-linecap="round" stroke-width="12"></circle>
+<!-- Requirement-Based (41.6% -> stroke-dashoffset = -139.43, stroke-dasharray = 99.33 238.76) -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#ffdcc5" stroke-dasharray="99.33 238.76" stroke-dashoffset="-139.43" stroke-linecap="round" stroke-width="12"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="font-display text-headline-md text-primary font-bold leading-none">84.2K</span>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Searches</span>
+</div>
+</div>
+</div>
+<!-- Intent Comparison Blocks -->
+<div class="space-y-space-sm">
+<!-- Exact Direct SKU -->
+<div class="p-3 rounded-lg bg-surface-container-low flex flex-col space-y-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+              Exact SKU Queries (58.4%)
+            </span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface">4.8% CVR</span>
+</div>
+<p class="font-body-sm text-[11px] text-on-surface-variant">
+            Targeted product lookups (e.g. "Dell XPS 13", "AirPods Pro 2")
+          </p>
+</div>
+<!-- Requirement Based -->
+<div class="p-3 rounded-lg bg-surface-container-low flex flex-col space-y-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-secondary font-bold flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-fixed"></span>
+              Requirement Queries (41.6%)
+            </span>
+<span class="px-2 py-0.5 rounded bg-primary-fixed font-label-sm text-label-sm text-primary font-bold">6.2% CVR</span>
+</div>
+<p class="font-body-sm text-[11px] text-on-surface-variant">
+            Natural language / academic constraints (e.g. "laptop for biology with 16hr battery")
+          </p>
+</div>
+</div>
+<div class="rounded-lg p-2.5 bg-surface-container-high text-on-surface font-body-sm text-[12px] flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span class="">Requirement searches yield <strong>+29% higher click-through</strong> on curated deals.</span>
+</div>
+</div>
+</div>
+<!-- Bottom Full-Width Section: Recent Live Search Activity Stream -->
+<div class="rounded-xl p-space-lg bg-surface-container shadow-sm flex flex-col space-y-space-md">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Recent Live Search Activity Stream</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Real-time incoming student queries, academic affiliation, and catalog resolution</p>
+</div>
+<!-- Table Filter and Search Input -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<div class="inline-flex rounded-lg bg-surface-container-high p-1">
+<button class="live-filter-btn px-2.5 py-1 rounded bg-surface-container font-label-sm text-label-sm text-primary font-bold shadow-sm" data-filter="all" type="button">All Types</button>
+<button class="live-filter-btn px-2.5 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface" data-filter="exact" type="button">Exact Only</button>
+<button class="live-filter-btn px-2.5 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface" data-filter="req" type="button">Requirement Only</button>
+</div>
+<div class="relative w-56 sm:w-64">
+<span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-outline text-[16px]">filter_list</span>
+<input class="w-full h-8 pl-8 pr-3 rounded-lg bg-surface-container-low text-body-sm font-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest shadow-none transition-all" id="queryTableSearch" placeholder="Filter student query..." type="text">
+</div>
+</div>
+</div>
+<!-- Live Stream Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-sm text-body-sm" id="streamTable">
+<thead>
+<tr class="text-outline font-label-sm text-label-sm uppercase bg-surface-container-high/60 rounded">
+<th class="py-2.5 px-3 rounded-l">Timestamp</th>
+<th class="py-2.5 px-3">Student Affiliation</th>
+<th class="py-2.5 px-3">Search Query</th>
+<th class="py-2.5 px-3">Intent Type</th>
+<th class="py-2.5 px-3 text-center">Results Returned</th>
+<th class="py-2.5 px-3 rounded-r text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high/40 text-on-surface" id="streamTableBody">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/70 transition-colors" data-intent="exact">
+<td class="py-3 px-3 text-outline text-[11px] whitespace-nowrap">14:42:19 EST</td>
+<td class="py-3 px-3 font-semibold text-primary">Marcus V. (NYU)</td>
+<td class="py-3 px-3 font-medium">Lenovo ThinkPad X1 Carbon Gen 12</td>
+<td class="py-3 px-3">
+<span class="px-2 py-0.5 rounded bg-primary-fixed text-primary font-label-sm text-label-sm font-bold">Exact Product</span>
+</td>
+<td class="py-3 px-3 text-center">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm font-bold text-on-surface">19 items</span>
+</td>
+<td class="py-3 px-3 text-right">
+<button class="px-2 py-1 rounded text-primary hover:bg-surface-container-high font-label-sm text-label-sm inline-flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span> Inspect
+              </button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/70 transition-colors" data-intent="req">
+<td class="py-3 px-3 text-outline text-[11px] whitespace-nowrap">14:41:04 EST</td>
+<td class="py-3 px-3 font-semibold text-primary">Priya P. (Stanford)</td>
+<td class="py-3 px-3 font-medium text-primary">best lightweight laptop for machine learning with 32gb ram</td>
+<td class="py-3 px-3">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm font-bold">Requirement Search</span>
+</td>
+<td class="py-3 px-3 text-center">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm font-bold text-on-surface">28 items</span>
+</td>
+<td class="py-3 px-3 text-right">
+<button class="px-2 py-1 rounded text-primary hover:bg-surface-container-high font-label-sm text-label-sm inline-flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span> Inspect
+              </button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/70 transition-colors" data-intent="exact">
+<td class="py-3 px-3 text-outline text-[11px] whitespace-nowrap">14:39:50 EST</td>
+<td class="py-3 px-3 font-semibold text-primary">David K. (UT Austin)</td>
+<td class="py-3 px-3 font-medium">Bose QuietComfort Ultra Earbuds</td>
+<td class="py-3 px-3">
+<span class="px-2 py-0.5 rounded bg-primary-fixed text-primary font-label-sm text-label-sm font-bold">Exact Product</span>
+</td>
+<td class="py-3 px-3 text-center">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm font-bold text-on-surface">12 items</span>
+</td>
+<td class="py-3 px-3 text-right">
+<button class="px-2 py-1 rounded text-primary hover:bg-surface-container-high font-label-sm text-label-sm inline-flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span> Inspect
+              </button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/70 transition-colors" data-intent="exact">
+<td class="py-3 px-3 text-outline text-[11px] whitespace-nowrap">14:38:12 EST</td>
+<td class="py-3 px-3 font-semibold text-on-surface-variant">Anonymous Student</td>
+<td class="py-3 px-3 font-medium">Kindle Paperwhite 16GB student discount</td>
+<td class="py-3 px-3">
+<span class="px-2 py-0.5 rounded bg-primary-fixed text-primary font-label-sm text-label-sm font-bold">Exact Product</span>
+</td>
+<td class="py-3 px-3 text-center">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm font-bold text-on-surface">6 items</span>
+</td>
+<td class="py-3 px-3 text-right">
+<button class="px-2 py-1 rounded text-primary hover:bg-surface-container-high font-label-sm text-label-sm inline-flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span> Inspect
+              </button>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-low/70 transition-colors" data-intent="req">
+<td class="py-3 px-3 text-outline text-[11px] whitespace-nowrap">14:35:45 EST</td>
+<td class="py-3 px-3 font-semibold text-primary">Elena R. (Columbia)</td>
+<td class="py-3 px-3 font-medium text-primary">silent ergonomic keyboard for dorm study late night</td>
+<td class="py-3 px-3">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm font-bold">Requirement Search</span>
+</td>
+<td class="py-3 px-3 text-center">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm font-bold text-on-surface">14 items</span>
+</td>
+<td class="py-3 px-3 text-right">
+<button class="px-2 py-1 rounded text-primary hover:bg-surface-container-high font-label-sm text-label-sm inline-flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span> Inspect
+              </button>
+</td>
+</tr>
+<!-- Row 6 -->
+<tr class="hover:bg-surface-container-low/70 transition-colors" data-intent="req">
+<td class="py-3 px-3 text-outline text-[11px] whitespace-nowrap">14:32:01 EST</td>
+<td class="py-3 px-3 font-semibold text-primary">Liam S. (Georgia Tech)</td>
+<td class="py-3 px-3 font-medium text-primary">engineering calculator certified for FE exam 2024</td>
+<td class="py-3 px-3">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm font-bold">Requirement Search</span>
+</td>
+<td class="py-3 px-3 text-center">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm font-bold text-on-surface">8 items</span>
+</td>
+<td class="py-3 px-3 text-right">
+<button class="px-2 py-1 rounded text-primary hover:bg-surface-container-high font-label-sm text-label-sm inline-flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span> Inspect
+              </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Empty State Container (Fallback notice) -->
+<div class="hidden py-12 flex flex-col items-center justify-center text-center space-y-space-sm bg-surface-container-low rounded-xl" id="emptySearchState">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[24px]">search_off</span>
+</div>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold">No search analytics available</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">
+        No search query telemetry recorded for the selected filtering parameters or student affiliation scope.
+      </p>
+<button class="px-space-md py-1.5 rounded-lg bg-primary text-background font-label-md text-label-md hover:bg-primary-container transition-colors" id="resetTableBtn" type="button">
+        Reset Query Filter
+      </button>
+</div>
+<!-- Pagination Footer -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pt-2">
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+        Showing <strong class="text-on-surface font-semibold">1-10</strong> of <strong class="text-on-surface font-semibold">84,291</strong> search events
+      </span>
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded flex items-center justify-center text-outline hover:bg-surface-container-high transition-colors" title="Previous Page" type="button">
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded bg-primary text-background font-label-sm text-label-sm font-bold" type="button">1</button>
+<button class="w-8 h-8 rounded text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm" type="button">2</button>
+<button class="w-8 h-8 rounded text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm" type="button">3</button>
+<span class="px-1 text-outline">...</span>
+<button class="w-8 h-8 rounded text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm" type="button">8,430</button>
+<button class="w-8 h-8 rounded flex items-center justify-center text-outline hover:bg-surface-container-high transition-colors" title="Next Page" type="button">
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    // 1. Chart Tooltip Micro-interaction
+    const marker = document.getElementById('chartOct24Marker');
+    const tooltip = document.getElementById('chartTooltip');
+
+    if (marker && tooltip) {
+      marker.addEventListener('mouseenter', (e) => {
+        tooltip.classList.remove('hidden');
+        tooltip.style.left = '644px';
+        tooltip.style.top = '24px';
+      });
+      marker.addEventListener('mouseleave', () => {
+        tooltip.classList.add('hidden');
+      });
+    }
+
+    // 2. Chart Tabs toggle
+    const chartTabs = document.querySelectorAll('.chart-tab');
+    chartTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        chartTabs.forEach(t => {
+          t.className = 'chart-tab px-3 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface';
+        });
+        tab.className = 'chart-tab px-3 py-1 rounded bg-surface-container font-label-sm text-label-sm text-primary font-bold shadow-sm';
+      });
+    });
+
+    // 3. Live Stream Table Filter (All Types / Exact / Requirement)
+    const filterButtons = document.querySelectorAll('.live-filter-btn');
+    const searchInput = document.getElementById('queryTableSearch');
+    const tableBody = document.getElementById('streamTableBody');
+    const rows = tableBody ? tableBody.querySelectorAll('tr') : [];
+    const emptyState = document.getElementById('emptySearchState');
+    const resetTableBtn = document.getElementById('resetTableBtn');
+
+    let currentFilter = 'all';
+
+    function applyFilters() {
+      const query = (searchInput ? searchInput.value : '').toLowerCase().trim();
+      let visibleCount = 0;
+
+      rows.forEach(row => {
+        const intent = row.getAttribute('data-intent');
+        const text = row.textContent.toLowerCase();
+        const matchesIntent = (currentFilter === 'all') ||
+                              (currentFilter === 'exact' && intent === 'exact') ||
+                              (currentFilter === 'req' && intent === 'req');
+        const matchesSearch = !query || text.includes(query);
+
+        if (matchesIntent && matchesSearch) {
+          row.style.display = '';
+          visibleCount++;
+        } else {
+          row.style.display = 'none';
+        }
+      });
+
+      if (emptyState && tableBody) {
+        if (visibleCount === 0) {
+          emptyState.classList.remove('hidden');
+          tableBody.parentElement.classList.add('hidden');
+        } else {
+          emptyState.classList.add('hidden');
+          tableBody.parentElement.classList.remove('hidden');
+        }
+      }
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.className = 'live-filter-btn px-2.5 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface';
+        });
+        btn.className = 'live-filter-btn px-2.5 py-1 rounded bg-surface-container font-label-sm text-label-sm text-primary font-bold shadow-sm';
+        currentFilter = btn.getAttribute('data-filter') || 'all';
+        applyFilters();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', applyFilters);
+    }
+
+    if (resetTableBtn) {
+      resetTableBtn.addEventListener('click', () => {
+        if (searchInput) searchInput.value = '';
+        currentFilter = 'all';
+        filterButtons.forEach((b, idx) => {
+          if (idx === 0) {
+            b.className = 'live-filter-btn px-2.5 py-1 rounded bg-surface-container font-label-sm text-label-sm text-primary font-bold shadow-sm';
+          } else {
+            b.className = 'live-filter-btn px-2.5 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface';
+          }
+        });
+        applyFilters();
+      });
+    }
+
+    // 4. Export CSV handler simulation
+    const exportBtn = document.getElementById('exportCsvBtn');
+    if (exportBtn) {
+      exportBtn.addEventListener('click', () => {
+        const originalText = exportBtn.innerHTML;
+        exportBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span> Generating...';
+        setTimeout(() => {
+          exportBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">check</span> Downloaded';
+          setTimeout(() => {
+            exportBtn.innerHTML = originalText;
+          }, 1800);
+        }, 900);
+      });
+    }
+  })();
+</script></main></div>
+
+</body></html>

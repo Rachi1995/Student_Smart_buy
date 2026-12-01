@@ -1,0 +1,1074 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "primary": "#523826",
+          "primary-container": "#6b4f3b",
+          "on-primary": "#ffffff",
+          "on-primary-container": "#ffdcc5",
+          "primary-fixed": "#ffdcc5",
+          "primary-fixed-dim": "#e6bfa6",
+          "on-primary-fixed": "#2b1707",
+          "on-primary-fixed-variant": "#5c412e",
+          "secondary": "#755844",
+          "on-secondary": "#ffffff",
+          "secondary-container": "#ffd8be",
+          "on-secondary-container": "#7a5c48",
+          "tertiary": "#372415",
+          "tertiary-container": "#4f3929",
+          "on-tertiary": "#ffffff",
+          "on-tertiary-container": "#c2a38e",
+          "tertiary-fixed": "#ffdcc5",
+          "tertiary-fixed-dim": "#e1c0aa",
+          "background": "#fff8f5",
+          "on-background": "#1e1b18",
+          "surface": "#fff8f5",
+          "surface-bright": "#fff8f5",
+          "surface-dim": "#e0d9d3",
+          "surface-container-lowest": "#ffffff",
+          "surface-container-low": "#fbf2ed",
+          "surface-container": "#f5ece7",
+          "surface-container-high": "#efe6e2",
+          "surface-container-highest": "#e9e1dc",
+          "on-surface": "#1e1b18",
+          "on-surface-variant": "#4f453e",
+          "outline": "#81756d",
+          "outline-variant": "#d3c4bb",
+          "inverse-surface": "#33302c",
+          "inverse-on-surface": "#f7efea",
+          "inverse-primary": "#e6bfa6",
+          "error": "#ba1a1a",
+          "error-container": "#ffdad6",
+          "on-error": "#ffffff",
+          "on-error-container": "#93000a"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin": "1.5rem",
+          "space-lg": "1.5rem",
+          "gutter": "1.25rem",
+          "space-xs": "0.25rem",
+          "space-xl": "2.25rem",
+          "space-sm": "0.5rem",
+          "space-md": "1rem"
+        },
+        "fontFamily": {
+          "body-md": ["Inter"],
+          "label-sm": ["Inter"],
+          "headline-lg": ["Inter"],
+          "body-sm": ["Inter"],
+          "headline-lg-mobile": ["Inter"],
+          "display-lg": ["Inter"],
+          "headline-md": ["Inter"],
+          "data-mono": ["JetBrains Mono"],
+          "title-sm": ["Inter"],
+          "label-md": ["Inter"]
+        },
+        "fontSize": {
+          "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }],
+          "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }],
+          "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+          "body-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0em", "fontWeight": "400" }],
+          "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+          "data-mono": ["12px", { "lineHeight": "16px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+          "title-sm": ["15px", { "lineHeight": "20px", "letterSpacing": "-0.005em", "fontWeight": "600" }],
+          "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600" }]
+        }
+      }
+    }
+  }
+</script>  <link rel="stylesheet" href="sidebar.css">
+  <script src="js/api.js"></script>
+  <script src="sidebar.js" defer></script>
+</head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-inverse-surface text-inverse-on-surface z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col flex-1 min-h-0"><div class="px-space-md py-space-md flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-primary to-primary-container flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[20px]">school</span></div><div class="flex flex-col"><span class="font-title-sm text-title-sm tracking-tight text-inverse-on-surface font-bold">ScholarSavings</span><span class="font-data-mono text-[10px] text-primary-fixed uppercase tracking-wider font-semibold">Admin Portal v2.4</span></div></div></div><nav class="flex-1 overflow-y-auto px-space-sm py-space-xs space-y-space-md"><div class="space-y-space-xs"><div class="px-space-sm py-1 text-label-sm font-label-sm uppercase tracking-wider text-outline-variant/70">Core</div><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="dashboard" href="Admin_dashboard.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">grid_view</span><span class="font-body-sm text-body-sm">Dashboard</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="students" href="STUDENT.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">group</span><span class="font-body-sm text-body-sm">Students</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="verification" href="VERIFICATION.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">verified_user</span><span class="font-body-sm text-body-sm">Verification</span></div></a></div><div class="space-y-space-xs"><div class="px-space-sm py-1 text-label-sm font-label-sm uppercase tracking-wider text-outline-variant/70">Commerce &amp; AI</div><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="products" href="PRODUCTS.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">shopping_bag</span><span class="font-body-sm text-body-sm">Products</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="student-deals" href="STUDENTDEAL.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">sell</span><span class="font-body-sm text-body-sm">Student Deals</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="search-analytics" href="SEARCH 2.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">query_stats</span><span class="font-body-sm text-body-sm">Search Analytics</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="ai-monitoring" href="AI_MONITORING.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">memory</span><span class="font-body-sm text-body-sm">AI Monitoring</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="price-tracker" href="PRICE_TRACKING.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">trending_down</span><span class="font-body-sm text-body-sm">Price Tracker</span></div></a></div><div class="space-y-space-xs"><div class="px-space-sm py-1 text-label-sm font-label-sm uppercase tracking-wider text-outline-variant/70">System &amp; Ops</div><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="notifications" href="NOTIFICATION 2.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">notifications</span><span class="font-body-sm text-body-sm">Notifications</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="reports-exports" href="REPORT.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">description</span><span class="font-body-sm text-body-sm">Reports &amp; Exports</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="activity-logs" href="ACTIVITY_LOGS.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">history</span><span class="font-body-sm text-body-sm">Activity Logs</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg bg-primary-fixed text-primary font-semibold transition-all group" data-path="settings" href="SETTING.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">settings</span><span class="font-body-sm text-body-sm font-semibold">Settings</span></div></a></div></nav></div><div class="p-space-sm space-y-space-xs"><div class="p-2.5 rounded-lg bg-surface-container-high/10 flex items-center justify-between"><div class="flex items-center gap-2"><div class="relative"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary font-headline-md text-[13px] font-bold">AD</div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-emerald-600 rounded-full ring-2 ring-inverse-surface"></span></div><div class="flex flex-col"><span class="font-label-md text-label-md text-inverse-on-surface font-semibold leading-tight">Admin</span></div></div><button class="text-outline-variant hover:text-error transition-colors" title="Sign out" type="button"><span class="material-symbols-outlined text-[20px]">logout</span></button></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-margin border-b border-outline-variant/30"><div class="flex items-center gap-space-md"><div class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface-variant"><span class="hover:text-on-surface cursor-pointer">ScholarSavings</span><span class="">/</span><span class="hover:text-on-surface cursor-pointer">Admin</span><span class="">/</span><span class="text-on-surface font-semibold">Module</span></div></div><div class="flex items-center gap-space-md"><div class="relative w-64 lg:w-80"><span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span><input class="w-full h-8 pl-8 pr-4 rounded-lg bg-surface-container-low text-body-sm font-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-primary shadow-none transition-all" placeholder="Search students, deals, telemetry..." type="text"></div><button class="h-8 px-space-md rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-semibold flex items-center gap-1 hover:bg-primary transition-colors shadow-none" type="button"><span class="material-symbols-outlined text-[16px]">add</span>+ New Deal</button><button class="relative p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-surface"></span></button><div class="flex items-center gap-2 pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[18px]">person</span></div></div></div></header><main class="relative w-full pt-16 bg-surface px-margin"><div class="flex flex-col w-full">
+<!-- Toast Notification Alert -->
+<div class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none flex items-center gap-space-sm px-space-md py-space-sm rounded-lg bg-inverse-surface text-inverse-on-surface shadow-xl" id="toastNotification">
+<span class="material-symbols-outlined text-primary-fixed text-[20px]" id="toastIcon">check_circle</span>
+<span class="font-body-sm text-body-sm font-medium" id="toastMessage">Settings successfully saved.</span>
+</div>
+<!-- Main Workspace Header -->
+<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-space-md pb-space-lg">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<span class="">ScholarSavings</span>
+<span class="text-outline-variant">/</span>
+<span class="">Admin Console</span>
+<span class="text-outline-variant">/</span>
+<span class="text-primary font-semibold">Settings &amp; Diagnostics</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Admin Settings &amp; System Health</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+        Manage administrative credentials, security parameters, automated notification channels, and inspect real-time platform service health.
+      </p>
+</div>
+<!-- Quick Actions -->
+<div class="flex items-center gap-space-sm shrink-0">
+<button class="h-9 px-space-md rounded-lg bg-surface-container text-primary font-label-md text-label-md flex items-center gap-space-xs hover:bg-surface-container-high transition-colors shadow-sm" id="quickPingBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">sync</span>
+<span class="">View Health Telemetry</span>
+</button>
+<button class="h-9 px-space-md rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center gap-space-xs hover:bg-surface-dim transition-colors shadow-sm" id="openLogoutModalBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">logout</span>
+<span class="">Logout</span>
+</button>
+</div>
+</div>
+<!-- Settings Segmented Navigation Tabs -->
+<div class="w-full bg-surface-container-low rounded-xl p-1.5 mb-space-lg shadow-sm">
+<div class="grid grid-cols-2 md:grid-cols-5 gap-1" id="settingsTabsContainer">
+<button class="tab-trigger flex items-center justify-center gap-2 py-2.5 px-space-sm rounded-lg font-label-md text-label-md transition-all bg-surface-container-lowest text-primary shadow-sm font-semibold" data-tab="tab-profile">
+<span class="material-symbols-outlined text-[18px]">person</span>
+<span class="">Profile Settings</span>
+</button>
+<button class="tab-trigger flex items-center justify-center gap-2 py-2.5 px-space-sm rounded-lg font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container" data-tab="tab-security">
+<span class="material-symbols-outlined text-[18px]">shield</span>
+<span class="">Security &amp; Auth</span>
+</button>
+<button class="tab-trigger flex items-center justify-center gap-2 py-2.5 px-space-sm rounded-lg font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container" data-tab="tab-notifications">
+<span class="material-symbols-outlined text-[18px]">notifications_active</span>
+<span class="">Notifications</span>
+</button>
+<button class="tab-trigger flex items-center justify-center gap-2 py-2.5 px-space-sm rounded-lg font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container" data-tab="tab-health">
+<span class="material-symbols-outlined text-[18px]">monitor_heart</span>
+<span class="">System Diagnostics</span>
+</button>
+<button class="tab-trigger flex items-center justify-center gap-2 py-2.5 px-space-sm rounded-lg font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container col-span-2 md:col-span-1" data-tab="tab-access">
+<span class="material-symbols-outlined text-[18px]">lock_clock</span>
+<span class="">Access &amp; Danger</span>
+</button>
+</div>
+</div>
+<!-- TAB PANES -->
+<div class="w-full space-y-space-lg pb-12">
+<!-- ========================================================================= -->
+<!-- TAB 1: PROFILE SETTINGS -->
+<!-- ========================================================================= -->
+<div class="tab-pane flex flex-col gap-space-lg" id="tab-profile">
+<!-- Profile Overview Banner -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<div class="lg:col-span-4 bg-surface-container rounded-xl p-space-lg shadow-sm flex flex-col items-center text-center justify-between">
+<div class="flex flex-col items-center w-full">
+<div class="relative mb-space-md">
+<div class="w-24 h-24 rounded-2xl bg-primary-fixed text-primary font-headline-lg text-headline-lg flex items-center justify-center font-bold tracking-tight shadow-sm">
+                AD
+              </div>
+<div class="absolute -bottom-1.5 -right-1.5 w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center ring-4 ring-surface-container">
+<span class="material-symbols-outlined text-[14px]">shield_person</span>
+</div>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold">System Administrator</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">admin@scholarsavings.edu</span>
+<div class="flex flex-wrap items-center justify-center gap-2 mt-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm uppercase tracking-wide font-semibold">
+<span class="material-symbols-outlined text-[14px]">lock</span> Administrator
+              </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">verified</span> FERPA Certified
+              </span>
+</div>
+<div class="w-full bg-surface-container-low rounded-lg p-space-md mt-space-lg text-left">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-1">
+<span class="">FERPA Compliance Scope</span>
+<span class="font-semibold text-primary">Full Access</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Role enforcement locked via system policy. Role modifications require an authorized key ceremony.
+              </p>
+</div>
+</div>
+<div class="w-full pt-space-md mt-space-md flex flex-col gap-2">
+<div class="flex justify-between items-center text-label-sm font-label-sm text-on-surface-variant">
+<span class="">Account Status</span>
+<span class="text-primary font-semibold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span> Active &amp; Verified
+              </span>
+</div>
+<div class="flex justify-between items-center text-label-sm font-label-sm text-on-surface-variant">
+<span class="">Security Clearance</span>
+<span class="font-semibold text-on-surface">Tier-1 Scholastic Root</span>
+</div>
+</div>
+</div>
+<!-- Editable Profile Information Form -->
+<div class="lg:col-span-8 bg-surface-container rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-md">
+<div>
+<h3 class="font-title-md text-title-md text-primary font-bold">Personal &amp; Departmental Data</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Verify details used for internal transaction signing and student discount approvals.</p>
+</div>
+<span class="px-2 py-1 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+                ID: SCH-ADM-0042
+              </span>
+</div>
+<form class="space-y-space-md mt-space-xs" id="profileForm">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium" for="firstName">First Name</label>
+<input class="h-10 px-space-md rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none shadow-none" id="firstName" type="text" value="System">
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium" for="lastName">Last Name</label>
+<input class="h-10 px-space-md rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none shadow-none" id="lastName" type="text" value="Administrator">
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface font-medium" for="emailAddr">Official Academic Email Address</label>
+<span class="text-primary font-label-sm text-label-sm flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> Institutional Domain (.edu)
+                  </span>
+</div>
+<div class="relative">
+<input class="w-full h-10 pl-space-md pr-28 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none shadow-none" id="emailAddr" type="email" value="admin@scholarsavings.edu">
+<span class="absolute right-3 top-1/2 -translate-y-1/2 px-2 py-0.5 rounded bg-primary-fixed text-primary font-label-sm text-label-sm font-semibold">Verified</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium" for="dept">Administrative Department</label>
+<input class="h-10 px-space-md rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none shadow-none" id="dept" type="text" value="Academic Commerce &amp; Deals Operations">
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium" for="phoneMethod">Two-Factor Backup Verification</label>
+<input class="h-10 px-space-md rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none shadow-none" id="phoneMethod" type="text" value="SMS / Authenticator app (+1 ••• ••• 8820)">
+</div>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-low flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">info</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Changes to notification dispatch destinations or academic routing take effect immediately upon saving. Changes are logged to the administrative activity ledger with timestamp SHA-256 signatures.
+                </p>
+</div>
+</form>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-lg mt-space-md">
+<button class="h-10 px-space-md rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-surface-dim transition-colors" id="resetProfileBtn" type="button">
+              Reset Fields
+            </button>
+<button class="h-10 px-space-lg rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container transition-colors shadow-sm flex items-center gap-2" id="saveProfileBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span class="">Save Profile Changes</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- ========================================================================= -->
+<!-- TAB 2: SECURITY & CREDENTIALS -->
+<!-- ========================================================================= -->
+<div class="tab-pane hidden flex flex-col gap-space-lg" id="tab-security">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Left: Password Form -->
+<div class="lg:col-span-7 bg-surface-container rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-md">
+<div>
+<h3 class="font-title-md text-title-md text-primary font-bold">Security &amp; Authentication Credentials</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Rotate administrative keys and configure cryptographic authentication protocols.</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[24px]">key</span>
+</div>
+<!-- Password Policy Advisory -->
+<div class="p-space-md rounded-lg bg-surface-container-low mb-space-md flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">policy</span>
+<div class="flex flex-col text-on-surface-variant">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Institutional Password Requirement</span>
+<span class="font-body-sm text-body-sm">
+                  Must contain at least 12 characters, uppercase &amp; lowercase letters, numeric digits, and special glyphs. Passwords are salted and bcrypt-hashed via the core authentication cluster.
+                </span>
+</div>
+</div>
+<form class="space-y-space-md" id="passwordChangeForm">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium" for="currentPass">Current Master Password</label>
+<div class="relative">
+<input class="w-full h-10 px-space-md pr-10 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none shadow-none" id="currentPass" placeholder="••••••••••••••••" type="password">
+<button class="toggle-pass absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface" data-target="currentPass" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium" for="newPass">New Password</label>
+<div class="relative">
+<input class="w-full h-10 px-space-md pr-10 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none shadow-none" id="newPass" placeholder="Enter new strong password" type="password">
+<button class="toggle-pass absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface" data-target="newPass" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+<!-- Live Password Strength Meter -->
+<div class="space-y-1 pt-1">
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<span class="text-on-surface-variant">Complexity Score</span>
+<span class="font-semibold text-primary" id="strengthText">Strong (96%)</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-300" id="strengthBar" style="width: 85%;"></div>
+</div>
+<div class="flex items-center gap-3 text-label-sm font-label-sm text-outline pt-1">
+<span class="flex items-center gap-0.5 text-primary"><span class="material-symbols-outlined text-[12px]">check</span> 12+ Chars</span>
+<span class="flex items-center gap-0.5 text-primary"><span class="material-symbols-outlined text-[12px]">check</span> Uppercase</span>
+<span class="flex items-center gap-0.5 text-primary"><span class="material-symbols-outlined text-[12px]">check</span> Numbers</span>
+<span class="flex items-center gap-0.5 text-primary"><span class="material-symbols-outlined text-[12px]">check</span> Symbols</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium" for="confirmPass">Confirm New Password</label>
+<div class="relative">
+<input class="w-full h-10 px-space-md pr-10 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none shadow-none" id="confirmPass" placeholder="Confirm new strong password" type="password">
+<button class="toggle-pass absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface" data-target="confirmPass" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+</div>
+</form>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-lg mt-space-md">
+<button class="h-10 px-space-lg rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container transition-colors shadow-sm flex items-center gap-2" id="updatePasswordBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">lock_reset</span>
+<span class="">Update Password</span>
+</button>
+</div>
+</div>
+<!-- Right: Session Security Parameters & Audit Notice -->
+<div class="lg:col-span-5 flex flex-col gap-space-lg">
+<div class="bg-surface-container rounded-xl p-space-lg shadow-sm space-y-space-md">
+<h3 class="font-title-md text-title-md text-primary font-bold">Session Security Policies</h3>
+<div class="p-space-md rounded-lg bg-surface-container-low flex items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Enforce Auto-Timeout</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Invalidate session token after 30 minutes of terminal inactivity</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" id="timeoutToggle" type="checkbox">
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-low flex items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Strict IP Binding</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Revoke JWT if client subnet changes during admin session</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" id="ipBindingToggle" type="checkbox">
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-low flex items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Hardware Key (FIDO2)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">YubiKey physical token registered for root authorization</span>
+</div>
+<span class="px-2 py-1 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold shrink-0">Enforced</span>
+</div>
+</div>
+<!-- Audit Ledger Notice -->
+<div class="bg-surface-container rounded-xl p-space-lg shadow-sm space-y-space-sm">
+<div class="flex items-center gap-space-sm text-primary">
+<span class="material-symbols-outlined text-[20px]">history_edu</span>
+<h4 class="font-label-md text-label-md font-bold uppercase tracking-wider">Security Audit Status</h4>
+</div>
+<div class="space-y-2 text-body-sm font-body-sm text-on-surface-variant">
+<div class="flex justify-between py-1">
+<span class="">Last password rotated:</span>
+<span class="font-semibold text-on-surface">42 days ago (Oct 12)</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="">Active API Token expires:</span>
+<span class="font-semibold text-primary">In 13 hours 45 mins</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="">Current Login IP:</span>
+<span class="font-mono text-label-sm text-on-surface">192.168.1.104 (Campus VPN)</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="">Failed auth attempts:</span>
+<span class="font-semibold text-on-surface">0 incidents (Last 30 days)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ========================================================================= -->
+<!-- TAB 3: NOTIFICATION PREFERENCES -->
+<!-- ========================================================================= -->
+<div class="tab-pane hidden flex flex-col gap-space-lg" id="tab-notifications">
+<div class="bg-surface-container rounded-xl p-space-lg shadow-sm space-y-space-lg">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm pb-space-sm">
+<div>
+<h3 class="font-title-md text-title-md text-primary font-bold">Automated Dispatch &amp; Notification Channels</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Select automated triggers, rate limit warnings, and price drop telemetry dispatches.</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold">Global Status:</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary"></span> SMTP Outbox Ready
+            </span>
+</div>
+</div>
+<!-- Toggle Switch List -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Item 1 -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Verification Notifications</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                  Alert on new student .edu verification requests and SheerID manual review flags.
+                </span>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0 mt-1">
+<input checked="" class="sr-only peer notify-toggle" type="checkbox">
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Item 2 -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">trending_down</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Price Drop Telemetry Alerts</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                  Real-time alerts when automated retail crawlers detect tracked student hardware discounts.
+                </span>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0 mt-1">
+<input checked="" class="sr-only peer notify-toggle" type="checkbox">
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Item 3 -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">sell</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">New Deal Submissions</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                  Instant summary when partner vendors publish new educational software licenses or course perks.
+                </span>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0 mt-1">
+<input checked="" class="sr-only peer notify-toggle" type="checkbox">
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Item 4 -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">timer</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Deal Expiry Notifications</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                  Notices for student promotions expiring within 48 hours to update catalogue entries.
+                </span>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0 mt-1">
+<input checked="" class="sr-only peer notify-toggle" type="checkbox">
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Item 5 -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex items-start justify-between gap-space-md md:col-span-2">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">System Diagnostics &amp; Scraper Error Alerts</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                  High-priority dispatch for target site rate-limiting, database replica replication lag, or Claude/Gemini API quota throttles.
+                </span>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0 mt-1">
+<input checked="" class="sr-only peer notify-toggle" type="checkbox">
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+<!-- Digest Frequency Selector -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Email Digest Frequency</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Aggregate routine administrative telemetry into consolidated briefings</span>
+</div>
+<div class="w-full md:w-64">
+<select class="w-full h-10 px-space-md rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md focus:outline-none shadow-none cursor-pointer" id="digestFrequency">
+<option value="realtime">Instant Real-time Dispatch</option>
+<option selected="" value="daily">Daily Digest (07:00 UTC)</option>
+<option value="weekly">Weekly Academic Summary (Mondays)</option>
+</select>
+</div>
+</div>
+<!-- Save Button -->
+<div class="flex items-center justify-end gap-space-sm pt-space-sm">
+<button class="h-10 px-space-lg rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container transition-colors shadow-sm flex items-center gap-2" id="saveNotificationsBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">done_all</span>
+<span class="">Save Notification Preferences</span>
+</button>
+</div>
+</div>
+</div>
+<!-- ========================================================================= -->
+<!-- TAB 4: SYSTEM HEALTH & DIAGNOSTICS (GET /api/admin/health) -->
+<!-- ========================================================================= -->
+<div class="tab-pane hidden flex flex-col gap-space-lg" id="tab-health">
+<!-- Diagnostic Action Bar -->
+<div class="bg-surface-container rounded-xl p-space-lg shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[26px]">vital_signs</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h3 class="font-headline-md text-headline-md text-primary font-bold">Real-time Service Health</h3>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">99.98% SLA</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Endpoint: <code class="font-mono text-label-sm text-primary">GET /api/admin/health</code> • Polling frequency: 30s</p>
+</div>
+</div>
+<button class="h-10 px-space-lg rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container transition-colors shadow-sm flex items-center justify-center gap-2 shrink-0" id="runDiagnosticPingBtn" type="button">
+<span class="material-symbols-outlined text-[18px] animate-spin-once" id="pingIcon">refresh</span>
+<span class="">Run Live Diagnostic Ping</span>
+</button>
+</div>
+<!-- Live Health Cards Grid (6 Services) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md" id="healthCardsGrid">
+<!-- Service 1: Backend API -->
+<div class="bg-surface-container rounded-xl p-space-lg shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">dns</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Backend API Engine</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">FastAPI v0.110.0</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest text-primary font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span> Connected
+            </span>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Response Latency</span>
+<span class="font-mono font-semibold text-primary">14 ms</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 15%;"></div>
+</div>
+<span class="block text-label-sm font-label-sm text-on-surface-variant">4 Uvicorn asynchronous worker nodes active</span>
+</div>
+</div>
+<!-- Service 2: SQLite Database Engine -->
+<div class="bg-surface-container rounded-xl p-space-lg shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">database</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Primary Database</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">SQLite WAL Engine</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest text-primary font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span> Connected
+            </span>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Storage &amp; Integrity</span>
+<span class="font-mono font-semibold text-on-surface">PRAGMA OK</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 48%;"></div>
+</div>
+<span class="block text-label-sm font-label-sm text-on-surface-variant">4,829 student records • WAL Mode Active (0 lag)</span>
+</div>
+</div>
+<!-- Service 3: Auth & Security Engine -->
+<div class="bg-surface-container rounded-xl p-space-lg shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">vpn_key</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Auth Validator</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">HMAC-SHA256 JWT</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest text-primary font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Connected
+            </span>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Auth Failure Rate</span>
+<span class="font-mono font-semibold text-primary">0.00%</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 2%;"></div>
+</div>
+<span class="block text-label-sm font-label-sm text-on-surface-variant">0 unauthorized rejects in past 60 min</span>
+</div>
+</div>
+<!-- Service 4: Search API & Catalog Indexer -->
+<div class="bg-surface-container rounded-xl p-space-lg shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">manage_search</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Search Indexer</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">Full-Text In-Memory</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest text-primary font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span> Connected
+            </span>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Avg Query Latency</span>
+<span class="font-mono font-semibold text-on-surface">18.4 ms</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 22%;"></div>
+</div>
+<span class="block text-label-sm font-label-sm text-on-surface-variant">1,420 catalog tokens indexed • 100% cache hit</span>
+</div>
+</div>
+<!-- Service 5: AI Categorization Service (Warning State) -->
+<div class="bg-surface-container rounded-xl p-space-lg shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">neurology</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">AI Assistant Engine</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">Claude / Gemini Pro</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Quota 82%
+            </span>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Monthly API Cap</span>
+<span class="font-mono font-semibold text-secondary">820k / 1.0M tokens</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 82%;"></div>
+</div>
+<span class="block text-label-sm font-label-sm text-on-surface-variant">Fallback rule-based categorization operational</span>
+</div>
+</div>
+<!-- Service 6: Notification Dispatcher Worker -->
+<div class="bg-surface-container rounded-xl p-space-lg shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">forward_to_inbox</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Notification Worker</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">STK-OUTBOX-V2</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest text-primary font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span> Connected
+            </span>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Queue Backlog</span>
+<span class="font-mono font-semibold text-primary">42 Pending</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 8%;"></div>
+</div>
+<span class="block text-label-sm font-label-sm text-on-surface-variant">Delivery rate: ~12 emails/sec • SMTP TLS OK</span>
+</div>
+</div>
+</div>
+<!-- Service Telemetry Table -->
+<div class="bg-surface-container rounded-xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-title-md text-title-md text-primary font-bold">Telemetry Service Inventory</h3>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Last ping verified 3 seconds ago</span>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead class="text-label-sm font-label-sm text-on-surface-variant uppercase bg-surface-container-low">
+<tr>
+<th class="py-3 px-space-md rounded-l-lg">Subsystem</th>
+<th class="py-3 px-space-md">Endpoint URI</th>
+<th class="py-3 px-space-md">Round-Trip Latency</th>
+<th class="py-3 px-space-md">Status Flag</th>
+<th class="py-3 px-space-md rounded-r-lg">Last Evaluated</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high text-on-surface">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-space-md font-semibold flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span> Core Application Server
+                </td>
+<td class="py-3.5 px-space-md font-mono text-label-sm text-on-surface-variant">GET /api/admin/health</td>
+<td class="py-3.5 px-space-md font-mono text-primary font-semibold">14.2 ms</td>
+<td class="py-3.5 px-space-md">
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-primary font-label-sm text-label-sm font-bold">200 OK</span>
+</td>
+<td class="py-3.5 px-space-md font-mono text-label-sm text-on-surface-variant">Just now</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-space-md font-semibold flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span> Relational Database Connector
+                </td>
+<td class="py-3.5 px-space-md font-mono text-label-sm text-on-surface-variant">PRAGMA quick_check</td>
+<td class="py-3.5 px-space-md font-mono text-primary font-semibold">4.8 ms</td>
+<td class="py-3.5 px-space-md">
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-primary font-label-sm text-label-sm font-bold">200 OK</span>
+</td>
+<td class="py-3.5 px-space-md font-mono text-label-sm text-on-surface-variant">Just now</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-space-md font-semibold flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span> SheerID Integration Gateway
+                </td>
+<td class="py-3.5 px-space-md font-mono text-label-sm text-on-surface-variant">POST /v2/verification/heartbeat</td>
+<td class="py-3.5 px-space-md font-mono text-primary font-semibold">82.1 ms</td>
+<td class="py-3.5 px-space-md">
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-primary font-label-sm text-label-sm font-bold">200 OK</span>
+</td>
+<td class="py-3.5 px-space-md font-mono text-label-sm text-on-surface-variant">1 min ago</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-space-md font-semibold flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Generative AI Model Pipeline
+                </td>
+<td class="py-3.5 px-space-md font-mono text-label-sm text-on-surface-variant">POST /v1/models/claude:estimate</td>
+<td class="py-3.5 px-space-md font-mono text-secondary font-semibold">312.0 ms</td>
+<td class="py-3.5 px-space-md">
+<span class="px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">429 WARN (82% Cap)</span>
+</td>
+<td class="py-3.5 px-space-md font-mono text-label-sm text-on-surface-variant">2 mins ago</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- ========================================================================= -->
+<!-- TAB 5: SESSION & ACCESS CONTROL (DANGER ZONE & LOGOUT) -->
+<!-- ========================================================================= -->
+<div class="tab-pane hidden flex flex-col gap-space-lg" id="tab-access">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-lg">
+<!-- Danger Zone Card -->
+<div class="bg-surface-container-low rounded-xl p-space-lg shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="space-y-space-md">
+<div class="flex items-center gap-space-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[24px]">shield_with_heart</span>
+<div>
+<h3 class="font-title-md text-title-md font-bold text-primary">Administrative Safeguards</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sensitive credential controls &amp; compliance enforcement</span>
+</div>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container space-y-2">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Temporary Administrative Account Deactivation</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Suspends login access for this administrative handle. The account may only be unlocked through physical server access or root console intervention.
+              </p>
+<div class="pt-2">
+<button class="h-9 px-space-md rounded-lg bg-surface-container-highest text-primary font-label-md text-label-md font-semibold hover:bg-surface-dim transition-colors flex items-center gap-1.5" id="deactivateAccountBtn" type="button">
+<span class="material-symbols-outlined text-[16px]">pause_circle</span>
+<span class="">Deactivate Current Admin Account</span>
+</button>
+</div>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container space-y-1.5">
+<div class="flex items-center gap-2 text-primary font-label-sm text-label-sm font-semibold uppercase">
+<span class="material-symbols-outlined text-[16px]">verified</span> Institutional Safety Protocol
+              </div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                System-destructive operations (e.g. <code>DROP TABLES</code> or <code>FLUSH REDIS CACHE</code>) cannot be initiated through the browser UI. Direct terminal SSH sessions with institutional token verification are strictly mandatory.
+              </p>
+</div>
+</div>
+<div class="text-label-sm font-label-sm text-outline pt-space-sm">
+            FERPA &amp; SOC-2 Type II Administrative Compliance Enforced
+          </div>
+</div>
+<!-- Session Termination / Logout Card -->
+<div class="bg-surface-container rounded-xl p-space-lg shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="space-y-space-md">
+<div class="flex items-center gap-space-sm text-on-surface">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">logout</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md font-bold text-primary">Session Termination</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">End authenticated browser session</span>
+</div>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-low space-y-space-xs">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Administrative Token Purge</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Terminating your session immediately removes stored JWT Bearer tokens from <code>localStorage</code>, resets CSRF headers, and sends a revocation request to the auth gateway.
+              </p>
+</div>
+<div class="space-y-2 text-body-sm font-body-sm text-on-surface-variant">
+<div class="flex items-center justify-between">
+<span class="">Active Session Duration:</span>
+<span class="font-mono text-on-surface font-semibold">1 hour 14 minutes</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="">Browser Fingerprint:</span>
+<span class="font-mono text-label-sm text-on-surface">Firefox 125.0 (macOS x86_64)</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md">
+<button class="w-full h-11 px-space-lg rounded-lg bg-primary text-on-primary font-label-md text-label-md font-bold hover:bg-primary-container transition-colors shadow-sm flex items-center justify-center gap-2" id="logoutTriggerBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">exit_to_app</span>
+<span class="">Logout from ScholarSavings Admin Portal</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Logout Confirmation Modal (Level 4 Elevation) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1e1b18]/40 backdrop-blur-sm hidden transition-opacity" id="logoutModal">
+<div class="w-full max-w-md bg-surface-container rounded-2xl p-space-lg shadow-2xl space-y-space-md">
+<div class="flex items-center gap-space-sm text-primary">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">logout</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md font-bold text-primary">Terminate Admin Session?</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Confirm logout from ScholarSavings Admin</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Are you sure you want to log out? Any unsaved edits will be discarded and your active JWT bearer signature will be permanently invalidated.
+      </p>
+<div class="flex items-center justify-end gap-space-sm pt-space-sm">
+<button class="h-10 px-space-md rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-surface-dim transition-colors" id="cancelLogoutBtn" type="button">
+          Cancel
+        </button>
+<button class="h-10 px-space-lg rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container transition-colors shadow-sm flex items-center gap-1.5" id="confirmLogoutBtn" type="button">
+<span class="">Confirm &amp; Logout</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Interactive JavaScript -->
+<script>
+    (function() {
+      // 1. Tab Switching Engine
+      const tabTriggers = document.querySelectorAll('.tab-trigger');
+      const tabPanes = document.querySelectorAll('.tab-pane');
+
+      tabTriggers.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-tab');
+          
+          tabTriggers.forEach(t => {
+            t.classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-sm', 'font-semibold');
+            t.classList.add('text-on-surface-variant');
+          });
+          btn.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm', 'font-semibold');
+          btn.classList.remove('text-on-surface-variant');
+
+          tabPanes.forEach(pane => {
+            if (pane.id === target) {
+              pane.classList.remove('hidden');
+            } else {
+              pane.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // 2. Toast Helper
+      const toast = document.getElementById('toastNotification');
+      const toastMessage = document.getElementById('toastMessage');
+      const toastIcon = document.getElementById('toastIcon');
+
+      function showToast(message, icon = 'check_circle') {
+        if (!toast) return;
+        toastMessage.textContent = message;
+        toastIcon.textContent = icon;
+        toast.classList.remove('translate-y-20', 'opacity-0');
+        toast.classList.add('translate-y-0', 'opacity-100');
+        setTimeout(() => {
+          toast.classList.remove('translate-y-0', 'opacity-100');
+          toast.classList.add('translate-y-20', 'opacity-0');
+        }, 3200);
+      }
+
+      // 3. Password Visibility Toggles
+      document.querySelectorAll('.toggle-pass').forEach(toggleBtn => {
+        toggleBtn.addEventListener('click', () => {
+          const targetId = toggleBtn.getAttribute('data-target');
+          const input = document.getElementById(targetId);
+          const icon = toggleBtn.querySelector('.material-symbols-outlined');
+          if (input.type === 'password') {
+            input.type = 'text';
+            icon.textContent = 'visibility_off';
+          } else {
+            input.type = 'password';
+            icon.textContent = 'visibility';
+          }
+        });
+      });
+
+      // 4. Save Buttons micro-interactions
+      const saveProfileBtn = document.getElementById('saveProfileBtn');
+      if (saveProfileBtn) {
+        saveProfileBtn.addEventListener('click', () => {
+          saveProfileBtn.disabled = true;
+          saveProfileBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">sync</span><span>Saving Profile...</span>';
+          setTimeout(() => {
+            saveProfileBtn.disabled = false;
+            saveProfileBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">save</span><span>Save Profile Changes</span>';
+            showToast('Administrator profile updated successfully.');
+          }, 600);
+        });
+      }
+
+      const updatePasswordBtn = document.getElementById('updatePasswordBtn');
+      if (updatePasswordBtn) {
+        updatePasswordBtn.addEventListener('click', () => {
+          const newP = document.getElementById('newPass').value;
+          const confP = document.getElementById('confirmPass').value;
+          if (newP && newP !== confP) {
+            showToast('New passwords do not match.', 'error');
+            return;
+          }
+          showToast('Master password updated & salted via bcrypt.');
+        });
+      }
+
+      const saveNotificationsBtn = document.getElementById('saveNotificationsBtn');
+      if (saveNotificationsBtn) {
+        saveNotificationsBtn.addEventListener('click', () => {
+          showToast('Notification dispatch channels updated.');
+        });
+      }
+
+      // 5. Diagnostic Ping Trigger
+      const runDiagnosticPingBtn = document.getElementById('runDiagnosticPingBtn');
+      const pingIcon = document.getElementById('pingIcon');
+      const quickPingBtn = document.getElementById('quickPingBtn');
+
+      function runPing() {
+        if (pingIcon) pingIcon.classList.add('animate-spin');
+        showToast('Running GET /api/admin/health live diagnostic...', 'sync');
+        setTimeout(() => {
+          if (pingIcon) pingIcon.classList.remove('animate-spin');
+          showToast('All 6 services operational. API round-trip: 12ms', 'verified');
+        }, 800);
+      }
+
+      if (runDiagnosticPingBtn) runDiagnosticPingBtn.addEventListener('click', runPing);
+      if (quickPingBtn) {
+        quickPingBtn.addEventListener('click', () => {
+          // Switch to tab-health first
+          const healthTabBtn = document.querySelector('[data-tab="tab-health"]');
+          if (healthTabBtn) healthTabBtn.click();
+          runPing();
+        });
+      }
+
+      // 6. Logout Modal Flow
+      const logoutModal = document.getElementById('logoutModal');
+      const openLogoutModalBtn = document.getElementById('openLogoutModalBtn');
+      const logoutTriggerBtn = document.getElementById('logoutTriggerBtn');
+      const cancelLogoutBtn = document.getElementById('cancelLogoutBtn');
+      const confirmLogoutBtn = document.getElementById('confirmLogoutBtn');
+
+      function openModal() {
+        logoutModal.classList.remove('hidden');
+      }
+      function closeModal() {
+        logoutModal.classList.add('hidden');
+      }
+
+      if (openLogoutModalBtn) openLogoutModalBtn.addEventListener('click', openModal);
+      if (logoutTriggerBtn) logoutTriggerBtn.addEventListener('click', openModal);
+      if (cancelLogoutBtn) cancelLogoutBtn.addEventListener('click', closeModal);
+
+      if (confirmLogoutBtn) {
+        confirmLogoutBtn.addEventListener('click', () => {
+          // Clear credentials
+          try {
+            localStorage.removeItem('jwt_token');
+            localStorage.removeItem('user_role');
+            sessionStorage.clear();
+          } catch(e) {}
+          
+          showToast('Session invalidated. Redirecting to login...', 'lock');
+          setTimeout(() => {
+            window.location.href = 'login.html';
+          }, 600);
+        });
+      }
+
+      // 7. Danger Zone action safeguard
+      const deactivateAccountBtn = document.getElementById('deactivateAccountBtn');
+      if (deactivateAccountBtn) {
+        deactivateAccountBtn.addEventListener('click', () => {
+          if (confirm('Deactivating will revoke active session keys and require physical terminal access to reactivate. Proceed with caution?')) {
+            showToast('Account deactivation requested. Terminal key required.', 'warning');
+          }
+        });
+      }
+
+      // 8. Ensure Sidebar highlights 'Settings' in App Shell
+      try {
+        const settingsNavLink = document.querySelector('a[data-path="settings"]');
+        if (settingsNavLink) {
+          settingsNavLink.classList.add('bg-surface-variant/20', 'text-inverse-on-surface', 'font-semibold');
+        }
+      } catch(e) {}
+    })();
+  </script>
+</div></main></div>
+
+</body></html>

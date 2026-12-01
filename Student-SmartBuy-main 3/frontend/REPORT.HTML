@@ -1,0 +1,877 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "primary": "#523826",
+          "primary-container": "#6b4f3b",
+          "on-primary": "#ffffff",
+          "on-primary-container": "#ffdcc5",
+          "primary-fixed": "#ffdcc5",
+          "primary-fixed-dim": "#e6bfa6",
+          "on-primary-fixed": "#2b1707",
+          "on-primary-fixed-variant": "#5c412e",
+          "secondary": "#755844",
+          "on-secondary": "#ffffff",
+          "secondary-container": "#ffd8be",
+          "on-secondary-container": "#7a5c48",
+          "tertiary": "#372415",
+          "tertiary-container": "#4f3929",
+          "on-tertiary": "#ffffff",
+          "on-tertiary-container": "#c2a38e",
+          "tertiary-fixed": "#ffdcc5",
+          "tertiary-fixed-dim": "#e1c0aa",
+          "background": "#fff8f5",
+          "on-background": "#1e1b18",
+          "surface": "#fff8f5",
+          "surface-bright": "#fff8f5",
+          "surface-dim": "#e0d9d3",
+          "surface-container-lowest": "#ffffff",
+          "surface-container-low": "#fbf2ed",
+          "surface-container": "#f5ece7",
+          "surface-container-high": "#efe6e2",
+          "surface-container-highest": "#e9e1dc",
+          "on-surface": "#1e1b18",
+          "on-surface-variant": "#4f453e",
+          "outline": "#81756d",
+          "outline-variant": "#d3c4bb",
+          "inverse-surface": "#33302c",
+          "inverse-on-surface": "#f7efea",
+          "inverse-primary": "#e6bfa6",
+          "error": "#ba1a1a",
+          "error-container": "#ffdad6",
+          "on-error": "#ffffff",
+          "on-error-container": "#93000a"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin": "1.5rem",
+          "space-lg": "1.5rem",
+          "gutter": "1.25rem",
+          "space-xs": "0.25rem",
+          "space-xl": "2.25rem",
+          "space-sm": "0.5rem",
+          "space-md": "1rem"
+        },
+        "fontFamily": {
+          "body-md": ["Inter"],
+          "label-sm": ["Inter"],
+          "headline-lg": ["Inter"],
+          "body-sm": ["Inter"],
+          "headline-lg-mobile": ["Inter"],
+          "display-lg": ["Inter"],
+          "headline-md": ["Inter"],
+          "data-mono": ["JetBrains Mono"],
+          "title-sm": ["Inter"],
+          "label-md": ["Inter"]
+        },
+        "fontSize": {
+          "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }],
+          "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }],
+          "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+          "body-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0em", "fontWeight": "400" }],
+          "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+          "data-mono": ["12px", { "lineHeight": "16px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+          "title-sm": ["15px", { "lineHeight": "20px", "letterSpacing": "-0.005em", "fontWeight": "600" }],
+          "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600" }]
+        }
+      }
+    }
+  }
+</script>  <link rel="stylesheet" href="sidebar.css">
+  <script src="js/api.js"></script>
+  <script src="sidebar.js" defer></script>
+</head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-inverse-surface text-inverse-on-surface z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col flex-1 min-h-0"><div class="px-space-md py-space-md flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-primary to-primary-container flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[20px]">school</span></div><div class="flex flex-col"><span class="font-title-sm text-title-sm tracking-tight text-inverse-on-surface font-bold">ScholarSavings</span><span class="font-data-mono text-[10px] text-primary-fixed uppercase tracking-wider font-semibold">Admin Portal v2.4</span></div></div></div><nav class="flex-1 overflow-y-auto px-space-sm py-space-xs space-y-space-md"><div class="space-y-space-xs"><div class="px-space-sm py-1 text-label-sm font-label-sm uppercase tracking-wider text-outline-variant/70">Core</div><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="dashboard" href="Admin_dashboard.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">grid_view</span><span class="font-body-sm text-body-sm">Dashboard</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="students" href="STUDENT.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">group</span><span class="font-body-sm text-body-sm">Students</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="verification" href="VERIFICATION.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">verified_user</span><span class="font-body-sm text-body-sm">Verification</span></div></a></div><div class="space-y-space-xs"><div class="px-space-sm py-1 text-label-sm font-label-sm uppercase tracking-wider text-outline-variant/70">Commerce &amp; AI</div><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="products" href="PRODUCTS.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">shopping_bag</span><span class="font-body-sm text-body-sm">Products</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="student-deals" href="STUDENTDEAL.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">sell</span><span class="font-body-sm text-body-sm">Student Deals</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="search-analytics" href="SEARCH 2.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">query_stats</span><span class="font-body-sm text-body-sm">Search Analytics</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="ai-monitoring" href="AI_MONITORING.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">memory</span><span class="font-body-sm text-body-sm">AI Monitoring</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="price-tracker" href="PRICE_TRACKING.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">trending_down</span><span class="font-body-sm text-body-sm">Price Tracker</span></div></a></div><div class="space-y-space-xs"><div class="px-space-sm py-1 text-label-sm font-label-sm uppercase tracking-wider text-outline-variant/70">System &amp; Ops</div><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="notifications" href="NOTIFICATION 2.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">notifications</span><span class="font-body-sm text-body-sm">Notifications</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg bg-primary-fixed text-primary font-semibold transition-all group" data-path="reports-exports" href="REPORT.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">description</span><span class="font-body-sm text-body-sm">Reports &amp; Exports</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="activity-logs" href="ACTIVITY_LOGS.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">history</span><span class="font-body-sm text-body-sm">Activity Logs</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="settings" href="SETTING.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">settings</span><span class="font-body-sm text-body-sm">Settings</span></div></a></div></nav></div><div class="p-space-sm space-y-space-xs"><div class="p-2.5 rounded-lg bg-surface-container-high/10 flex items-center justify-between"><div class="flex items-center gap-2"><div class="relative"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary font-headline-md text-[13px] font-bold">AD</div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-emerald-600 rounded-full ring-2 ring-inverse-surface"></span></div><div class="flex flex-col"><span class="font-label-md text-label-md text-inverse-on-surface font-semibold leading-tight">Admin</span></div></div><button class="text-outline-variant hover:text-error transition-colors" title="Sign out" type="button"><span class="material-symbols-outlined text-[20px]">logout</span></button></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-margin border-b border-outline-variant/30"><div class="flex items-center gap-space-md"><div class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface-variant"><span class="hover:text-on-surface cursor-pointer">ScholarSavings</span><span class="">/</span><span class="hover:text-on-surface cursor-pointer">Admin</span><span class="">/</span><span class="text-on-surface font-semibold">Module</span></div></div><div class="flex items-center gap-space-md"><div class="relative w-64 lg:w-80"><span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span><input class="w-full h-8 pl-8 pr-4 rounded-lg bg-surface-container-low text-body-sm font-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-primary shadow-none transition-all" placeholder="Search students, deals, telemetry..." type="text"></div><button class="h-8 px-space-md rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-semibold flex items-center gap-1 hover:bg-primary transition-colors shadow-none" type="button"><span class="material-symbols-outlined text-[16px]">add</span>+ New Deal</button><button class="relative p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-surface"></span></button><div class="flex items-center gap-2 pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[18px]">person</span></div></div></div></header><main class="relative w-full pt-16 bg-surface px-margin"><div class="flex flex-col w-full space-y-space-lg pb-16">
+<!-- Top Bar: Title, Context & Direct Export Actions -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pt-2">
+<div class="space-y-1">
+<div class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface-variant">
+<span class="">ScholarSavings</span>
+<span class="text-outline-variant">/</span>
+<span class="">Admin</span>
+<span class="text-outline-variant">/</span>
+<span class="text-on-surface font-semibold">Reports &amp; Exports</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight">
+        Reports &amp; Intelligence Hub
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+        Generate database-backed analytical audits, compile student verification ledgers, and export certified CSV &amp; PDF summaries under strict FERPA governance.
+      </p>
+</div>
+<!-- Quick Action Buttons -->
+<div class="flex items-center gap-2.5 shrink-0">
+<button class="h-9 px-3.5 rounded-lg bg-surface-container-high text-primary font-label-md text-label-md font-semibold flex items-center gap-2 hover:bg-surface-variant transition-colors shadow-sm" id="btn-open-preview" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+<span class="">Audit Preview</span>
+</button>
+<button class="h-9 px-3.5 rounded-lg bg-surface-container-low text-primary font-label-md text-label-md font-semibold flex items-center gap-2 hover:bg-surface-container transition-colors shadow-sm" onclick="triggerDownload('CSV')" type="button">
+<span class="material-symbols-outlined text-[18px]">download_for_offline</span>
+<span class="">Export CSV</span>
+</button>
+<button class="h-9 px-4 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold flex items-center gap-2 hover:bg-primary-container transition-colors shadow-sm" onclick="triggerDownload('PDF')" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+<span class="">Export Certified PDF</span>
+</button>
+</div>
+</div>
+<!-- Primary Parameter Control Panel -->
+<section class="bg-surface-container-low rounded-xl p-space-md lg:p-space-lg shadow-sm space-y-space-md">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-space-md flex-1">
+<!-- Report Type Selection -->
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Report Family</label>
+<div class="relative">
+<select class="w-full h-10 px-3 pr-8 rounded-lg bg-surface-container text-body-sm font-body-sm text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-primary appearance-none cursor-pointer" id="report-type-selector">
+<option selected="" value="users">User &amp; Registration Report</option>
+<option value="kyc">Student Verification KYC Report</option>
+<option value="intent">Student Search &amp; Intent Report</option>
+<option value="catalog">Catalog &amp; Product Engagement</option>
+<option value="deals">Student Deals &amp; Discount Usage</option>
+<option value="price">Price Tracker &amp; Drop Telemetry</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+</div>
+<!-- Date Range Filter -->
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Audit Period</label>
+<div class="relative">
+<select class="w-full h-10 px-3 pr-8 rounded-lg bg-surface-container text-body-sm font-body-sm text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-primary appearance-none cursor-pointer">
+<option>Today (Realtime Synced)</option>
+<option>Last 7 Days (Oct 18 - Oct 24, 2024)</option>
+<option selected="">Last 30 Days (Oct 01 - Oct 31, 2024)</option>
+<option>Current Academic Quarter (Fall 2024)</option>
+<option>Custom RFC3339 Range...</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[18px]">calendar_today</span>
+</div>
+</div>
+<!-- Granularity Selector -->
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Time Aggregation</label>
+<div class="relative">
+<select class="w-full h-10 px-3 pr-8 rounded-lg bg-surface-container text-body-sm font-body-sm text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-primary appearance-none cursor-pointer">
+<option selected="">Daily Aggregation (24h UTC)</option>
+<option>Hourly Telemetry Slices</option>
+<option>Weekly Cohort Summary</option>
+<option>Monthly Fiscal Ledger</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[18px]">tune</span>
+</div>
+</div>
+</div>
+<!-- Action & Generation Block -->
+<div class="flex items-center gap-3 self-end pt-2 lg:pt-0">
+<button class="h-10 px-5 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold flex items-center gap-2 hover:bg-primary-container transition-colors shadow-sm active:scale-95" id="btn-generate" type="button">
+<span class="material-symbols-outlined text-[18px]" id="refresh-icon">refresh</span>
+<span class="">Generate Report</span>
+</button>
+</div>
+</div>
+<!-- Telemetry & Sync Metadata Bar -->
+<div class="flex flex-wrap items-center justify-between gap-2 pt-2 text-label-sm font-label-sm text-outline">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+          Replica: sqlite_prod_read_01
+        </span>
+<span class="">•</span>
+<span class="">Snapshot Latency: 12ms</span>
+<span class="">•</span>
+<span class="">Synced: 34 seconds ago</span>
+</div>
+<div class="flex items-center gap-3">
+<label class="flex items-center gap-1.5 text-on-surface-variant cursor-pointer select-none">
+<input checked="" class="rounded bg-surface-container text-primary focus:ring-0" id="toggle-ferpa" type="checkbox">
+<span class="">Mask Student PII (.edu hashes only)</span>
+</label>
+<button class="text-secondary hover:underline" id="toggle-empty-state" type="button">Simulate Empty Response</button>
+</div>
+</div>
+</section>
+<!-- KPI Executive Metrics Strip -->
+<section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-space-md">
+<!-- Card 1: Total Enrolled -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-sm space-y-2 relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Total Students Enrolled</span>
+<span class="p-1.5 rounded-md bg-surface-container-high text-primary">
+<span class="material-symbols-outlined text-[18px]">group_add</span>
+</span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">4,829</span>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-[13px]">arrow_upward</span>
+          +8.4%
+        </span>
+</div>
+<div class="flex items-center justify-between pt-1 text-body-sm font-body-sm text-on-surface-variant">
+<span class="">Active in last 30d cohort</span>
+<span class="font-semibold text-on-surface">376 new signups</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden mt-1">
+<div class="bg-primary h-full rounded-full" style="width: 78%;"></div>
+</div>
+</div>
+<!-- Card 2: KYC Verified Students -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-sm space-y-2 relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">KYC Verified Students</span>
+<span class="p-1.5 rounded-md bg-surface-container-high text-primary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">4,512</span>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">
+          93.4% Rate
+        </span>
+</div>
+<div class="flex items-center justify-between pt-1 text-body-sm font-body-sm text-on-surface-variant">
+<span class="">Instant OCR Match Rate</span>
+<span class="font-semibold text-on-surface">91.2% SheerID / ID.me</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden mt-1">
+<div class="bg-primary-container h-full rounded-full" style="width: 93.4%;"></div>
+</div>
+</div>
+<!-- Card 3: Pending KYC Reviews -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-sm space-y-2 relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Pending Verification Queue</span>
+<span class="p-1.5 rounded-md bg-surface-container-high text-primary">
+<span class="material-symbols-outlined text-[18px]">pending_actions</span>
+</span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">215</span>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm font-bold">
+          Avg: 3.8 hrs
+        </span>
+</div>
+<div class="flex items-center justify-between pt-1 text-body-sm font-body-sm text-on-surface-variant">
+<span class="">Requires Registrar check</span>
+<span class="font-semibold text-on-surface">44 urgent (&gt;12h)</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden mt-1">
+<div class="bg-secondary h-full rounded-full" style="width: 24%;"></div>
+</div>
+</div>
+<!-- Card 4: Rejected / Anomalies -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-sm space-y-2 relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Flagged / Rejected</span>
+<span class="p-1.5 rounded-md bg-error-container text-error">
+<span class="material-symbols-outlined text-[18px]">gpp_bad</span>
+</span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">102</span>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-bold">
+          1.8% Anomaly
+        </span>
+</div>
+<div class="flex items-center justify-between pt-1 text-body-sm font-body-sm text-on-surface-variant">
+<span class="">Domain Spoofing &amp; Expired IDs</span>
+<span class="font-semibold text-error">88 hard blocks</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden mt-1">
+<div class="bg-error h-full rounded-full" style="width: 12%;"></div>
+</div>
+</div>
+</section>
+<!-- Empty State Alert Banner (Togglable via demo button) -->
+<div class="hidden bg-surface-container-low rounded-xl p-space-xl text-center space-y-3" id="empty-state-banner">
+<div class="w-12 h-12 rounded-full bg-surface-container mx-auto flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[28px]">search_off</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">No Analytical Records Found</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md mx-auto">
+        No transaction or verification events matched the selected range (Oct 01 - Oct 31, 2024). Adjust query filters or refresh data replica.
+      </p>
+</div>
+<button class="px-4 py-2 bg-primary text-on-primary rounded-lg font-label-md text-label-md font-semibold hover:bg-primary-container" onclick="resetFilters()" type="button">
+      Reset to Last 30 Days
+    </button>
+</div>
+<!-- Main Multi-Segment Report Canvas -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg" id="report-content-canvas">
+<!-- Left Column: Primary Chart & Detailed Ledger (8 Cols) -->
+<div class="xl:col-span-8 space-y-space-lg">
+<!-- Registrations vs KYC Chart Card -->
+<section class="bg-surface-container rounded-xl p-space-md lg:p-space-lg shadow-sm space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div>
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold">
+                Daily Registration &amp; Verification Trajectory
+              </h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Comparing incoming user traffic vs. cryptographic .edu SheerID validation passes
+            </p>
+</div>
+<!-- Legend -->
+<div class="flex items-center gap-4 text-label-sm font-label-sm text-on-surface-variant">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-1 bg-primary rounded-sm"></span>
+<span class="">Total Signups</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-1 bg-primary-container rounded-sm"></span>
+<span class="">KYC Approved</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-1 bg-error rounded-sm"></span>
+<span class="">Rejected</span>
+</div>
+</div>
+</div>
+<!-- SVG Analytics Curve (30-day view) -->
+<div class="w-full bg-surface-container-low rounded-lg p-space-md pt-6 relative">
+<svg class="w-full h-56 overflow-visible" fill="none" preserveAspectRatio="none" viewBox="0 0 760 200">
+<defs>
+<linearGradient id="areaGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#ffdcc5" stop-opacity="0.8"></stop>
+<stop offset="100%" stop-color="#fff8f5" stop-opacity="0.05"></stop>
+</linearGradient>
+</defs>
+<!-- Grid Lines -->
+<line stroke="#d3c4bb" stroke-dasharray="4 4" stroke-opacity="0.3" x1="0" x2="760" y1="40" y2="40"></line>
+<line stroke="#d3c4bb" stroke-dasharray="4 4" stroke-opacity="0.3" x1="0" x2="760" y1="90" y2="90"></line>
+<line stroke="#d3c4bb" stroke-dasharray="4 4" stroke-opacity="0.3" x1="0" x2="760" y1="140" y2="140"></line>
+<line stroke="#d3c4bb" stroke-opacity="0.7" x1="0" x2="760" y1="190" y2="190"></line>
+<!-- Shaded Area Under Verified Curve -->
+<polygon fill="url(#areaGrad)" points="0,190 0,140 70,128 140,115 210,132 280,95 350,80 420,105 490,65 560,52 630,70 700,38 760,45 760,190"></polygon>
+<!-- Rejected Line (Flat, low floor) -->
+<polyline points="0,182 70,184 140,180 210,183 280,178 350,175 420,179 490,174 560,172 630,175 700,170 760,173" stroke="#ba1a1a" stroke-linecap="round" stroke-width="1.8"></polyline>
+<!-- Total Signups Line -->
+<polyline points="0,130 70,118 140,102 210,120 280,82 350,68 420,92 490,50 560,40 630,55 700,26 760,32" stroke="#523826" stroke-linecap="round" stroke-width="2.5"></polyline>
+<!-- Verified Line -->
+<polyline points="0,140 70,128 140,115 210,132 280,95 350,80 420,105 490,65 560,52 630,70 700,38 760,45" stroke="#6b4f3b" stroke-dasharray="3 2" stroke-linecap="round" stroke-width="2"></polyline>
+<!-- Highlights Data Points on Oct 24 Peak -->
+<circle cx="700" cy="26" fill="#523826" r="4.5"></circle>
+<circle cx="700" cy="38" fill="#6b4f3b" r="3.5"></circle>
+<circle cx="700" cy="170" fill="#ba1a1a" r="3"></circle>
+</svg>
+<!-- Chart X Axis Labels -->
+<div class="flex justify-between items-center text-label-sm font-label-sm text-outline pt-3">
+<span class="">Oct 01</span>
+<span class="">Oct 06</span>
+<span class="">Oct 12</span>
+<span class="">Oct 18</span>
+<span class="font-bold text-primary">Oct 24 (Term Census)</span>
+<span class="">Oct 31</span>
+</div>
+</div>
+</section>
+<!-- Detailed Breakdown Table -->
+<section class="bg-surface-container rounded-xl p-space-md lg:p-space-lg shadow-sm space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold">
+              Daily Registration &amp; Audit Log
+            </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Chronological log filtered from table: <code class="font-mono text-label-sm bg-surface-container-highest px-1 py-0.5 rounded">auth_users_audit</code>
+</p>
+</div>
+<span class="text-label-sm font-label-sm text-outline">Displaying latest 6 snapshots</span>
+</div>
+<!-- Responsive Table Container -->
+<div class="overflow-x-auto rounded-lg bg-surface-container-lowest">
+<table class="w-full text-left font-body-sm text-body-sm text-on-surface">
+<thead class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<tr>
+<th class="py-3 px-4">Audit Date</th>
+<th class="py-3 px-4 text-right">Signups</th>
+<th class="py-3 px-4 text-right">Verified (.EDU)</th>
+<th class="py-3 px-4 text-right">Rejected</th>
+<th class="py-3 px-4 text-right">Pass Rate</th>
+<th class="py-3 px-4 text-right">Cumulative</th>
+<th class="py-3 px-4 text-center">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y-0">
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="py-3 px-4 font-medium flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="">Oct 24, 2024</span>
+</td>
+<td class="py-3 px-4 text-right font-semibold">184</td>
+<td class="py-3 px-4 text-right text-primary font-semibold">172</td>
+<td class="py-3 px-4 text-right text-error">8</td>
+<td class="py-3 px-4 text-right font-medium">93.4%</td>
+<td class="py-3 px-4 text-right text-outline">4,829</td>
+<td class="py-3 px-4 text-center">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">Certified</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="py-3 px-4 font-medium flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="">Oct 23, 2024</span>
+</td>
+<td class="py-3 px-4 text-right font-semibold">162</td>
+<td class="py-3 px-4 text-right text-primary font-semibold">154</td>
+<td class="py-3 px-4 text-right text-error">4</td>
+<td class="py-3 px-4 text-right font-medium">95.0%</td>
+<td class="py-3 px-4 text-right text-outline">4,645</td>
+<td class="py-3 px-4 text-center">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">Certified</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="py-3 px-4 font-medium flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="">Oct 22, 2024</span>
+</td>
+<td class="py-3 px-4 text-right font-semibold">149</td>
+<td class="py-3 px-4 text-right text-primary font-semibold">139</td>
+<td class="py-3 px-4 text-right text-error">6</td>
+<td class="py-3 px-4 text-right font-medium">93.2%</td>
+<td class="py-3 px-4 text-right text-outline">4,483</td>
+<td class="py-3 px-4 text-center">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">Certified</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="py-3 px-4 font-medium flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="">Oct 21, 2024</span>
+</td>
+<td class="py-3 px-4 text-right font-semibold">176</td>
+<td class="py-3 px-4 text-right text-primary font-semibold">161</td>
+<td class="py-3 px-4 text-right text-error">9</td>
+<td class="py-3 px-4 text-right font-medium">91.4%</td>
+<td class="py-3 px-4 text-right text-outline">4,334</td>
+<td class="py-3 px-4 text-center">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">Certified</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="py-3 px-4 font-medium flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="">Oct 20, 2024</span>
+</td>
+<td class="py-3 px-4 text-right font-semibold">112</td>
+<td class="py-3 px-4 text-right text-primary font-semibold">108</td>
+<td class="py-3 px-4 text-right text-error">1</td>
+<td class="py-3 px-4 text-right font-medium">96.4%</td>
+<td class="py-3 px-4 text-right text-outline">4,158</td>
+<td class="py-3 px-4 text-center">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">Certified</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="py-3 px-4 font-medium flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="">Oct 19, 2024</span>
+</td>
+<td class="py-3 px-4 text-right font-semibold">98</td>
+<td class="py-3 px-4 text-right text-primary font-semibold">91</td>
+<td class="py-3 px-4 text-right text-error">2</td>
+<td class="py-3 px-4 text-right font-medium">92.8%</td>
+<td class="py-3 px-4 text-right text-outline">4,046</td>
+<td class="py-3 px-4 text-center">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">Certified</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm text-outline pt-2">
+<span class="">Row checksum: SHA256:d89ef23c10a48</span>
+<div class="flex items-center gap-2">
+<button class="px-2.5 py-1 rounded bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm" type="button">Previous 30</button>
+<button class="px-2.5 py-1 rounded bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm" type="button">Next 30</button>
+</div>
+</div>
+</section>
+<!-- Search & Hardware Intent Telemetry Section -->
+<section class="bg-surface-container rounded-xl p-space-md lg:p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="space-y-0.5">
+<h2 class="font-title-md text-title-md text-on-surface font-semibold">
+              Search Intent &amp; Tracker Dispatch Telemetry
+            </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Top searched products and automated price-drop notification yield</p>
+</div>
+<span class="material-symbols-outlined text-outline">query_stats</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Top Searched -->
+<div class="bg-surface-container-low rounded-lg p-space-md space-y-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-outline font-semibold uppercase">
+<span class="">Top Searched Item</span>
+<span class="material-symbols-outlined text-[16px]">laptop_mac</span>
+</div>
+<div class="font-title-md text-title-md font-bold text-on-surface">MacBook Air M3 (16GB)</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">6,842 student searches</p>
+<div class="text-label-sm font-label-sm text-primary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+<span class="">+34% vs previous term</span>
+</div>
+</div>
+<!-- Top Tracked -->
+<div class="bg-surface-container-low rounded-lg p-space-md space-y-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-outline font-semibold uppercase">
+<span class="">Most Price Trackers</span>
+<span class="material-symbols-outlined text-[16px]">notifications_active</span>
+</div>
+<div class="font-title-md text-title-md font-bold text-on-surface">Dell XPS 13 Copilot+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">1,840 active price alerts</p>
+<div class="text-label-sm font-label-sm text-secondary font-semibold flex items-center gap-1">
+<span class="">Next: iPad Air M2 (1,620)</span>
+</div>
+</div>
+<!-- Savings Yield -->
+<div class="bg-surface-container-low rounded-lg p-space-md space-y-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-outline font-semibold uppercase">
+<span class="">Dispatched Savings</span>
+<span class="material-symbols-outlined text-[16px]">savings</span>
+</div>
+<div class="font-title-md text-title-md font-bold text-primary">$42,190.00</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">148 price drop bursts</p>
+<div class="text-label-sm font-label-sm text-primary font-semibold flex items-center gap-1">
+<span class="">Avg $285 / verified student</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Institutional Breakdowns & Export Certs (4 Cols) -->
+<div class="xl:col-span-4 space-y-space-lg">
+<!-- KYC Verification Doughnut Breakdown -->
+<section class="bg-surface-container rounded-xl p-space-md lg:p-space-lg shadow-sm space-y-space-md">
+<div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold">
+            KYC Verification Mix
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Identity ledger classification
+          </p>
+</div>
+<!-- Donut Visual -->
+<div class="flex items-center justify-center py-2">
+<div class="relative w-44 h-44">
+<svg class="w-full h-full -rotate-90" viewBox="0 0 100 100">
+<!-- Background Ring -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#e9e1dc" stroke-width="12"></circle>
+<!-- Verified Segment (88.4%) stroke-dasharray = 88.4*2.387 = ~211 / total 238.7 -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#523826" stroke-dasharray="211 239" stroke-dashoffset="0" stroke-width="12"></circle>
+<!-- Pending Segment (6.2%) ~ 14.8 -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#755844" stroke-dasharray="15 239" stroke-dashoffset="-211" stroke-width="12"></circle>
+<!-- Manual Review (3.8%) ~ 9.0 -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#ffdcc5" stroke-dasharray="9 239" stroke-dashoffset="-226" stroke-width="12"></circle>
+<!-- Flagged (1.6%) ~ 3.8 -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#ba1a1a" stroke-dasharray="4 239" stroke-dashoffset="-235" stroke-width="12"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">88.4%</span>
+<span class="font-label-sm text-label-sm uppercase text-outline">Auto-Verified</span>
+</div>
+</div>
+</div>
+<!-- Donut Breakdown Details -->
+<div class="space-y-2 text-body-sm font-body-sm">
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-primary"></span>
+<span class="font-medium text-on-surface">Instant .EDU Verified</span>
+</div>
+<span class="font-semibold text-on-surface">88.4%</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<span class="font-medium text-on-surface">Pending Registrar Match</span>
+</div>
+<span class="font-semibold text-on-surface">6.2%</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-primary-fixed"></span>
+<span class="font-medium text-on-surface">Manual Transcript Audit</span>
+</div>
+<span class="font-semibold text-on-surface">3.8%</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-error"></span>
+<span class="font-medium text-on-surface">Rejected / Expired</span>
+</div>
+<span class="font-semibold text-error">1.6%</span>
+</div>
+</div>
+</section>
+<!-- Institutional Verification Rates -->
+<section class="bg-surface-container rounded-xl p-space-md lg:p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<h2 class="font-title-md text-title-md text-on-surface font-semibold">
+            Top University Domains
+          </h2>
+<span class="material-symbols-outlined text-outline">school</span>
+</div>
+<div class="space-y-3">
+<!-- Stanford -->
+<div class="space-y-1">
+<div class="flex justify-between text-body-sm font-body-sm">
+<span class="font-medium text-on-surface">Stanford University (@stanford.edu)</span>
+<span class="font-bold text-primary">98.2%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 98.2%;"></div>
+</div>
+</div>
+<!-- UC Berkeley -->
+<div class="space-y-1">
+<div class="flex justify-between text-body-sm font-body-sm">
+<span class="font-medium text-on-surface">UC Berkeley (@berkeley.edu)</span>
+<span class="font-bold text-primary">96.0%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 96.0%;"></div>
+</div>
+</div>
+<!-- NYU -->
+<div class="space-y-1">
+<div class="flex justify-between text-body-sm font-body-sm">
+<span class="font-medium text-on-surface">New York University (@nyu.edu)</span>
+<span class="font-bold text-primary">94.4%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 94.4%;"></div>
+</div>
+</div>
+<!-- UT Austin -->
+<div class="space-y-1">
+<div class="flex justify-between text-body-sm font-body-sm">
+<span class="font-medium text-on-surface">UT Austin (@utexas.edu)</span>
+<span class="font-bold text-primary">92.1%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 92.1%;"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Active Deals Snapshot Strip -->
+<section class="bg-surface-container rounded-xl p-space-md shadow-sm space-y-2.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Active Deals &amp; Discounts</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm font-bold">Live</span>
+</div>
+<div class="grid grid-cols-2 gap-2 text-center">
+<div class="bg-surface-container-low p-2 rounded-lg">
+<div class="font-headline-md text-headline-md font-bold text-on-surface">64</div>
+<span class="font-label-sm text-label-sm text-outline">Active Deals</span>
+</div>
+<div class="bg-surface-container-low p-2 rounded-lg">
+<div class="font-headline-md text-headline-md font-bold text-on-surface">14.2k</div>
+<span class="font-label-sm text-label-sm text-outline">Total Claims</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant pt-1">
+<span class="">Scheduled: 12 next week</span>
+<span class="text-outline">18 expired</span>
+</div>
+</section>
+<!-- Export Certificate & Compliance Card -->
+<section class="bg-surface-container-high rounded-xl p-space-md lg:p-space-lg shadow-sm space-y-space-sm">
+<div class="flex items-center gap-2 text-primary font-semibold">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+<h3 class="font-title-md text-title-md">Export Security &amp; Compliance</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Export endpoints are cryptographically signed with session HMAC. PII redactions comply with US Dept. of Education FERPA regulations.
+        </p>
+<div class="space-y-1 text-label-sm font-label-sm text-outline font-mono pt-1">
+<div class="">GET /api/admin/reports/export/csv</div>
+<div class="">GET /api/admin/reports/export/pdf</div>
+<div class="">AUTH: Bearer JWT [get_current_admin]</div>
+</div>
+</section>
+</div>
+</div>
+<!-- Export Certificate Drawer / Modal Preview Overlay -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm hidden" id="export-modal">
+<div class="w-full max-w-xl bg-surface-container rounded-xl p-space-lg shadow-xl space-y-space-md mx-4">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">description</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">ScholarSavings Report Packaging</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Configure parameters prior to generating download artifact</p>
+</div>
+</div>
+<button class="text-outline hover:text-on-surface" id="btn-close-modal" type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Preview Summary Box -->
+<div class="bg-surface-container-low rounded-lg p-space-md space-y-2 text-body-sm font-body-sm">
+<div class="flex justify-between">
+<span class="text-outline">Report Dataset:</span>
+<span class="font-semibold text-on-surface">User &amp; KYC Verification Ledger</span>
+</div>
+<div class="flex justify-between">
+<span class="text-outline">Date Range:</span>
+<span class="font-semibold text-on-surface">Oct 01, 2024 - Oct 31, 2024</span>
+</div>
+<div class="flex justify-between">
+<span class="text-outline">Operator Signature:</span>
+<span class="font-semibold text-on-surface">Admin (ID: adm_94921)</span>
+</div>
+<div class="flex justify-between">
+<span class="text-outline">Estimated Rows:</span>
+<span class="font-semibold text-on-surface">4,829 records (~340 KB)</span>
+</div>
+</div>
+<!-- Export Options Checklist -->
+<div class="space-y-2 text-body-sm font-body-sm">
+<label class="flex items-center gap-2 text-on-surface cursor-pointer select-none">
+<input checked="" class="rounded bg-surface-container-low text-primary focus:ring-0" type="checkbox">
+<span class="">Include Unique University .EDU Domains</span>
+</label>
+<label class="flex items-center gap-2 text-on-surface cursor-pointer select-none">
+<input checked="" class="rounded bg-surface-container-low text-primary focus:ring-0" type="checkbox">
+<span class="">Anonymize Real Names into Student UUIDs (FERPA)</span>
+</label>
+<label class="flex items-center gap-2 text-on-surface cursor-pointer select-none">
+<input class="rounded bg-surface-container-low text-primary focus:ring-0" type="checkbox">
+<span class="">Append Hardware Intent &amp; Price Tracker Cohorts</span>
+</label>
+</div>
+<!-- Actions -->
+<div class="flex items-center justify-end gap-3 pt-2">
+<button class="h-10 px-4 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold hover:bg-surface-variant transition-colors" id="btn-cancel-modal" type="button">
+          Cancel
+        </button>
+<button class="h-10 px-4 rounded-lg bg-surface-container-lowest text-primary font-label-md text-label-md font-semibold flex items-center gap-1.5 hover:bg-surface-container-high transition-colors" onclick="triggerDownload('CSV')" type="button">
+<span class="material-symbols-outlined text-[16px]">file_download</span>
+<span class="">Download RFC 4180 CSV</span>
+</button>
+<button class="h-10 px-4 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold flex items-center gap-1.5 hover:bg-primary-container transition-colors shadow-sm" onclick="triggerDownload('PDF')" type="button">
+<span class="material-symbols-outlined text-[16px]">picture_as_pdf</span>
+<span class="">Download Certified PDF</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Notification Toast -->
+<div class="fixed bottom-6 right-6 z-50 bg-inverse-surface text-inverse-on-surface px-4 py-3 rounded-lg shadow-xl flex items-center gap-3 transition-opacity duration-300 opacity-0 pointer-events-none" id="export-toast">
+<span class="material-symbols-outlined text-primary-fixed text-[20px]">check_circle</span>
+<div class="text-body-sm font-body-sm">
+<span class="font-semibold" id="toast-message">Export generated</span>
+</div>
+</div>
+<!-- Client-side Interactive Script -->
+<script>
+    // Highlight the sidebar item for Reports & Exports
+    (function highlightActiveSidebar() {
+      const links = document.querySelectorAll('aside nav a');
+      links.forEach(link => {
+        const path = link.getAttribute('data-path');
+        if (path === 'reports-exports') {
+          link.classList.remove('text-outline-variant');
+          link.classList.add('bg-surface-variant/30', 'text-inverse-on-surface', 'font-semibold');
+        }
+      });
+    })();
+
+    // Modal Drawer logic
+    const modal = document.getElementById('export-modal');
+    const openBtn = document.getElementById('btn-open-preview');
+    const closeBtn = document.getElementById('btn-close-modal');
+    const cancelBtn = document.getElementById('btn-cancel-modal');
+
+    function toggleModal(show) {
+      if (show) {
+        modal.classList.remove('hidden');
+      } else {
+        modal.classList.add('hidden');
+      }
+    }
+
+    if (openBtn) openBtn.addEventListener('click', () => toggleModal(true));
+    if (closeBtn) closeBtn.addEventListener('click', () => toggleModal(false));
+    if (cancelBtn) cancelBtn.addEventListener('click', () => toggleModal(false));
+
+    // Toast Trigger
+    function showToast(msg) {
+      const toast = document.getElementById('export-toast');
+      const text = document.getElementById('toast-message');
+      text.textContent = msg;
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      toast.classList.add('opacity-100');
+      setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0', 'pointer-events-none');
+      }, 3500);
+    }
+
+    // Trigger Mock Download
+    function triggerDownload(format) {
+      toggleModal(false);
+      showToast('Compiling ' + format + ' payload via /api/admin/reports/export...');
+    }
+
+    // Toggle Empty State demo
+    const toggleEmptyBtn = document.getElementById('toggle-empty-state');
+    const banner = document.getElementById('empty-state-banner');
+    const canvas = document.getElementById('report-content-canvas');
+
+    toggleEmptyBtn.addEventListener('click', () => {
+      const isHidden = banner.classList.contains('hidden');
+      if (isHidden) {
+        banner.classList.remove('hidden');
+        canvas.classList.add('hidden');
+        toggleEmptyBtn.textContent = 'Restore Records View';
+      } else {
+        banner.classList.add('hidden');
+        canvas.classList.remove('hidden');
+        toggleEmptyBtn.textContent = 'Simulate Empty Response';
+      }
+    });
+
+    function resetFilters() {
+      banner.classList.add('hidden');
+      canvas.classList.remove('hidden');
+      toggleEmptyBtn.textContent = 'Simulate Empty Response';
+      showToast('Filters reset to Last 30 Days.');
+    }
+
+    // Generate button animation
+    const genBtn = document.getElementById('btn-generate');
+    const refIcon = document.getElementById('refresh-icon');
+
+    genBtn.addEventListener('click', () => {
+      refIcon.classList.add('animate-spin');
+      setTimeout(() => {
+        refIcon.classList.remove('animate-spin');
+        showToast('Analytical replica synced: 4,829 rows fetched.');
+      }, 750);
+    });
+  </script>
+</div></main></div>
+
+</body></html>

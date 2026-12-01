@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile | SmartBuy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            background: "#fff8f5",
+            surface: "#fff8f5",
+            "surface-container": "#f5ece7",
+            "surface-container-low": "#fbf2ed",
+            "surface-container-lowest": "#ffffff",
+            primary: "#523826",
+            "primary-container": "#6b4f3b",
+            "on-surface": "#1e1b18",
+            "on-surface-variant": "#4f453e",
+            "outline-variant": "#d3c4bb"
+          },
+          fontFamily: {
+            display: ["Poppins"],
+            body: ["Inter"]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="min-h-screen bg-background font-body text-on-surface">
+  <aside class="fixed inset-y-0 left-0 z-10 hidden w-72 flex-col bg-surface-container-lowest px-4 py-8 shadow-[0_4px_20px_rgba(107,79,59,0.04)] md:flex">
+    <div class="mb-10 flex items-center gap-3 px-4">
+      <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-white">
+        <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+      </div>
+      <span class="font-display text-2xl font-bold text-primary">SmartBuy</span>
+    </div>
+    <nav class="space-y-2" aria-label="Student navigation">
+      <a class="flex items-center rounded-xl px-4 py-3 text-on-surface-variant transition hover:bg-surface-container" href="dashboard.html">
+        <span class="material-symbols-outlined mr-3">dashboard</span>Dashboard
+      </a>
+      <a class="flex items-center rounded-xl px-4 py-3 text-on-surface-variant transition hover:bg-surface-container" href="wishlist.html">
+        <span class="material-symbols-outlined mr-3">favorite</span>Wishlist
+      </a>
+      <a class="flex items-center rounded-xl px-4 py-3 text-on-surface-variant transition hover:bg-surface-container" href="search_history.html">
+        <span class="material-symbols-outlined mr-3">history</span>Search History
+      </a>
+      <a class="flex items-center rounded-xl bg-primary px-4 py-3 font-semibold text-white shadow-lg" aria-current="page" href="profile.html">
+        <span class="material-symbols-outlined mr-3">person</span>Profile
+      </a>
+    </nav>
+    <button id="logoutButton" class="mt-auto flex items-center rounded-xl px-4 py-3 text-red-700 transition hover:bg-red-50">
+      <span class="material-symbols-outlined mr-3">logout</span>Logout
+    </button>
+  </aside>
+
+  <div class="md:pl-72">
+    <header class="flex h-16 items-center justify-between border-b border-outline-variant/40 bg-surface/90 px-6 backdrop-blur md:px-10">
+      <h1 class="font-display text-2xl font-semibold">My Profile</h1>
+      <a href="dashboard.html" class="flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
+        <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+        Dashboard
+      </a>
+    </header>
+
+    <main class="mx-auto max-w-5xl px-6 py-10 md:px-10">
+      <div id="profileError" class="mb-6 hidden rounded-xl bg-red-50 px-5 py-4 text-sm text-red-800"></div>
+      <section class="mb-8 rounded-3xl bg-primary p-8 text-white shadow-lg md:flex md:items-center md:justify-between">
+        <div class="flex items-center gap-5">
+          <div class="flex h-20 w-20 shrink-0 items-center justify-center rounded-full bg-white/15">
+            <span class="material-symbols-outlined text-5xl">person</span>
+          </div>
+          <div>
+            <p class="mb-1 text-sm uppercase tracking-[0.18em] text-white/70">Student account</p>
+            <h2 id="studentName" class="font-display text-3xl font-bold">Loading profile...</h2>
+            <p id="studentEmail" class="mt-1 text-white/80"></p>
+          </div>
+        </div>
+        <div id="verificationBadge" class="mt-6 inline-flex w-fit items-center gap-2 rounded-full bg-white/15 px-4 py-2 text-sm font-semibold md:mt-0">
+          <span class="material-symbols-outlined text-[18px]">pending</span>
+          <span>Verification pending</span>
+        </div>
+      </section>
+
+      <section class="rounded-3xl border border-outline-variant/50 bg-surface-container-lowest p-6 shadow-sm md:p-8">
+        <div class="mb-7 flex items-center gap-3">
+          <div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+            <span class="material-symbols-outlined">school</span>
+          </div>
+          <div>
+            <h3 class="font-display text-xl font-semibold">Student details</h3>
+            <p class="text-sm text-on-surface-variant">Information provided during account creation</p>
+          </div>
+        </div>
+        <dl class="grid gap-5 sm:grid-cols-2">
+          <div class="rounded-2xl bg-surface-container-low p-4">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-on-surface-variant">Full name</dt>
+            <dd id="fullName" class="mt-2 font-semibold">—</dd>
+          </div>
+          <div class="rounded-2xl bg-surface-container-low p-4">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-on-surface-variant">University email</dt>
+            <dd id="email" class="mt-2 font-semibold break-words">—</dd>
+          </div>
+          <div class="rounded-2xl bg-surface-container-low p-4 sm:col-span-2">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-on-surface-variant">College / university</dt>
+            <dd id="collegeName" class="mt-2 font-semibold">—</dd>
+          </div>
+          <div class="rounded-2xl bg-surface-container-low p-4">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-on-surface-variant">Course / major</dt>
+            <dd id="course" class="mt-2 font-semibold">—</dd>
+          </div>
+          <div class="rounded-2xl bg-surface-container-low p-4">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-on-surface-variant">Current year</dt>
+            <dd id="currentYear" class="mt-2 font-semibold">—</dd>
+          </div>
+          <div class="rounded-2xl bg-surface-container-low p-4">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-on-surface-variant">Enrollment number</dt>
+            <dd id="enrollmentNo" class="mt-2 font-semibold">—</dd>
+          </div>
+          <div class="rounded-2xl bg-surface-container-low p-4">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-on-surface-variant">Account role</dt>
+            <dd id="role" class="mt-2 font-semibold capitalize">Student</dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script>
+    const fields = {
+      full_name: "fullName",
+      email: "email",
+      college_name: "collegeName",
+      course: "course",
+      current_year: "currentYear",
+      enrollment_no: "enrollmentNo",
+      role: "role"
+    };
+
+    function showProfile(user) {
+      Object.entries(fields).forEach(([key, id]) => {
+        const value = user[key];
+        if (value !== undefined && value !== null && value !== "") {
+          document.getElementById(id).textContent = value;
+        }
+      });
+      document.getElementById("studentName").textContent = user.full_name || "Student";
+      document.getElementById("studentEmail").textContent = user.email || "";
+      localStorage.setItem("userName", user.full_name || "Student");
+
+      const status = user.verification_status || "Pending";
+      const badge = document.getElementById("verificationBadge");
+      badge.querySelector("span:last-child").textContent = `Verification ${status.toLowerCase()}`;
+      badge.querySelector(".material-symbols-outlined").textContent =
+        status.toLowerCase() === "verified" ? "verified" : "pending";
+    }
+
+    async function loadProfile() {
+      const api = window.ScholarSavingsAPI;
+      if (!api || !api.token()) {
+        window.location.href = "login.html";
+        return;
+      }
+      try {
+        const data = await api.request("/api/auth/me");
+        showProfile(data.user || {});
+      } catch (error) {
+        if (error.status === 401 || error.status === 403) {
+          api.logout();
+          window.location.href = "login.html";
+          return;
+        }
+        document.getElementById("profileError").textContent =
+          error.message || "Unable to load your profile.";
+        document.getElementById("profileError").classList.remove("hidden");
+      }
+    }
+
+    document.getElementById("logoutButton").addEventListener("click", () => {
+      window.ScholarSavingsAPI.logout();
+      window.location.href = "login.html";
+    });
+    loadProfile();
+  </script>
+</body>
+</html>

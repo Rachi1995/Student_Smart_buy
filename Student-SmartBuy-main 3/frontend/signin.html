@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "outline-variant": "#d3c4bb",
+            "on-secondary-fixed-variant": "#474745",
+            "tertiary-container": "#62533b",
+            "surface-bright": "#fff8f5",
+            "on-secondary-container": "#636360",
+            "on-secondary": "#ffffff",
+            "background": "#fff8f5",
+            "tertiary-fixed": "#f6dfc0",
+            "on-primary-fixed-variant": "#5b412e",
+            "surface": "#fff8f5",
+            "on-primary-container": "#e9c2a9",
+            "secondary-container": "#e1dfdc",
+            "on-tertiary-fixed-variant": "#53452e",
+            "on-primary-fixed": "#2b1707",
+            "surface-container-high": "#efe6e2",
+            "inverse-on-surface": "#f8efea",
+            "surface-dim": "#e1d8d4",
+            "secondary-fixed-dim": "#c8c6c4",
+            "on-surface": "#1e1b18",
+            "on-secondary-fixed": "#1b1c1a",
+            "secondary": "#5e5e5c",
+            "on-tertiary-container": "#ddc7a9",
+            "surface-container-low": "#fbf2ed",
+            "tertiary-fixed-dim": "#d9c4a5",
+            "secondary-fixed": "#e4e2df",
+            "on-surface-variant": "#4f453e",
+            "surface-variant": "#e9e1dc",
+            "inverse-surface": "#34302c",
+            "surface-container-highest": "#e9e1dc",
+            "primary-fixed": "#ffdcc5",
+            "on-background": "#1e1b18",
+            "error": "#ba1a1a",
+            "surface-container": "#f5ece7",
+            "on-error": "#ffffff",
+            "surface-container-lowest": "#ffffff",
+            "primary": "#523826",
+            "error-container": "#ffdad6",
+            "on-primary": "#ffffff",
+            "primary-fixed-dim": "#e5bfa6",
+            "inverse-primary": "#e5bfa6",
+            "surface-tint": "#755844",
+            "on-tertiary": "#ffffff",
+            "tertiary": "#4a3c26",
+            "on-tertiary-fixed": "#251a07",
+            "primary-container": "#6b4f3b",
+            "on-error-container": "#93000a",
+            "outline": "#81756d"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "headline-md": ["Poppins"],
+            "label-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "display-lg": ["Poppins"],
+            "body-lg": ["Inter"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    @layer base {
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #F8F7F4;
+      }
+      h1, h2, .logo-text {
+        font-family: 'Poppins', sans-serif;
+      }
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+    .blob {
+      position: fixed;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(107, 79, 59, 0.05) 0%, rgba(248, 247, 244, 0) 70%);
+      filter: blur(60px);
+      z-index: -1;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="text-[#1e1b18] min-h-screen relative overflow-x-hidden">
+<div class="blob -top-24 -left-24"></div>
+<div class="blob top-1/2 -right-48"></div>
+<!-- Header -->
+<header class="fixed top-0 w-full z-50 bg-[#F8F7F4]/40 backdrop-blur-md">
+<div class="h-20 max-w-[1200px] mx-auto px-6 lg:px-16 flex items-center justify-between">
+<span class="logo-text text-2xl font-bold tracking-tight text-[#6b4f3b]">SmartBuy</span>
+<div class="w-10 h-10 rounded-full bg-[#6b4f3b] flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-[20px]">person</span>
+</div>
+</div>
+</header>
+<main class="w-full pt-32 pb-24 px-4 flex flex-col items-center">
+<div class="w-full max-w-[768px] space-y-12">
+<!-- Logo Branding & Title -->
+<div class="flex flex-col items-center text-center space-y-6">
+<div class="w-16 h-16 bg-[#6b4f3b] flex items-center justify-center rounded-2xl shadow-xl transform -rotate-6 transition-transform hover:rotate-0 duration-500">
+<span class="material-symbols-outlined text-white text-[40px]">shopping_bag</span>
+</div>
+<div class="space-y-3">
+<h1 class="text-4xl font-bold text-[#1e1b18] tracking-tight">Sign Up / Register</h1>
+<p class="text-[#5e5e5c] text-lg max-w-[480px] mx-auto leading-relaxed">
+            Unlock exclusive student discounts and campus deals.
+          </p>
+</div>
+</div>
+<form class="space-y-8" id="registrationForm">
+<!-- Card 1: Basic Details -->
+<div class="bg-white p-8 rounded-[16px] shadow-[0_4px_24px_-4px_rgba(107,79,59,0.08)] border border-[#efe6e2]">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-10 h-10 rounded-full bg-[#ffdcc5] flex items-center justify-center">
+<span class="material-symbols-outlined text-[#6b4f3b] text-[22px]">person</span>
+</div>
+<h2 class="text-xl font-bold text-[#1e1b18]">Basic Details</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="md:col-span-2 relative group">
+<!-- Added id="fullName" here so JavaScript can capture it -->
+<input id="fullName" name="full_name" class="peer w-full h-14 bg-[#fbf2ed] rounded-xl px-4 pt-4 text-[#1e1b18] border-none focus:ring-0 transition-all border-b-2 border-transparent focus:border-[#6b4f3b]" placeholder=" " type="text" required />
+<label class="absolute left-4 top-1 text-[11px] font-semibold uppercase tracking-wider text-[#5e5e5c] transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:font-normal peer-placeholder-shown:capitalize peer-focus:top-1 peer-focus:text-[11px] peer-focus:font-semibold">Full Name</label>
+</div>
+<div class="relative group">
+<span class="material-symbols-outlined absolute right-4 top-4 text-[#81756d] text-[20px]">mail</span>
+<input name="email" class="peer w-full h-14 bg-[#fbf2ed] rounded-xl px-4 pt-4 text-[#1e1b18] border-none focus:ring-0 transition-all border-b-2 border-transparent focus:border-[#6b4f3b]" placeholder=" " type="email" required />
+<label class="absolute left-4 top-1 text-[11px] font-semibold uppercase tracking-wider text-[#5e5e5c] transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:font-normal peer-placeholder-shown:capitalize peer-focus:top-1 peer-focus:text-[11px] peer-focus:font-semibold">University Email Address</label>
+</div>
+<div class="relative group">
+<button class="absolute right-4 top-4 text-[#81756d] hover:text-[#6b4f3b] transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]" id="eye-pass">visibility_off</span>
+</button>
+<input name="password" class="peer w-full h-14 bg-[#fbf2ed] rounded-xl px-4 pt-4 text-[#1e1b18] border-none focus:ring-0 transition-all border-b-2 border-transparent focus:border-[#6b4f3b]" id="passwordInput" placeholder=" " type="password" required />
+<label class="absolute left-4 top-1 text-[11px] font-semibold uppercase tracking-wider text-[#5e5e5c] transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:font-normal peer-placeholder-shown:capitalize peer-focus:top-1 peer-focus:text-[11px] peer-focus:font-semibold">Password</label>
+</div>
+</div>
+</div>
+<!-- Card 2: Academic Details -->
+<div class="bg-white p-8 rounded-[16px] shadow-[0_4px_24px_-4px_rgba(107,79,59,0.08)] border border-[#efe6e2]">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-10 h-10 rounded-full bg-[#f6dfc0] flex items-center justify-center">
+<span class="material-symbols-outlined text-[#4a3c26] text-[22px]">school</span>
+</div>
+<h2 class="text-xl font-bold text-[#1e1b18]">Academic Details</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="md:col-span-2 relative">
+<span class="material-symbols-outlined absolute right-4 top-4 text-[#81756d] text-[20px]">search</span>
+<input name="college_name" class="peer w-full h-14 bg-[#fbf2ed] rounded-xl px-4 pt-4 text-[#1e1b18] border-none focus:ring-0 transition-all border-b-2 border-transparent focus:border-[#6b4f3b]" placeholder=" " type="text" required />
+<label class="absolute left-4 top-1 text-[11px] font-semibold uppercase tracking-wider text-[#5e5e5c] transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:font-normal peer-placeholder-shown:capitalize peer-focus:top-1 peer-focus:text-[11px] peer-focus:font-semibold">College / University</label>
+</div>
+<div class="md:col-span-2 relative">
+<input name="enrollment_no" class="peer w-full h-14 bg-[#fbf2ed] rounded-xl px-4 pt-4 text-[#1e1b18] border-none focus:ring-0 transition-all border-b-2 border-transparent focus:border-[#6b4f3b]" placeholder=" " type="text" required />
+<label class="absolute left-4 top-1 text-[11px] font-semibold uppercase tracking-wider text-[#5e5e5c] transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:font-normal peer-placeholder-shown:capitalize peer-focus:top-1 peer-focus:text-[11px] peer-focus:font-semibold">Enrollment Number</label>
+</div>
+<div class="relative">
+<input name="course" class="peer w-full h-14 bg-[#fbf2ed] rounded-xl px-4 pt-4 text-[#1e1b18] border-none focus:ring-0 transition-all border-b-2 border-transparent focus:border-[#6b4f3b]" placeholder=" " type="text" required />
+<label class="absolute left-4 top-1 text-[11px] font-semibold uppercase tracking-wider text-[#5e5e5c] transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:font-normal peer-placeholder-shown:capitalize peer-focus:top-1 peer-focus:text-[11px] peer-focus:font-semibold">Course / Major</label>
+</div>
+<div class="relative">
+<select name="current_year" class="peer w-full h-14 bg-[#fbf2ed] rounded-xl px-4 pt-4 text-[#1e1b18] border-none focus:ring-0 appearance-none transition-all border-b-2 border-transparent focus:border-[#6b4f3b] cursor-pointer" required>
+<option disabled="" selected="" value=""></option>
+<option value="1">Year 1</option>
+<option value="2">Year 2</option>
+<option value="3">Year 3</option>
+<option value="4">Year 4</option>
+<option value="PG">Graduate</option>
+</select>
+<label class="absolute left-4 top-1 text-[11px] font-semibold uppercase tracking-wider text-[#5e5e5c] pointer-events-none transition-all peer-focus:top-1">Current Year</label>
+<span class="material-symbols-outlined absolute right-4 top-4 pointer-events-none text-[#81756d]">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Card 3: Verification -->
+<div class="bg-white p-8 rounded-[16px] shadow-[0_4px_24px_-4px_rgba(107,79,59,0.08)] border border-[#efe6e2]">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-10 h-10 rounded-full bg-[#e1dfdc] flex items-center justify-center">
+<span class="material-symbols-outlined text-[#5e5e5c] text-[22px]">verified_user</span>
+</div>
+<h2 class="text-xl font-bold text-[#1e1b18]">Verification</h2>
+</div>
+<div class="relative group cursor-pointer border-2 border-dashed border-[#d3c4bb] hover:border-[#6b4f3b] hover:bg-[#6b4f3b]/5 rounded-2xl p-10 text-center transition-all duration-300" id="dropZone">
+<input accept="image/*,.pdf" class="hidden" id="fileInput" name="student_id" type="file" required />
+<div class="flex flex-col items-center space-y-4">
+<div class="w-16 h-16 rounded-full bg-[#f5ece7] flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[#6b4f3b] text-[40px]">cloud_upload</span>
+</div>
+<div class="space-y-1">
+<p class="font-bold text-[#1e1b18]">Upload Student ID (Document)</p>
+<p class="text-sm text-[#5e5e5c]" id="fileNameText">Drag and drop your ID card image or PDF here, or click to browse</p>
+</div>
+<p class="text-[10px] font-bold tracking-widest text-[#81756d] uppercase bg-[#efe6e2] px-3 py-1 rounded-full">Maximum file size: 5MB</p>
+</div>
+</div>
+</div>
+<!-- Footer & Action -->
+<div class="pt-4 space-y-8">
+<label class="flex items-start gap-4 cursor-pointer group">
+<div class="relative mt-1">
+<input class="peer appearance-none w-5 h-5 rounded border-2 border-[#d3c4bb] checked:bg-[#6b4f3b] checked:border-[#6b4f3b] transition-all" required="" type="checkbox"/>
+<span class="material-symbols-outlined absolute inset-0 text-white text-[16px] opacity-0 peer-checked:opacity-100 flex items-center justify-center pointer-events-none">check</span>
+</div>
+<span class="text-sm text-[#5e5e5c] leading-relaxed">
+             I agree to the <a class="text-[#6b4f3b] font-bold hover:underline" href="#">Terms &amp; Conditions</a> and understand my identity will be verified to grant access to student benefits.
+            </span>
+</label>
+<div class="space-y-6">
+<button class="w-full h-16 rounded-2xl bg-[#6b4f3b] text-white font-bold text-xl shadow-lg hover:shadow-xl hover:scale-[1.01] active:scale-[0.99] transition-all flex items-center justify-center gap-3" type="submit">
+             Submit Registration
+             <span class="material-symbols-outlined text-[24px]">arrow_forward</span>
+</button>
+<div class="text-center">
+<p class="text-sm text-[#5e5e5c]">
+              Already have an account? <a class="text-[#6b4f3b] font-bold hover:underline" href="login.html">Log In</a>
+</p>
+</div>
+</div>
+</div>
+<!-- Security Row -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 pt-12 border-t border-[#efe6e2]">
+<div class="flex flex-col items-center text-center space-y-3">
+<div class="w-12 h-12 bg-[#f5ece7] rounded-full flex items-center justify-center text-[#6b4f3b]">
+<span class="material-symbols-outlined text-[28px]">gpp_good</span>
+</div>
+<span class="text-[11px] font-bold uppercase tracking-widest text-[#1e1b18]">Secure Verification</span>
+</div>
+<div class="flex flex-col items-center text-center space-y-3">
+<div class="w-12 h-12 bg-[#f5ece7] rounded-full flex items-center justify-center text-[#6b4f3b]">
+<span class="material-symbols-outlined text-[28px]">lock</span>
+</div>
+<span class="text-[11px] font-bold uppercase tracking-widest text-[#1e1b18]">Data Encrypted</span>
+</div>
+<div class="flex flex-col items-center text-center space-y-3">
+<div class="w-12 h-12 bg-[#f5ece7] rounded-full flex items-center justify-center text-[#6b4f3b]">
+<span class="material-symbols-outlined text-[28px]">shield_person</span>
+</div>
+<span class="text-[11px] font-bold uppercase tracking-widest text-[#1e1b18]">Student Privacy</span>
+</div>
+</div>
+</form>
+</div>
+</main>
+<script>
+    // Interaction Logic for File Upload Dropzone
+    const dropZone = document.getElementById('dropZone');
+    const fileInput = document.getElementById('fileInput');
+    const fileNameText = document.getElementById('fileNameText');
+
+    dropZone.addEventListener('click', () => fileInput.click());
+    
+    fileInput.addEventListener('change', (e) => {
+      if (e.target.files.length > 0) {
+        fileNameText.textContent = 'Selected: ' + e.target.files[0].name;
+      }
+    });
+
+    // Password visibility toggle
+    const toggleBtn = document.querySelector('button .material-symbols-outlined[id="eye-pass"]').parentElement;
+    toggleBtn.addEventListener('click', () => {
+      const input = document.getElementById('passwordInput');
+      const icon = document.getElementById('eye-pass');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.innerText = 'visibility';
+      } else {
+        input.type = 'password';
+        icon.innerText = 'visibility_off';
+      }
+    });
+
+    // Form Submit Interaction with FastAPI Backend Integration
+    document.getElementById('registrationForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const btn = e.target.querySelector('button[type="submit"]');
+        const originalContent = btn.innerHTML;
+        
+        btn.disabled = true;
+        btn.innerHTML = `<span class="material-symbols-outlined animate-spin">sync</span> Processing...`;
+
+        // Gather form inputs (handles text fields and the student_id file automatically)
+        const formData = new FormData(e.target);
+
+        // Capture the user's name to pass dynamically to the dashboard
+        const fullNameValue = document.getElementById('fullName').value;
+
+        try {
+            // Send registration data to your FastAPI backend
+            const apiBaseUrl = (window.SCHOLARSAVINGS_API_BASE_URL || 'http://127.0.0.1:8000').replace(/\/+$/, '');
+            const response = await fetch(`${apiBaseUrl}/api/auth/signup`, {
+                method: 'POST',
+                body: formData 
+            });
+
+            const result = await response.json();
+
+            if (response.ok) {
+                btn.innerHTML = `<span class="material-symbols-outlined">check_circle</span> Success!`;
+                btn.style.backgroundColor = '#10B981'; // Success Green
+                
+                // Save name to browser localStorage so dashboard.html can read it dynamically
+                localStorage.setItem('userName', fullNameValue);
+
+                alert('Registration submitted. You can sign in only after an administrator verifies your student ID.');
+                
+                // Redirect user to dashboard after successful registration
+                window.location.href = 'login.html';
+            } else {
+                // FastAPI validation errors return an array under 'detail'
+                let errorMessage = "Registration failed.";
+                if (Array.isArray(result.detail)) {
+                    errorMessage = result.detail.map(err => `${err.loc.join(' -> ')}: ${err.msg}`).join('\n');
+                } else if (typeof result.detail === 'string') {
+                    errorMessage = result.detail;
+                }
+                throw new Error(errorMessage);
+            }
+        } catch (error) {
+            console.error('Error:', error);
+            alert('Error:\n' + error.message);
+            btn.disabled = false;
+            btn.innerHTML = originalContent;
+            btn.style.backgroundColor = ''; // Revert button style
+        }
+    });
+</script>
+</body></html>

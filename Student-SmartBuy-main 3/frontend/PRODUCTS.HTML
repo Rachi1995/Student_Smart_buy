@@ -1,0 +1,1149 @@
+<!DOCTYPE html><html lang="en" style=""><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"inverse-on-surface":"#f7efea","primary-fixed-dim":"#e6bfa6","on-secondary-fixed-variant":"#5b412e","on-background":"#1e1b18","primary":"#392312","on-secondary-container":"#7a5c48","on-tertiary":"#ffffff","on-error":"#ffffff","tertiary":"#372415","primary-container":"#523826","surface-container-low":"#faf2ed","on-secondary-fixed":"#2b1707","surface-container-lowest":"#ffffff","surface-container-highest":"#e9e1dc","surface-tint":"#765844","outline":"#81756d","inverse-primary":"#e6bfa6","primary-fixed":"#ffdcc6","secondary-fixed":"#ffdcc5","tertiary-fixed-dim":"#e1c0aa","secondary-fixed-dim":"#e5bfa6","on-secondary":"#ffffff","inverse-surface":"#33302c","error":"#ba1a1a","tertiary-container":"#4f3929","on-surface-variant":"#4f453e","surface-bright":"#fff8f4","on-tertiary-fixed-variant":"#594231","surface-dim":"#e0d9d3","surface-container":"#f4ece7","on-primary":"#ffffff","on-tertiary-fixed":"#29170a","on-primary-fixed":"#2b1707","on-primary-container":"#c6a18a","surface-container-high":"#eee7e1","on-tertiary-container":"#c2a38e","on-primary-fixed-variant":"#5c412e","outline-variant":"#d3c3bb","on-error-container":"#93000a","surface-variant":"#e9e1dc","secondary-container":"#ffd8be","background":"#fff8f4","error-container":"#ffdad6","tertiary-fixed":"#ffdcc5","surface":"#fff8f4","secondary":"#755844","on-surface":"#1e1b18"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1.25rem","gutter-mobile":"0.75rem","margin":"1.5rem","margin-desktop":"2.5rem","space-lg":"1.5rem","space-md":"1rem","gutter-desktop":"1.5rem","space-xs":"0.25rem","margin-mobile":"1rem","space-sm":"0.5rem","space-xl":"2.25rem"},"fontFamily":{"headline-sm":["Inter"],"display-mobile":["Inter"],"label-md":["Inter"],"title-md":["Inter"],"body-md":["Inter"],"headline-lg-mobile":["Inter"],"label-lg":["Inter"],"body-sm":["Inter"],"body-lg":["Inter"],"headline-lg":["Inter"],"headline-md":["Inter"],"display":["Inter"],"label-sm":["Inter"]},"fontSize":{"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"display-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.025em","fontWeight":"700"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"title-md":["16px",{"lineHeight":"24px","letterSpacing":"-0.005em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"400"}],"headline-lg-mobile":["26px",{"lineHeight":"34px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"26px","letterSpacing":"0em","fontWeight":"400"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"display":["48px",{"lineHeight":"56px","letterSpacing":"-0.03em","fontWeight":"700"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.05em","fontWeight":"700"}]}}}}</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-[#26170d] text-inverse-on-surface z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(43,27,17,0.08)] border-r border-[#3d291c]"><div class="flex flex-col flex-1 min-h-0"><div class="px-space-md py-space-md flex items-center justify-between border-b border-[#3d291c]/60"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-[#523826] to-[#8d664c] flex items-center justify-center text-[#ffdcc5] shadow-sm border border-[#6b4f3b]/50"><span class="material-symbols-outlined text-[20px]">school</span></div><div class="flex flex-col"><span class="font-title-sm text-title-sm tracking-tight text-[#fff8f5] font-bold">ScholarSavings</span><span class="font-data-mono text-[10px] text-[#ffdcc5]/80 uppercase tracking-wider font-semibold">Admin Portal v2.4</span></div></div></div><nav class="flex-1 overflow-y-auto px-space-sm py-space-xs space-y-space-md"><div class="space-y-space-xs"><div class="px-space-sm py-1 text-label-sm font-label-sm uppercase tracking-wider text-[#d3c4bb]/50">Core</div><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-[#d3c4bb]/80 hover:bg-[#3d291c]/50 hover:text-white transition-all group" data-path="dashboard" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">grid_view</span><span class="font-body-sm text-body-sm">Dashboard</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-[#d3c4bb]/80 hover:bg-[#3d291c]/50 hover:text-white transition-all group" data-path="students" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">group</span><span class="font-body-sm text-body-sm">Students</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-[#d3c4bb]/80 hover:bg-[#3d291c]/50 hover:text-white transition-all group" data-path="verification" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">verified_user</span><span class="font-body-sm text-body-sm">Verification</span></div></a></div><div class="space-y-space-xs"><div class="px-space-sm py-1 text-label-sm font-label-sm uppercase tracking-wider text-[#d3c4bb]/50">Commerce &amp; AI</div><a aria-current="page" class="flex items-center justify-between px-space-sm py-1.5 transition-all group bg-primary-fixed text-[#2b1707] font-semibold rounded-lg shadow-sm" data-path="products" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px] text-primary">shopping_bag</span><span class="font-body-sm text-body-sm">Products</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-[#d3c4bb]/80 hover:bg-[#3d291c]/50 hover:text-white transition-all group" data-path="student-deals" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">sell</span><span class="font-body-sm text-body-sm">Student Deals</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-[#d3c4bb]/80 hover:bg-[#3d291c]/50 hover:text-white transition-all group" data-path="search-analytics" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">query_stats</span><span class="font-body-sm text-body-sm">Search Analytics</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-[#d3c4bb]/80 hover:bg-[#3d291c]/50 hover:text-white transition-all group" data-path="ai-monitoring" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">memory</span><span class="font-body-sm text-body-sm">AI Monitoring</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-[#d3c4bb]/80 hover:bg-[#3d291c]/50 hover:text-white transition-all group" data-path="price-tracker" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">trending_down</span><span class="font-body-sm text-body-sm">Price Tracker</span></div></a></div><div class="space-y-space-xs"><div class="px-space-sm py-1 text-label-sm font-label-sm uppercase tracking-wider text-[#d3c4bb]/50">System &amp; Ops</div><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-[#d3c4bb]/80 hover:bg-[#3d291c]/50 hover:text-white transition-all group" data-path="notifications" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">notifications</span><span class="font-body-sm text-body-sm">Notifications</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-[#d3c4bb]/80 hover:bg-[#3d291c]/50 hover:text-white transition-all group" data-path="reports-exports" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">description</span><span class="font-body-sm text-body-sm">Reports &amp; Exports</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-[#d3c4bb]/80 hover:bg-[#3d291c]/50 hover:text-white transition-all group" data-path="activity-logs" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">history</span><span class="font-body-sm text-body-sm">Activity Logs</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-[#d3c4bb]/80 hover:bg-[#3d291c]/50 hover:text-white transition-all group" data-path="settings" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">settings</span><span class="font-body-sm text-body-sm">Settings</span></div></a></div></nav></div><div class="p-space-sm space-y-space-xs border-t border-[#3d291c]/60"><div class="p-2.5 rounded-lg bg-[#1b1008] flex items-center justify-between"><div class="flex items-center gap-2"><div class="relative"><div class="w-8 h-8 rounded-full bg-[#523826] flex items-center justify-center text-[#ffdcc5] font-headline-md text-[13px] font-bold border border-[#8d664c]/40">AD</div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-emerald-400 rounded-full ring-2 ring-[#1b1008]"></span></div><div class="flex flex-col"><span class="font-label-md text-label-md text-[#fff8f5] font-semibold leading-tight">Admin</span></div></div><button class="text-[#d3c4bb]/70 hover:text-white transition-colors" title="Sign out" type="button"><span class="material-symbols-outlined text-[20px]">logout</span></button></div></div></aside><div class="pl-64"><header class="fixed top-0 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-margin-desktop left-64"><div class="flex items-center gap-space-sm"><span class="font-body-md text-body-md text-on-surface-variant">ScholarSavings</span><span class="font-body-sm text-body-sm text-outline">/</span><span class="font-body-md text-body-md text-on-surface-variant">Admin</span><span class="font-body-sm text-body-sm text-outline">/</span><span class="font-title-md text-title-md text-on-surface">Products</span></div><div class="flex items-center gap-space-md"><div class="relative flex items-center w-80"><span class="material-symbols-outlined absolute left-3 text-outline text-[18px]">search</span><input class="w-full pl-9 pr-4 py-space-xs bg-surface-container-low rounded-lg text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:bg-surface-container transition-all" placeholder="Search products, SKU, stores..." type="text"></div><button class="flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-primary-container text-surface-container-lowest font-label-md text-label-md hover:bg-primary transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">add</span>Add Product</button><div class="flex items-center gap-space-sm pl-space-xs"><button aria-label="Notifications" class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-background min-h-screen px-margin-desktop"><div class="flex flex-col w-full pb-16">
+<!-- Toast Notification Hub -->
+<div class="fixed top-20 right-8 z-50 flex flex-col gap-space-xs pointer-events-none" id="toast-hub"></div>
+<!-- Operational Alert / Error Banner (Dynamically toggleable) -->
+<div class="hidden mb-space-md bg-surface-container-high text-on-surface rounded-xl p-space-md flex items-center justify-between shadow-sm" id="api-error-banner">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">error</span>
+<span class="font-body-md text-body-md" id="api-error-text">Unable to sync catalog feed with downstream vendor clusters. Showing cached snapshot.</span>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface font-label-md text-label-md" onclick="window.dismissErrorBanner()" type="button">Dismiss</button>
+</div>
+<!-- PAGE HEADER & TELEMETRY STRIP -->
+<section class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col max-w-3xl">
+<div class="flex items-center gap-space-xs mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Inventory Operations</span>
+<span class="text-outline text-label-sm">•</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold">Live Pipeline</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Product Catalog &amp; Inventory</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+        Manage curated hardware, laptops, software, and study essentials. Sync pricing and student discount margins across Amazon, Best Buy, and Apple Store.
+      </p>
+</div>
+<!-- Telemetry Pills & Quick CTA -->
+<div class="flex flex-wrap items-center gap-space-xs">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container text-primary">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Catalog Cluster: Active</span>
+</div>
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary">sync</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Sync: 15m Interval</span>
+</div>
+<button class="flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-primary text-background font-label-md text-label-md hover:bg-primary-container shadow-sm transition-all ml- space-xs" onclick="window.openProductModal('add')" type="button">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+        Add Product
+      </button>
+</div>
+</section>
+<!-- TOP PRODUCT STATISTICS CARDS (4-Column Bento Metric Row) -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop mb-space-xl" data-bind="catalog-stats">
+<!-- Card 1 -->
+<div class="bg-surface-container rounded-xl p-space-lg flex flex-col justify-between shadow-sm relative overflow-hidden group">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Total Products</span>
+<span class="font-display text-display text-primary mt-1 tracking-tight" id="stat-total-count">0</span>
+</div>
+<div class="w-11 h-11 rounded-lg bg-surface-container-high flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">inventory_2</span>
+</div>
+</div>
+<div class="flex items-center justify-between mt-space-md pt-space-xs">
+<span class="font-label-sm text-label-sm text-on-secondary-fixed font-semibold px-2 py-0.5 rounded bg-primary-fixed">+124 this month</span>
+<span class="font-body-sm text-body-sm text-outline">Across 4 retail feeds</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container rounded-xl p-space-lg flex flex-col justify-between shadow-sm relative overflow-hidden group">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Active Listings</span>
+<span class="font-display text-display text-primary mt-1 tracking-tight" id="stat-active-count">0</span>
+</div>
+<div class="w-11 h-11 rounded-lg bg-surface-container-high flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">check_circle</span>
+</div>
+</div>
+<div class="flex items-center justify-between mt-space-md pt-space-xs">
+<span class="font-label-sm text-label-sm text-primary font-semibold px-2 py-0.5 rounded bg-secondary-container">93.4% published</span>
+<span class="font-body-sm text-body-sm text-outline">Live student deals</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container rounded-xl p-space-lg flex flex-col justify-between shadow-sm relative overflow-hidden group">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Inactive &amp; Drafts</span>
+<span class="font-display text-display text-on-surface mt-1 tracking-tight" id="stat-inactive-count">0</span>
+</div>
+<div class="w-11 h-11 rounded-lg bg-surface-container-high flex items-center justify-center text-outline group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">visibility_off</span>
+</div>
+</div>
+<div class="flex items-center justify-between mt-space-md pt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant px-2 py-0.5 rounded bg-surface-container-high font-medium">Pending price audit</span>
+<span class="font-body-sm text-body-sm text-outline">Draft &amp; unlisted</span>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container rounded-xl p-space-lg flex flex-col justify-between shadow-sm relative overflow-hidden group">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Out-of-Stock</span>
+<span class="font-display text-display text-primary mt-1 tracking-tight" id="stat-out-of-stock">0</span>
+</div>
+<div class="w-11 h-11 rounded-lg bg-surface-container-high flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">production_quantity_limits</span>
+</div>
+</div>
+<div class="flex items-center justify-between mt-space-md pt-space-xs">
+<span class="font-label-sm text-label-sm text-primary font-semibold px-2 py-0.5 rounded bg-primary-fixed">18 re-stock alerts</span>
+<span class="font-body-sm text-body-sm text-outline">Triggered today</span>
+</div>
+</div>
+</section>
+<!-- ADVANCED SEARCH, FILTER & SORT TOOLBAR -->
+<section class="bg-surface-container-low rounded-xl p-space-md mb-space-lg shadow-sm">
+<div class="flex flex-col gap-space-md">
+<!-- Search & High-Level Filters Row -->
+<div class="flex flex-col lg:flex-row items-stretch lg:items-center gap-space-md">
+<!-- Search Bar with Live Debounce Hook -->
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full pl-11 pr-4 py-2.5 bg-surface-container rounded-lg text-on-surface placeholder:text-outline font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest transition-all" id="filter-search-input" oninput="window.handleSearchInput(event)" placeholder="Search product by name, brand, store, SKU..." type="text">
+<button class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface" id="clear-search-btn" onclick="window.clearSearchField()" type="button">
+<span class="material-symbols-outlined text-[18px]">cancel</span>
+</button>
+</div>
+<!-- Filter Selects -->
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:flex items-center gap-space-sm">
+<!-- Category -->
+<div class="relative">
+<select class="w-full lg:w-44 px-3 py-2.5 bg-surface-container rounded-lg font-body-sm text-body-sm text-on-surface appearance-none pr-8 cursor-pointer focus:outline-none focus:bg-surface-container-lowest" id="filter-category" onchange="window.applyFilters()">
+<option value="">All Categories</option>
+<option value="Laptops &amp; Computing">Laptops &amp; Computing</option>
+<option value="Audio &amp; Tech">Audio &amp; Tech</option>
+<option value="Tablets &amp; E-Readers">Tablets &amp; E-Readers</option>
+<option value="Campus Gear">Campus Gear</option>
+<option value="Software &amp; Tools">Software &amp; Tools</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+<!-- Brand -->
+<div class="relative">
+<select class="w-full lg:w-36 px-3 py-2.5 bg-surface-container rounded-lg font-body-sm text-body-sm text-on-surface appearance-none pr-8 cursor-pointer focus:outline-none focus:bg-surface-container-lowest" id="filter-brand" onchange="window.applyFilters()">
+<option value="">All Brands</option>
+<option value="Apple">Apple</option>
+<option value="Dell">Dell</option>
+<option value="Sony">Sony</option>
+<option value="Logitech">Logitech</option>
+<option value="Lenovo">Lenovo</option>
+<option value="Anker">Anker</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+<!-- Store -->
+<div class="relative">
+<select class="w-full lg:w-40 px-3 py-2.5 bg-surface-container rounded-lg font-body-sm text-body-sm text-on-surface appearance-none pr-8 cursor-pointer focus:outline-none focus:bg-surface-container-lowest" id="filter-store" onchange="window.applyFilters()">
+<option value="">All Stores</option>
+<option value="Amazon EDU">Amazon EDU</option>
+<option value="Best Buy Student">Best Buy Student</option>
+<option value="Apple Education">Apple Education</option>
+<option value="B&amp;H Photo">B&amp;H Photo</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+<!-- Status -->
+<div class="relative">
+<select class="w-full lg:w-32 px-3 py-2.5 bg-surface-container rounded-lg font-body-sm text-body-sm text-on-surface appearance-none pr-8 cursor-pointer focus:outline-none focus:bg-surface-container-lowest" id="filter-status" onchange="window.applyFilters()">
+<option value="">All Statuses</option>
+<option value="Active">Active</option>
+<option value="Inactive">Inactive</option>
+<option value="Draft">Draft</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+<!-- Availability -->
+<div class="relative">
+<select class="w-full lg:w-36 px-3 py-2.5 bg-surface-container rounded-lg font-body-sm text-body-sm text-on-surface appearance-none pr-8 cursor-pointer focus:outline-none focus:bg-surface-container-lowest" id="filter-availability" onchange="window.applyFilters()">
+<option value="">All Availability</option>
+<option value="In Stock">In Stock</option>
+<option value="Low Stock">Low Stock</option>
+<option value="Out of Stock">Out of Stock</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Secondary Controls & Export Row -->
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between pt-space-xs gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Sort Catalog:</span>
+<div class="relative">
+<select class="px-3 py-1.5 bg-surface-container rounded-lg font-label-md text-label-md text-on-surface appearance-none pr-7 cursor-pointer focus:outline-none" id="sort-select" onchange="window.applySort()">
+<option value="newest">Sort: Newest Added</option>
+<option value="price_asc">Price: Low to High</option>
+<option value="price_desc">Price: High to Low</option>
+<option value="rating_desc">Highest Rating</option>
+<option value="popular">Most Popular</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[16px]">expand_more</span>
+</div>
+<button class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors ml-space-xs flex items-center gap-1" onclick="window.resetAllFilters()" type="button">
+<span class="material-symbols-outlined text-[16px]">restart_alt</span>
+            Reset Filters
+          </button>
+</div>
+<div class="flex items-center gap-space-sm w-full sm:w-auto justify-end">
+<span class="font-body-sm text-body-sm text-outline" id="active-filter-badge">Showing 0 of 0 items</span>
+<button class="flex items-center gap-space-xs px-space-md py-1.5 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors shadow-sm" onclick="window.exportCatalogCSV()" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+            Export CSV
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- COMPREHENSIVE PRODUCT DATA TABLE CONTAINER -->
+<section class="bg-surface-container rounded-xl shadow-sm overflow-hidden flex flex-col mb-space-lg">
+<!-- Batch Action Toolbar (Appears when rows selected) -->
+<div class="hidden bg-primary px-space-lg py-2.5 text-on-primary flex items-center justify-between animate-fadeIn" id="batch-action-bar">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px]">check_box</span>
+<span class="font-label-md text-label-md" id="batch-count-label">2 items selected</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-sm py-1 bg-surface/20 rounded font-label-sm text-label-sm hover:bg-surface/30" onclick="window.batchSetStatus(true)" type="button">Set Active</button>
+<button class="px-space-sm py-1 bg-surface/20 rounded font-label-sm text-label-sm hover:bg-surface/30" onclick="window.batchSetStatus(false)" type="button">Set Inactive</button>
+<button class="px-space-sm py-1 bg-error-container text-on-error-container rounded font-label-sm text-label-sm hover:opacity-90" onclick="window.batchDelete()" type="button">Delete Selected</button>
+</div>
+</div>
+<!-- Live Table Element -->
+<div class="overflow-x-auto min-h-[380px] relative">
+<!-- Loading Overlay -->
+<div class="hidden absolute inset-0 bg-surface-container/70 backdrop-blur-xs flex flex-col items-center justify-center z-20" id="table-loading-spinner">
+<div class="w-9 h-9 rounded-full bg-primary animate-spin mb-space-sm flex items-center justify-center">
+<span class="material-symbols-outlined text-background text-[20px]">sync</span>
+</div>
+<span class="font-label-md text-label-md text-primary font-medium">Synchronizing Products...</span>
+</div>
+<table class="w-full text-left border-collapse" id="products-table">
+<thead>
+<tr class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-space-md pl-space-lg pr-space-sm w-10">
+<input class="w-4 h-4 rounded bg-surface-container-low text-primary accent-primary cursor-pointer" id="select-all-checkbox" onchange="window.toggleSelectAll(this)" type="checkbox">
+</th>
+<th class="py-space-md px-space-sm min-w-[280px]">Product / Spec</th>
+<th class="py-space-md px-space-sm min-w-[150px]">Category</th>
+<th class="py-space-md px-space-sm min-w-[140px]">Store &amp; Channel</th>
+<th class="py-space-md px-space-sm min-w-[120px]">Current Price</th>
+<th class="py-space-md px-space-sm min-w-[130px]">MSRP &amp; Discount</th>
+<th class="py-space-md px-space-sm min-w-[130px]">Student Rating</th>
+<th class="py-space-md px-space-sm min-w-[120px]">Inventory</th>
+<th class="py-space-md px-space-sm min-w-[100px]">Status</th>
+<th class="py-space-md pr-space-lg pl-space-sm text-right min-w-[110px]">Actions</th>
+</tr>
+</thead>
+<tbody class="font-body-sm text-body-sm text-on-surface divide-y-0" id="products-table-body"></tbody>
+</table>
+<!-- Empty State Container -->
+<div class="hidden py-space-xl px-space-md flex flex-col items-center justify-center text-center" id="table-empty-state">
+<div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center text-outline mb-space-sm">
+<span class="material-symbols-outlined text-[32px]">manage_search</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">No products available matching criteria</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md mt-1">
+          Adjust your active query, categories, stores, or reset filters to display products from the ScholarSavings directory.
+        </p>
+<button class="mt-space-md px-space-md py-2 rounded-lg bg-primary text-background font-label-md text-label-md hover:bg-primary-container transition-colors" onclick="window.resetAllFilters()" type="button">
+          Clear All Filters
+        </button>
+</div>
+</div>
+<!-- TABLE FOOTER & PAGINATION -->
+<div class="px-space-lg py-space-md bg-surface-container-high flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-md">
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="pagination-summary">
+          Showing <strong class="text-on-surface">0</strong> to <strong class="text-on-surface">0</strong> of <strong class="text-on-surface">0</strong> products
+        </span>
+<div class="flex items-center gap-space-xs">
+<label class="font-label-sm text-label-sm text-outline" for="rows-per-page">Rows per page:</label>
+<select class="bg-surface-container px-2 py-1 rounded text-body-sm font-body-sm text-on-surface cursor-pointer focus:outline-none" id="rows-per-page" onchange="window.handleRowsPerPageChange(this.value)">
+<option value="10">10</option>
+<option value="20">20</option>
+<option value="50">50</option>
+</select>
+</div>
+</div>
+<!-- Pagination Nav Controls -->
+<nav aria-label="Pagination" class="flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center bg-surface-container text-on-surface-variant hover:bg-surface-container-lowest transition-colors disabled:opacity-40" disabled="" onclick="window.navigatePage('prev')" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center bg-primary text-background font-label-md text-label-md" type="button">1</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center bg-surface-container text-on-surface hover:bg-surface-container-lowest transition-colors font-label-md text-label-md" onclick="window.navigatePage(2)" type="button">2</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center bg-surface-container text-on-surface hover:bg-surface-container-lowest transition-colors font-label-md text-label-md" onclick="window.navigatePage(3)" type="button">3</button>
+<span class="px-1 text-outline font-label-sm text-label-sm">…</span>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center bg-surface-container text-on-surface hover:bg-surface-container-lowest transition-colors font-label-md text-label-md" onclick="window.navigatePage(966)" type="button">966</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center bg-surface-container text-on-surface-variant hover:bg-surface-container-lowest transition-colors" onclick="window.navigatePage('next')" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</nav>
+</div>
+</section>
+<!-- QUICK PRODUCT DETAIL MODAL (ANALYTICS & SYNC STATUS) -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/40 backdrop-blur-sm p-4" id="quick-detail-modal">
+<div class="bg-surface-container-high rounded-xl max-w-xl w-full p-space-lg shadow-xl overflow-hidden animate-fadeIn relative">
+<div class="flex items-start justify-between mb-space-md">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Telemetry Details</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface" id="quick-modal-title">Product Intel</h3>
+</div>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-outline hover:text-on-surface hover:bg-surface-container transition-colors" onclick="window.closeQuickModal()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="grid grid-cols-2 gap-space-md bg-surface-container rounded-lg p-space-md mb-space-md">
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase">Active Student Watchers</span>
+<p class="font-headline-sm text-headline-sm text-primary font-bold" id="quick-modal-watchers">0 Students</p>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase">Historical Low</span>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold" id="quick-modal-lowest">$0.00 (No data yet)</p>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase">Vendor Response Latency</span>
+<p class="font-body-md text-body-md text-on-surface font-medium">142ms • SSL Verified</p>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase">Last Price Verification</span>
+<p class="font-body-md text-body-md text-on-surface font-medium">6 minutes ago</p>
+</div>
+</div>
+<div class="flex justify-end gap-space-sm">
+<button class="px-space-md py-2 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-highest transition-colors" onclick="window.closeQuickModal()" type="button">
+          Close
+        </button>
+</div>
+</div>
+</div>
+<!-- INTERACTIVE ADD / EDIT PRODUCT MODAL -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/40 backdrop-blur-sm p-4 overflow-y-auto" id="product-form-modal">
+<div class="bg-surface-container rounded-xl max-w-3xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden my-auto animate-fadeIn">
+<!-- Modal Header -->
+<div class="px-space-lg py-space-md bg-surface-container-high flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]" id="modal-header-icon">inventory_2</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold" id="product-modal-title">Add New Product</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Update item metadata, retailer feeds, and student discount formulas.</p>
+</div>
+</div>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-outline hover:text-on-surface hover:bg-surface-container transition-colors" onclick="window.closeProductModal()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Modal Body (Scrollable) -->
+<form class="p-space-lg overflow-y-auto flex flex-col gap-space-lg" id="product-upsert-form" onsubmit="window.handleProductFormSubmit(event)">
+<input id="form-product-id" type="hidden" value="">
+<!-- Segment 1: Basic Information -->
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold mb-space-xs block">1. Basic Information</span>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="md:col-span-2">
+<label class="block font-label-md text-label-md text-on-surface mb-1" for="form-product-name">Product Title *</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest transition-colors" id="form-product-name" placeholder="e.g. Apple MacBook Air M3 15&quot; 16GB/512GB" required="" type="text">
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1" for="form-product-brand">Brand *</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest transition-colors" id="form-product-brand" placeholder="Apple, Sony, Dell..." required="" type="text">
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1" for="form-product-sku">SKU / Catalog ID *</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest transition-colors" id="form-product-sku" placeholder="MBA-M3-15-512" required="" type="text">
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1" for="form-product-category">Category *</label>
+<select class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest transition-colors" id="form-product-category" required="">
+<option value="Laptops &amp; Computing">Laptops &amp; Computing</option>
+<option value="Audio &amp; Tech">Audio &amp; Tech</option>
+<option value="Tablets &amp; E-Readers">Tablets &amp; E-Readers</option>
+<option value="Campus Gear">Campus Gear</option>
+<option value="Software &amp; Tools">Software &amp; Tools</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1" for="form-product-store">Partner Store *</label>
+<select class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest transition-colors" id="form-product-store" required="">
+<option value="Apple Education">Apple Education</option>
+<option value="Amazon EDU">Amazon EDU</option>
+<option value="Best Buy Student">Best Buy Student</option>
+<option value="B&amp;H Photo">B&amp;H Photo</option>
+</select>
+</div>
+<div class="md:col-span-2">
+<label class="block font-label-md text-label-md text-on-surface mb-1" for="form-product-url">Affiliate Destination URL</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest transition-colors" id="form-product-url" placeholder="https://apple.com/us-edu/shop/buy-mac/macbook-air" type="url">
+</div>
+</div>
+</div>
+<!-- Segment 2: Pricing & Auto-Calculated Margin -->
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold mb-space-xs block">2. Pricing &amp; Student Margin</span>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md bg-surface-container-low p-space-md rounded-lg">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1" for="form-current-price">Current Student Price ($) *</label>
+<input class="w-full px-3 py-2 bg-surface-container rounded-lg text-primary font-title-md text-title-md font-bold focus:outline-none focus:bg-surface-container-lowest" id="form-current-price" oninput="window.calcDiscountMargin()" placeholder="1199.00" required="" step="0.01" type="number">
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1" for="form-original-price">Original MSRP ($) *</label>
+<input class="w-full px-3 py-2 bg-surface-container rounded-lg text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest" id="form-original-price" oninput="window.calcDiscountMargin()" placeholder="1299.00" required="" step="0.01" type="number">
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1">Calculated Student Savings</label>
+<div class="flex items-center h-10 px-3 bg-surface-container-high rounded-lg text-primary font-label-md text-label-md font-bold">
+<span id="form-calc-discount" class="">0% OFF ($0.00 saved)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Segment 3: Inventory & Media -->
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold mb-space-xs block">3. Inventory &amp; Specifications</span>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1" for="form-availability">Stock Availability *</label>
+<select class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-on-surface font-body-sm text-body-sm focus:outline-none" id="form-availability">
+<option value="In Stock">In Stock</option>
+<option value="Low Stock">Low Stock</option>
+<option value="Out of Stock">Out of Stock</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1" for="form-stock-count">Inventory Quantity</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-on-surface font-body-sm text-body-sm focus:outline-none" id="form-stock-count" min="0" type="number" value="25">
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1" for="form-image-url">Thumbnail Asset URL</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-on-surface font-body-sm text-body-sm focus:outline-none" id="form-image-url" placeholder="https://assets.scholarsavings.edu/prod.png" type="text">
+</div>
+</div>
+</div>
+<!-- Segment 4: Reviews & Status Switch -->
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold mb-space-xs block">4. Rating &amp; Publication Status</span>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md items-center">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1" for="form-rating">Rating (0.0 to 5.0)</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-on-surface font-body-sm text-body-sm focus:outline-none" id="form-rating" max="5" min="0" step="0.1" type="number" value="4.8">
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1" for="form-review-count">Review Count</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-on-surface font-body-sm text-body-sm focus:outline-none" id="form-review-count" min="0" type="number" value="120">
+</div>
+<div class="flex flex-col">
+<span class="block font-label-md text-label-md text-on-surface mb-1">Publish to Student App</span>
+<label class="inline-flex items-center gap-2 cursor-pointer mt-1">
+<input checked="" class="w-4 h-4 rounded text-primary accent-primary" id="form-status-active" type="checkbox">
+<span class="font-body-sm text-body-sm text-on-surface font-medium">List as Active deal</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Modal Actions Footer -->
+<div class="pt-space-md flex items-center justify-end gap-space-sm bg-surface-container">
+<button class="px-space-md py-2 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-surface-container-highest transition-colors" onclick="window.closeProductModal()" type="button">
+            Cancel
+          </button>
+<button class="px-space-lg py-2 rounded-lg bg-primary text-background font-label-md text-label-md hover:bg-primary-container shadow-sm transition-colors flex items-center gap-1.5" id="form-submit-btn" type="submit">
+<span class="material-symbols-outlined text-[18px]">save</span>
+            Save Product
+          </button>
+</div>
+</form>
+</div>
+</div>
+<!-- DELETE CONFIRMATION DIALOG -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/40 backdrop-blur-sm p-4" id="delete-confirm-modal">
+<div class="bg-surface-container rounded-xl max-w-md w-full p-space-lg shadow-2xl flex flex-col animate-fadeIn">
+<div class="w-12 h-12 rounded-full bg-error-container text-on-error-container flex items-center justify-center mb-space-sm">
+<span class="material-symbols-outlined text-[26px]">delete_forever</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Delete Product?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1.5" id="delete-prompt-message">
+        Are you sure you want to delete this product? This action cannot be undone and will remove price tracking alerts for 342 students.
+      </p>
+<div class="mt-space-lg flex items-center justify-end gap-space-sm">
+<button class="px-space-md py-2 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-surface-container-highest transition-colors" onclick="window.closeDeleteModal()" type="button">
+          Cancel
+        </button>
+<button class="px-space-md py-2 rounded-lg bg-primary text-background font-label-md text-label-md hover:bg-primary-container transition-colors shadow-sm" id="confirm-delete-btn" onclick="window.executeProductDelete()" type="button">
+          Delete Product
+        </button>
+</div>
+</div>
+</div>
+</div>
+<!-- CLIENT APPLICATION SCRIPT: REST API SIMULATION, FILTERS, REACTIVITY -->
+<script>
+(function() {
+  // In-Memory Database representing GET /api/admin/products
+  const api = window.ScholarSavingsAPI;
+  if (!api) return;
+
+  let catalogProducts = [];
+  let selectedProductIdToDelete = null;
+  let searchDebounceTimer = null;
+  let currentPage = 1;
+  let rowsPerPage = 10;
+  let realtimeSocket = null;
+
+  function formatMoney(value) {
+    const num = Number(value);
+    if (!Number.isFinite(num) || num === 0 && value === undefined) return "N/A";
+    if (!Number.isFinite(num)) return "N/A";
+    return `$${num.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+  }
+
+  function formatCompactNumber(value) {
+    const num = Number(value || 0);
+    if (!Number.isFinite(num)) return 0;
+    return num.toLocaleString();
+  }
+
+  function escapeHtml(value) {
+    return String(value ?? "").replace(/[&<>"']/g, (char) => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    }[char]));
+  }
+
+  function normalizeProduct(product = {}) {
+    const price = Number(product.price ?? 0) || 0;
+    const original = Number(product.original_price ?? product.originalPrice ?? price) || 0;
+    const rating = Number(product.rating ?? 0) || 0;
+    const reviews = Number(product.reviews ?? 0) || 0;
+    const stockCount = Number(product.stock_count ?? product.stockCount ?? 0) || 0;
+    const discountPercent = original > 0 ? Math.max(0, Math.round(((original - price) / original) * 100)) : 0;
+    const availability = (product.availability || "N/A").trim() || "N/A";
+    return {
+      id: product.id,
+      name: product.name || "Unnamed Product",
+      brand: product.brand || "N/A",
+      category: product.category || "N/A",
+      source: product.source || product.store || "N/A",
+      store: product.source || product.store || "N/A",
+      storeUrl: product.url || product.storeUrl || "#",
+      price,
+      originalPrice: original,
+      discountBadge: discountPercent > 0 ? `${discountPercent}% OFF` : "Standard",
+      rating: rating > 0 ? rating : null,
+      reviews,
+      availability,
+      stockCount,
+      active: product.active !== false,
+      searches: Number(product.searches ?? 0) || 0,
+      unique_students: Number(product.unique_students ?? product.uniqueStudents ?? 0) || 0,
+      last_searched: product.last_searched || null,
+      sku: product.sku || (product.name ? product.name.slice(0, 12).toUpperCase() : "N/A"),
+      image_url: product.image_url || "",
+      watchers: Number(product.unique_students ?? product.uniqueStudents ?? 0) || 0,
+      created_at: product.created_at || null,
+    };
+  }
+
+  function orderRows(rows) {
+    const sortValue = document.getElementById("sort-select")?.value || "newest";
+    const products = [...rows];
+    switch (sortValue) {
+      case "price-low":
+        products.sort((a, b) => Number(a.price || 0) - Number(b.price || 0));
+        break;
+      case "price-high":
+        products.sort((a, b) => Number(b.price || 0) - Number(a.price || 0));
+        break;
+      case "rating":
+        products.sort((a, b) => Number(b.rating || 0) - Number(a.rating || 0));
+        break;
+      case "searches":
+        products.sort((a, b) => Number(b.searches || 0) - Number(a.searches || 0));
+        break;
+      case "newest":
+      default:
+        products.sort((a, b) => new Date(b.created_at || 0) - new Date(a.created_at || 0));
+    }
+    return products;
+  }
+
+  function getFilters() {
+    return {
+      search: (document.getElementById("filter-search-input")?.value || "").trim(),
+      category: document.getElementById("filter-category")?.value || "",
+      brand: document.getElementById("filter-brand")?.value || "",
+      source: document.getElementById("filter-store")?.value || "",
+      status: document.getElementById("filter-status")?.value || "",
+      availability: document.getElementById("filter-availability")?.value || "",
+    };
+  }
+
+  function isProductVisible(product, filters) {
+    const haystack = `${product.name} ${product.brand} ${product.source} ${product.sku}`.toLowerCase();
+    if (filters.search && !haystack.includes(filters.search.toLowerCase())) return false;
+    if (filters.category && product.category !== filters.category) return false;
+    if (filters.brand && product.brand !== filters.brand) return false;
+    if (filters.source && product.source !== filters.source) return false;
+    if (filters.status) {
+      const isActive = Boolean(product.active);
+      if (filters.status === "Active" && !isActive) return false;
+      if (filters.status === "Inactive" && isActive) return false;
+    }
+    if (filters.availability && product.availability !== filters.availability) return false;
+    return true;
+  }
+
+  function updateStatsDisplay(stats = null) {
+    const totalEl = document.getElementById("stat-total-count");
+    const activeEl = document.getElementById("stat-active-count");
+    const inactiveEl = document.getElementById("stat-inactive-count");
+    const outEl = document.getElementById("stat-out-of-stock");
+
+    const source = stats || {};
+    const total = Number(source.total_products ?? catalogProducts.length ?? 0) || 0;
+    const active = Number(source.active_listings ?? catalogProducts.filter((p) => p.active).length ?? 0) || 0;
+    const inactive = Number(source.inactive_products ?? catalogProducts.filter((p) => !p.active).length ?? 0) || 0;
+    const out = Number(source.out_of_stock ?? catalogProducts.filter((p) => /out of stock/i.test(String(p.availability || ""))).length ?? 0) || 0;
+
+    if (totalEl) totalEl.textContent = total.toLocaleString();
+    if (activeEl) activeEl.textContent = active.toLocaleString();
+    if (inactiveEl) inactiveEl.textContent = inactive.toLocaleString();
+    if (outEl) outEl.textContent = out.toLocaleString();
+
+    const badge = document.getElementById("active-filter-badge");
+    if (badge) {
+      const visibleCount = catalogProducts.filter((product) => isProductVisible(product, getFilters())).length;
+      badge.textContent = `Showing ${visibleCount} of ${total} items`;
+    }
+  }
+
+  function updatePaginationDetails(totalItems = 0) {
+    const summary = document.getElementById("pagination-summary");
+    if (!summary) return;
+    const start = totalItems === 0 ? 0 : (currentPage - 1) * rowsPerPage + 1;
+    const end = Math.min(currentPage * rowsPerPage, totalItems);
+    const total = Number(totalItems || 0);
+    summary.innerHTML = `Showing <strong class="text-on-surface">${start}</strong> to <strong class="text-on-surface">${end}</strong> of <strong class="text-on-surface">${total.toLocaleString()}</strong> products`;
+
+    const prevBtn = document.querySelector('button[onclick="window.navigatePage('prev')"]');
+    const nextBtn = document.querySelector('button[onclick="window.navigatePage('next')"]');
+    if (prevBtn) prevBtn.disabled = currentPage <= 1 || totalItems === 0;
+    if (nextBtn) nextBtn.disabled = currentPage * rowsPerPage >= totalItems || totalItems === 0;
+
+    const pageButtons = [...document.querySelectorAll('nav[aria-label="Pagination"] button')].filter((button) => button.textContent.trim() !== "…");
+    pageButtons.forEach((button) => {
+      const pageValue = Number(button.textContent.trim());
+      if (Number.isFinite(pageValue)) {
+        button.className = `w-8 h-8 rounded-lg flex items-center justify-center ${pageValue === currentPage ? "bg-primary text-background font-label-md text-label-md" : "bg-surface-container text-on-surface hover:bg-surface-container-lowest transition-colors font-label-md text-label-md"}`;
+      }
+    });
+  }
+
+  function renderTableRows() {
+    const tbody = document.getElementById("products-table-body");
+    const emptyState = document.getElementById("table-empty-state");
+    if (!tbody) return;
+
+    const filteredRows = orderRows(catalogProducts).filter((product) => isProductVisible(product, getFilters()));
+    tbody.innerHTML = "";
+
+    if (!filteredRows.length) {
+      if (emptyState) emptyState.classList.remove("hidden");
+      tbody.innerHTML = "";
+      const total = Number(document.getElementById("stat-total-count")?.textContent?.replace(/[^0-9]/g, "") || 0);
+      if (total === 0) {
+        emptyState.innerHTML = `
+          <div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center text-outline mb-space-sm">
+            <span class="material-symbols-outlined text-[32px]">manage_search</span>
+          </div>
+          <h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">No products have been added</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant max-w-md mt-1">Add a product to populate the catalog with live database records.</p>
+          <button class="mt-space-md px-space-md py-2 rounded-lg bg-primary text-background font-label-md text-label-md hover:bg-primary-container transition-colors" onclick="window.openProductModal('add')" type="button">Add Product</button>
+        `;
+      } else {
+        emptyState.innerHTML = `
+          <div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center text-outline mb-space-sm">
+            <span class="material-symbols-outlined text-[32px]">manage_search</span>
+          </div>
+          <h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">No products available matching criteria</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant max-w-md mt-1">Adjust your active query, categories, stores, or reset filters to display products from the ScholarSavings directory.</p>
+          <button class="mt-space-md px-space-md py-2 rounded-lg bg-primary text-background font-label-md text-label-md hover:bg-primary-container transition-colors" onclick="window.resetAllFilters()" type="button">Clear All Filters</button>
+        `;
+      }
+      return;
+    }
+
+    if (emptyState) emptyState.classList.add("hidden");
+
+    filteredRows.forEach((prod) => {
+      const tr = document.createElement("tr");
+      tr.className = `hover:bg-surface-container-low transition-colors group ${!prod.active ? "opacity-80" : ""}`;
+      tr.setAttribute("data-product-id", String(prod.id));
+
+      const productName = escapeHtml(prod.name || "Unnamed Product");
+      const brand = escapeHtml(prod.brand || "N/A");
+      const source = escapeHtml(prod.source || "N/A");
+      const price = formatMoney(prod.price);
+      const original = formatMoney(prod.originalPrice);
+      const rating = prod.rating ? Number(prod.rating).toFixed(1) : "N/A";
+      const reviews = Number(prod.reviews || 0).toLocaleString();
+      const availabilityClass = /out of stock/i.test(String(prod.availability || "")) ? 'bg-surface-container-high text-on-surface-variant' : /low stock/i.test(String(prod.availability || "")) ? 'bg-secondary-fixed text-primary' : 'bg-secondary-container text-on-secondary-container';
+      const dotClass = /out of stock/i.test(String(prod.availability || "")) ? 'bg-outline' : /low stock/i.test(String(prod.availability || "")) ? 'bg-primary animate-ping' : 'bg-primary';
+      const statusLabel = prod.active ? "Active" : "Inactive";
+      const productLink = prod.storeUrl && prod.storeUrl !== "#" ? prod.storeUrl : "#";
+      const lastSearched = prod.last_searched ? new Date(prod.last_searched).toLocaleString() : "N/A";
+
+      tr.innerHTML = `
+        <td class="py-space-md pl-space-lg pr-space-sm align-middle">
+          <input type="checkbox" class="row-checkbox w-4 h-4 rounded bg-surface-container-low text-primary accent-primary cursor-pointer" onchange="window.handleRowSelectionChange()" />
+        </td>
+        <td class="py-space-md px-space-sm align-middle">
+          <div class="flex items-center gap-space-sm">
+            <div class="w-12 h-12 rounded-lg bg-surface-container-highest overflow-hidden flex-shrink-0 flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px] text-outline">devices</span>
+            </div>
+            <div class="flex flex-col min-w-0">
+              <span class="font-title-md text-title-md text-on-surface font-semibold truncate hover:text-primary cursor-pointer" onclick="window.viewProductQuickDetails('${prod.id}')">${productName}</span>
+              <div class="flex items-center gap-space-xs mt-0.5">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">${brand}</span>
+                <span class="text-outline text-label-sm">&bull;</span>
+                <span class="font-label-sm text-label-sm text-outline">SKU: ${escapeHtml(prod.sku || "N/A")}</span>
+              </div>
+            </div>
+          </div>
+        </td>
+        <td class="py-space-md px-space-sm align-middle">
+          <span class="px-2.5 py-1 rounded-md bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">${escapeHtml(prod.category || "N/A")}</span>
+        </td>
+        <td class="py-space-md px-space-sm align-middle">
+          <div class="flex flex-col">
+            <span class="font-body-md text-body-md font-medium text-on-surface">${source}</span>
+            <a href="${productLink}" target="_blank" class="font-label-sm text-label-sm text-primary hover:underline flex items-center gap-0.5 mt-0.5">
+              ${source === "N/A" ? "No link" : "Portal Feed"} <span class="material-symbols-outlined text-[13px]">north_east</span>
+            </a>
+          </div>
+        </td>
+        <td class="py-space-md px-space-sm align-middle">
+          <span class="font-headline-sm text-headline-sm text-primary font-bold">${price}</span>
+        </td>
+        <td class="py-space-md px-space-sm align-middle">
+          <div class="flex flex-col">
+            <span class="line-through text-outline font-body-sm text-body-sm">${original}</span>
+            <span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-primary font-semibold px-2 py-0.5 rounded bg-primary-fixed w-max mt-0.5">${escapeHtml(prod.discountBadge || "Standard")}</span>
+          </div>
+        </td>
+        <td class="py-space-md px-space-sm align-middle">
+          <div class="flex items-center gap-1">
+            <span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="font-title-md text-title-md font-semibold text-on-surface">${rating}</span>
+            <span class="text-outline font-body-sm text-body-sm">(${reviews})</span>
+          </div>
+        </td>
+        <td class="py-space-md px-space-sm align-middle">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full ${availabilityClass} font-label-sm text-label-sm font-semibold">
+            <span class="w-1.5 h-1.5 rounded-full ${dotClass}"></span>
+            ${escapeHtml(prod.availability || "N/A")} (${formatCompactNumber(prod.stockCount)})
+          </span>
+        </td>
+        <td class="py-space-md px-space-sm align-middle">
+          <button type="button" onclick="window.toggleProductStatus('${prod.id}', this)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high ${prod.active ? "text-primary hover:bg-primary-fixed" : "text-outline hover:text-primary"} transition-colors font-label-sm text-label-sm font-medium">
+            <span class="material-symbols-outlined text-[14px]">${prod.active ? "toggle_on" : "toggle_off"}</span>
+            ${statusLabel}
+          </button>
+        </td>
+        <td class="py-space-md pr-space-lg pl-space-sm align-middle text-right">
+          <div class="inline-flex items-center gap-1">
+            <button type="button" onclick="window.openProductModal('edit', '${prod.id}')" title="Edit Product" class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors">
+              <span class="material-symbols-outlined text-[18px]">edit</span>
+            </button>
+            <button type="button" onclick="window.viewProductQuickDetails('${prod.id}')" title="View Analytics" class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors">
+              <span class="material-symbols-outlined text-[18px]">analytics</span>
+            </button>
+            <button type="button" onclick="window.promptDeleteProduct('${prod.id}', '${productName.replace(/'/g, "\'")}')" title="Delete" class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-error hover:bg-surface-container-high transition-colors">
+              <span class="material-symbols-outlined text-[18px]">delete</span>
+            </button>
+          </div>
+        </td>
+      `;
+
+      tr.querySelector(".row-checkbox").checked = false;
+      tbody.appendChild(tr);
+      const detailLabel = document.getElementById("quick-modal-watchers");
+      if (detailLabel) detailLabel.textContent = `${formatCompactNumber(prod.unique_students)} Students`;
+    });
+
+    updatePaginationDetails(catalogProducts.length);
+    window.handleRowSelectionChange();
+  }
+
+  async function refreshProducts() {
+    const filters = getFilters();
+    const params = new URLSearchParams({ page: String(currentPage), limit: String(rowsPerPage) });
+    if (filters.search) params.set("search", filters.search);
+    if (filters.category) params.set("category", filters.category);
+    if (filters.brand) params.set("brand", filters.brand);
+    if (filters.source) params.set("source", filters.source);
+    if (filters.status) params.set("active", String(filters.status === "Active"));
+    if (filters.availability) params.set("availability", filters.availability);
+
+    try {
+      const productResponse = await api.request(`/api/admin/products?${params.toString()}`);
+      const statsResponse = await api.request("/api/admin/products/stats");
+      catalogProducts = (productResponse.items || []).map(normalizeProduct);
+      updateStatsDisplay(statsResponse.stats || { total_products: productResponse.total || 0, active_listings: catalogProducts.filter((p) => p.active).length, inactive_products: catalogProducts.filter((p) => !p.active).length, out_of_stock: catalogProducts.filter((p) => /out of stock/i.test(String(p.availability || ""))).length });
+      renderTableRows();
+      updatePaginationDetails(productResponse.total || catalogProducts.length || 0);
+      const summary = document.getElementById("active-filter-badge");
+      if (summary) summary.textContent = `Showing ${catalogProducts.filter((product) => isProductVisible(product, filters)).length} of ${(productResponse.total || catalogProducts.length || 0).toLocaleString()} items`;
+    } catch (error) {
+      console.error("Product fetch failed:", error);
+      catalogProducts = [];
+      renderTableRows();
+      updateStatsDisplay({ total_products: 0, active_listings: 0, inactive_products: 0, out_of_stock: 0 });
+      window.showToast("Catalog sync failed", error.message || "Unable to load live product data.", false);
+    }
+  }
+
+  window.handleSearchInput = function(event) {
+    const clearBtn = document.getElementById("clear-search-btn");
+    if (event.target.value.trim().length > 0) {
+      clearBtn.classList.remove("hidden");
+    } else {
+      clearBtn.classList.add("hidden");
+    }
+    clearTimeout(searchDebounceTimer);
+    searchDebounceTimer = setTimeout(() => {
+      currentPage = 1;
+      refreshProducts();
+    }, 220);
+  };
+
+  window.clearSearchField = function() {
+    const input = document.getElementById("filter-search-input");
+    if (input) input.value = "";
+    document.getElementById("clear-search-btn").classList.add("hidden");
+    currentPage = 1;
+    refreshProducts();
+  };
+
+  window.applyFilters = function() {
+    currentPage = 1;
+    refreshProducts();
+  };
+
+  window.applySort = function() {
+    renderTableRows();
+  };
+
+  window.resetAllFilters = function() {
+    const fields = [
+      "filter-search-input",
+      "filter-category",
+      "filter-brand",
+      "filter-store",
+      "filter-status",
+      "filter-availability",
+      "sort-select"
+    ];
+    fields.forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) {
+        if (id === "sort-select") el.value = "newest";
+        else el.value = "";
+      }
+    });
+    document.getElementById("clear-search-btn")?.classList.add("hidden");
+    currentPage = 1;
+    refreshProducts();
+    window.showToast("Filters Cleared", "Displaying the live catalog dataset.", true);
+  };
+
+  window.openProductModal = function(mode, productId = null) {
+    const modal = document.getElementById("product-form-modal");
+    const form = document.getElementById("product-upsert-form");
+    const title = document.getElementById("product-modal-title");
+    const idInput = document.getElementById("form-product-id");
+    form.reset();
+
+    if (mode === "edit" && productId) {
+      const prod = catalogProducts.find((p) => p.id === productId);
+      if (!prod) return;
+      title.textContent = "Edit Product";
+      idInput.value = String(prod.id);
+      document.getElementById("form-product-name").value = prod.name || "";
+      document.getElementById("form-product-brand").value = prod.brand || "";
+      document.getElementById("form-product-sku").value = prod.sku || "";
+      document.getElementById("form-product-category").value = prod.category || "";
+      document.getElementById("form-product-store").value = prod.source || "";
+      document.getElementById("form-product-url").value = prod.storeUrl && prod.storeUrl !== "#" ? prod.storeUrl : "";
+      document.getElementById("form-current-price").value = prod.price || 0;
+      document.getElementById("form-original-price").value = prod.originalPrice || prod.price || 0;
+      document.getElementById("form-availability").value = prod.availability || "In Stock";
+      document.getElementById("form-stock-count").value = prod.stockCount || 0;
+      document.getElementById("form-rating").value = prod.rating || 0;
+      document.getElementById("form-review-count").value = prod.reviews || 0;
+      document.getElementById("form-status-active").checked = !!prod.active;
+      window.calcDiscountMargin();
+    } else {
+      title.textContent = "Add New Product";
+      idInput.value = "";
+      document.getElementById("form-current-price").value = "";
+      document.getElementById("form-original-price").value = "";
+      document.getElementById("form-calc-discount").textContent = "0% OFF ($0.00 saved)";
+      document.getElementById("form-status-active").checked = true;
+    }
+    modal.classList.remove("hidden");
+  };
+
+  window.closeProductModal = function() {
+    document.getElementById("product-form-modal").classList.add("hidden");
+  };
+
+  window.calcDiscountMargin = function() {
+    const curr = parseFloat(document.getElementById("form-current-price")?.value) || 0;
+    const orig = parseFloat(document.getElementById("form-original-price")?.value) || 0;
+    const calcLabel = document.getElementById("form-calc-discount");
+    if (!calcLabel) return;
+
+    if (orig > 0 && curr <= orig) {
+      const saved = orig - curr;
+      const pct = Math.round((saved / orig) * 100);
+      calcLabel.textContent = `${pct}% OFF ($${saved.toFixed(2)} saved)`;
+    } else {
+      calcLabel.textContent = "0% OFF ($0.00 saved)";
+    }
+  };
+
+  async function submitProductForm(payload, mode) {
+    const endpoint = mode === "edit" ? `/api/admin/products/${payload.id}` : "/api/admin/products";
+    const method = mode === "edit" ? "PUT" : "POST";
+    const response = await api.request(endpoint, {
+      method,
+      body: JSON.stringify(payload)
+    });
+    return response;
+  }
+
+  window.handleProductFormSubmit = async function(event) {
+    event.preventDefault();
+    const id = document.getElementById("form-product-id").value;
+    const payload = {
+      name: document.getElementById("form-product-name").value.trim(),
+      brand: document.getElementById("form-product-brand").value.trim(),
+      category: document.getElementById("form-product-category").value.trim(),
+      source: document.getElementById("form-product-store").value.trim(),
+      url: document.getElementById("form-product-url").value.trim(),
+      price: parseFloat(document.getElementById("form-current-price").value) || 0,
+      original_price: parseFloat(document.getElementById("form-original-price").value) || parseFloat(document.getElementById("form-current-price").value) || 0,
+      availability: document.getElementById("form-availability").value,
+      stock_count: parseInt(document.getElementById("form-stock-count").value, 10) || 0,
+      rating: parseFloat(document.getElementById("form-rating").value) || null,
+      reviews: parseInt(document.getElementById("form-review-count").value, 10) || 0,
+      active: document.getElementById("form-status-active").checked,
+      image_url: document.getElementById("form-image-url")?.value?.trim() || "",
+      description: "",
+      discount: Math.max(0, (((parseFloat(document.getElementById("form-original-price").value) || 0) - (parseFloat(document.getElementById("form-current-price").value) || 0)) / (parseFloat(document.getElementById("form-original-price").value) || 1)) * 100)
+    };
+
+    if (!payload.name || !payload.brand || !payload.category || !payload.source) {
+      window.showToast("Missing required fields", "Name, brand, category, and store are required.", false);
+      return;
+    }
+
+    try {
+      if (id) {
+        await submitProductForm({ ...payload, id }, "edit");
+        window.showToast("Product Updated", `${payload.name} changes were saved to the database.`, true);
+      } else {
+        await submitProductForm(payload, "add");
+        window.showToast("Product Added", `${payload.name} was created in the live inventory.`, true);
+      }
+      window.closeProductModal();
+      refreshProducts();
+    } catch (error) {
+      console.error(error);
+      window.showToast("Catalog update failed", error.message || "Unable to save product.", false);
+    }
+  };
+
+  window.promptDeleteProduct = function(productId, productName) {
+    selectedProductIdToDelete = productId;
+    document.getElementById("delete-prompt-message").textContent = `Are you sure you want to delete "${productName}"? This action cannot be undone and will remove the product from the live database.`;
+    document.getElementById("delete-confirm-modal").classList.remove("hidden");
+  };
+
+  window.closeDeleteModal = function() {
+    selectedProductIdToDelete = null;
+    document.getElementById("delete-confirm-modal").classList.add("hidden");
+  };
+
+  window.executeProductDelete = async function() {
+    if (!selectedProductIdToDelete) return;
+    try {
+      await api.request(`/api/admin/products/${selectedProductIdToDelete}`, { method: "DELETE" });
+      window.showToast("Product Deleted", "The selected product was removed from the live catalog.", true);
+      window.closeDeleteModal();
+      refreshProducts();
+    } catch (error) {
+      window.showToast("Delete failed", error.message || "Unable to remove product.", false);
+    }
+  };
+
+  window.viewProductQuickDetails = function(productId) {
+    const prod = catalogProducts.find((item) => String(item.id) === String(productId));
+    if (!prod) return;
+    document.getElementById("quick-modal-title").textContent = prod.name;
+    document.getElementById("quick-modal-watchers").textContent = `${formatCompactNumber(prod.unique_students)} Students`;
+    document.getElementById("quick-modal-lowest").textContent = `${prod.last_searched ? new Date(prod.last_searched).toLocaleString() : "N/A"}`;
+    document.getElementById("quick-detail-modal").classList.remove("hidden");
+  };
+
+  window.closeQuickModal = function() {
+    document.getElementById("quick-detail-modal").classList.add("hidden");
+  };
+
+  window.toggleProductStatus = async function(productId, btnElement) {
+    const prod = catalogProducts.find((item) => String(item.id) === String(productId));
+    if (!prod) return;
+    const nextValue = !prod.active;
+    try {
+      const updated = await api.request(`/api/admin/products/${productId}`, {
+        method: "PUT",
+        body: JSON.stringify({ active: nextValue })
+      });
+      const normalized = normalizeProduct(updated.item || updated);
+      const index = catalogProducts.findIndex((item) => String(item.id) === String(productId));
+      if (index >= 0) catalogProducts[index] = normalized;
+      renderTableRows();
+      updateStatsDisplay();
+      window.showToast(nextValue ? "Product Activated" : "Product Deactivated", `${prod.name} is now ${nextValue ? "live" : "inactive"}.`, true);
+    } catch (error) {
+      window.showToast("Status change failed", error.message || "Unable to update product visibility.", false);
+    }
+  };
+
+  window.batchSetStatus = async function(active) {
+    const checkedRows = document.querySelectorAll(".row-checkbox:checked");
+    const selectedIds = [...checkedRows].map((box) => box.closest("tr")?.getAttribute("data-product-id")).filter(Boolean);
+    if (!selectedIds.length) return;
+    try {
+      for (const id of selectedIds) {
+        await api.request(`/api/admin/products/${id}`, {
+          method: "PUT",
+          body: JSON.stringify({ active })
+        });
+      }
+      window.showToast("Bulk Updated", `Updated ${selectedIds.length} items.`, true);
+      document.getElementById("batch-action-bar").classList.add("hidden");
+      refreshProducts();
+    } catch (error) {
+      window.showToast("Bulk update failed", error.message || "Unable to update selected products.", false);
+    }
+  };
+
+  window.batchDelete = async function() {
+    const checkedRows = document.querySelectorAll(".row-checkbox:checked");
+    const selectedIds = [...checkedRows].map((box) => box.closest("tr")?.getAttribute("data-product-id")).filter(Boolean);
+    if (!selectedIds.length) return;
+    if (!confirm(`Delete ${selectedIds.length} selected products?`)) return;
+    try {
+      for (const id of selectedIds) {
+        await api.request(`/api/admin/products/${id}`, { method: "DELETE" });
+      }
+      window.showToast("Batch Delete Executed", "Selected products removed from the database.", true);
+      document.getElementById("batch-action-bar").classList.add("hidden");
+      refreshProducts();
+    } catch (error) {
+      window.showToast("Batch delete failed", error.message || "Unable to delete selected products.", false);
+    }
+  };
+
+  window.exportCatalogCSV = async function() {
+    const filters = getFilters();
+    const params = new URLSearchParams();
+    if (filters.search) params.set("search", filters.search);
+    if (filters.category) params.set("category", filters.category);
+    if (filters.brand) params.set("brand", filters.brand);
+    if (filters.source) params.set("source", filters.source);
+    if (filters.status) params.set("active", String(filters.status === "Active"));
+    if (filters.availability) params.set("availability", filters.availability);
+
+    const url = `${api.baseUrl}/api/admin/products/export/csv${params.toString() ? `?${params.toString()}` : ""}`;
+    const response = await fetch(url, { headers: { Authorization: `Bearer ${api.token()}` } });
+    const blob = await response.blob();
+    const href = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = href;
+    link.download = "scholarsavings-products.csv";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    URL.revokeObjectURL(href);
+    window.showToast("Catalog Export Complete", "Downloaded the current database-backed CSV export.", true);
+  };
+
+  window.navigatePage = function(target) {
+    if (target === "prev") {
+      currentPage = Math.max(1, currentPage - 1);
+    } else if (target === "next") {
+      currentPage = currentPage + 1;
+    } else if (Number.isFinite(Number(target))) {
+      currentPage = Number(target);
+    }
+    refreshProducts();
+  };
+
+  window.handleRowsPerPageChange = function(rows) {
+    rowsPerPage = Number(rows) || 10;
+    currentPage = 1;
+    refreshProducts();
+  };
+
+  function connectRealtime() {
+    if (!window.ScholarSavingsAPI || !window.ScholarSavingsAPI.token()) return;
+    const protocol = window.location.protocol === "https:" ? "wss" : "ws";
+    const url = `${protocol}://${window.location.host}/ws/admin?token=${encodeURIComponent(window.ScholarSavingsAPI.token())}`;
+    if (realtimeSocket && realtimeSocket.readyState === WebSocket.OPEN) return;
+
+    try {
+      realtimeSocket = new WebSocket(url);
+      realtimeSocket.onmessage = function(event) {
+        const payload = JSON.parse(event.data || "{}");
+        if (["product_created", "product_updated", "product_deleted", "student_search_created"].includes(payload.event)) {
+          refreshProducts();
+        }
+      };
+    } catch (error) {
+      console.warn("Realtime connection unavailable", error);
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", function() {
+    const rowsSelect = document.getElementById("rows-per-page");
+    if (rowsSelect) rowsSelect.value = String(rowsPerPage);
+    window.calcDiscountMargin();
+    refreshProducts();
+    connectRealtime();
+  });
+})();
+</script></main></div>
+
+</body></html>

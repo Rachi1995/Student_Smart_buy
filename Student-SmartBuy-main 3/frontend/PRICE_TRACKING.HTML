@@ -1,0 +1,1139 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "primary": "#523826",
+          "primary-container": "#6b4f3b",
+          "on-primary": "#ffffff",
+          "on-primary-container": "#ffdcc5",
+          "primary-fixed": "#ffdcc5",
+          "primary-fixed-dim": "#e6bfa6",
+          "on-primary-fixed": "#2b1707",
+          "on-primary-fixed-variant": "#5c412e",
+          "secondary": "#755844",
+          "on-secondary": "#ffffff",
+          "secondary-container": "#ffd8be",
+          "on-secondary-container": "#7a5c48",
+          "tertiary": "#372415",
+          "tertiary-container": "#4f3929",
+          "on-tertiary": "#ffffff",
+          "on-tertiary-container": "#c2a38e",
+          "tertiary-fixed": "#ffdcc5",
+          "tertiary-fixed-dim": "#e1c0aa",
+          "background": "#fff8f5",
+          "on-background": "#1e1b18",
+          "surface": "#fff8f5",
+          "surface-bright": "#fff8f5",
+          "surface-dim": "#e0d9d3",
+          "surface-container-lowest": "#ffffff",
+          "surface-container-low": "#fbf2ed",
+          "surface-container": "#f5ece7",
+          "surface-container-high": "#efe6e2",
+          "surface-container-highest": "#e9e1dc",
+          "on-surface": "#1e1b18",
+          "on-surface-variant": "#4f453e",
+          "outline": "#81756d",
+          "outline-variant": "#d3c4bb",
+          "inverse-surface": "#33302c",
+          "inverse-on-surface": "#f7efea",
+          "inverse-primary": "#e6bfa6",
+          "error": "#ba1a1a",
+          "error-container": "#ffdad6",
+          "on-error": "#ffffff",
+          "on-error-container": "#93000a"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin": "1.5rem",
+          "space-lg": "1.5rem",
+          "gutter": "1.25rem",
+          "space-xs": "0.25rem",
+          "space-xl": "2.25rem",
+          "space-sm": "0.5rem",
+          "space-md": "1rem"
+        },
+        "fontFamily": {
+          "body-md": ["Inter"],
+          "label-sm": ["Inter"],
+          "headline-lg": ["Inter"],
+          "body-sm": ["Inter"],
+          "headline-lg-mobile": ["Inter"],
+          "display-lg": ["Inter"],
+          "headline-md": ["Inter"],
+          "data-mono": ["JetBrains Mono"],
+          "title-sm": ["Inter"],
+          "label-md": ["Inter"]
+        },
+        "fontSize": {
+          "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }],
+          "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }],
+          "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+          "body-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0em", "fontWeight": "400" }],
+          "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+          "data-mono": ["12px", { "lineHeight": "16px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+          "title-sm": ["15px", { "lineHeight": "20px", "letterSpacing": "-0.005em", "fontWeight": "600" }],
+          "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600" }]
+        }
+      }
+    }
+  }
+</script>  <link rel="stylesheet" href="sidebar.css">
+  <script src="js/api.js"></script>
+  <script src="sidebar.js" defer></script>
+</head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-inverse-surface text-inverse-on-surface z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col flex-1 min-h-0"><div class="px-space-md py-space-md flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-primary to-primary-container flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[20px]">school</span></div><div class="flex flex-col"><span class="font-title-sm text-title-sm tracking-tight text-inverse-on-surface font-bold">ScholarSavings</span><span class="font-data-mono text-[10px] text-primary-fixed uppercase tracking-wider font-semibold">Admin Portal v2.4</span></div></div></div><nav class="flex-1 overflow-y-auto px-space-sm py-space-xs space-y-space-md"><div class="space-y-space-xs"><div class="px-space-sm py-1 text-label-sm font-label-sm uppercase tracking-wider text-outline-variant/70">Core</div><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="dashboard" href="Admin_dashboard.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">grid_view</span><span class="font-body-sm text-body-sm">Dashboard</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="students" href="STUDENT.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">group</span><span class="font-body-sm text-body-sm">Students</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="verification" href="VERIFICATION.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">verified_user</span><span class="font-body-sm text-body-sm">Verification</span></div></a></div><div class="space-y-space-xs"><div class="px-space-sm py-1 text-label-sm font-label-sm uppercase tracking-wider text-outline-variant/70">Commerce &amp; AI</div><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="products" href="PRODUCTS.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">shopping_bag</span><span class="font-body-sm text-body-sm">Products</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="student-deals" href="STUDENTDEAL.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">sell</span><span class="font-body-sm text-body-sm">Student Deals</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="search-analytics" href="SEARCH 2.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">query_stats</span><span class="font-body-sm text-body-sm">Search Analytics</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="ai-monitoring" href="AI_MONITORING.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">memory</span><span class="font-body-sm text-body-sm">AI Monitoring</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg bg-primary-fixed text-primary font-semibold transition-all group" data-path="price-tracker" href="PRICE_TRACKING.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">trending_down</span><span class="font-body-sm text-body-sm">Price Tracker</span></div></a></div><div class="space-y-space-xs"><div class="px-space-sm py-1 text-label-sm font-label-sm uppercase tracking-wider text-outline-variant/70">System &amp; Ops</div><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="notifications" href="NOTIFICATION 2.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">notifications</span><span class="font-body-sm text-body-sm">Notifications</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="reports-exports" href="REPORT.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">description</span><span class="font-body-sm text-body-sm">Reports &amp; Exports</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="activity-logs" href="ACTIVITY_LOGS.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">history</span><span class="font-body-sm text-body-sm">Activity Logs</span></div></a><a class="flex items-center justify-between px-space-sm py-1.5 rounded-lg text-outline-variant hover:bg-surface-variant/20 hover:text-inverse-on-surface transition-all group" data-path="settings" href="SETTING.HTML"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">settings</span><span class="font-body-sm text-body-sm">Settings</span></div></a></div></nav></div><div class="p-space-sm space-y-space-xs"><div class="p-2.5 rounded-lg bg-surface-container-high/10 flex items-center justify-between"><div class="flex items-center gap-2"><div class="relative"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary font-headline-md text-[13px] font-bold">AD</div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-emerald-600 rounded-full ring-2 ring-inverse-surface"></span></div><div class="flex flex-col"><span class="font-label-md text-label-md text-inverse-on-surface font-semibold leading-tight">Admin</span></div></div><button class="text-outline-variant hover:text-error transition-colors" title="Sign out" type="button"><span class="material-symbols-outlined text-[20px]">logout</span></button></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-margin border-b border-outline-variant/30"><div class="flex items-center gap-space-md"><div class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface-variant"><span class="hover:text-on-surface cursor-pointer">ScholarSavings</span><span class="">/</span><span class="hover:text-on-surface cursor-pointer">Admin</span><span class="">/</span><span class="text-on-surface font-semibold">Price Tracker</span></div></div><div class="flex items-center gap-space-md"><div class="relative w-64 lg:w-80"><span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span><input class="w-full h-8 pl-8 pr-4 rounded-lg bg-surface-container-low text-body-sm font-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-primary shadow-none transition-all" placeholder="Search students, deals, telemetry..." type="text"></div><button class="h-8 px-space-md rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-semibold flex items-center gap-1 hover:bg-primary transition-colors shadow-none" type="button"><span class="material-symbols-outlined text-[16px]">sync</span>Run Scraper Sync</button><button class="relative p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-surface"></span></button><div class="flex items-center gap-2 pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[18px]">person</span></div></div></div></header><main class="relative w-full pt-16 bg-surface px-margin"><div class="flex flex-col w-full">
+<!-- Dynamic shell sync script to set the active nav state, breadcrumb title, and shell header button -->
+<script>
+    (function () {
+      // Update header breadcrumb
+      const breadcrumbModule = document.querySelector('header .font-semibold');
+      if (breadcrumbModule) breadcrumbModule.textContent = 'Price Tracker';
+
+      // Update header action button to 'Run Scraper Sync'
+      const headerButtons = document.querySelectorAll('header button');
+      headerButtons.forEach(btn => {
+        if (btn.textContent.includes('New Deal')) {
+          btn.innerHTML = '<span class="material-symbols-outlined text-[16px]">sync</span>Run Scraper Sync';
+        }
+      });
+
+      // Highlight sidebar item for Price Tracker
+      const navLinks = document.querySelectorAll('aside nav a[data-path="price-tracker"]');
+      navLinks.forEach(link => {
+        link.classList.remove('text-outline-variant');
+        link.classList.add('bg-primary-container', 'text-on-primary', 'font-semibold');
+      });
+    })();
+  </script>
+<!-- Notification Toast Simulation Container -->
+<div class="hidden fixed bottom-6 right-8 z-50 bg-primary text-on-primary px-space-md py-3 rounded-xl shadow-xl flex items-center gap-3 border border-outline-variant/20 transition-all duration-300" id="toast-banner">
+<span class="material-symbols-outlined text-primary-fixed">published_with_changes</span>
+<span class="font-body-sm text-body-sm" id="toast-message">Scraper sync worker scheduled.</span>
+<button class="text-on-primary/70 hover:text-on-primary" onclick="document.getElementById('toast-banner').classList.add('hidden')">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<!-- Page Header & Control Hub -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md pb-space-lg">
+<div class="flex flex-col space-y-1">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded text-[11px] font-label-sm uppercase tracking-wider bg-primary-fixed text-primary font-bold">Live Crawler Telemetry</span>
+<span class="flex h-2 w-2 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-600"></span>
+</span>
+<span class="font-data-mono text-[11px] text-on-surface-variant font-medium">Cron: */15 * * * *</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight">Price Tracker Monitoring</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+        Track student price alerts, monitor automated retail price scrapers across Apple, Amazon EDU, Best Buy, and B&amp;H Photo, and audit triggered price drops.
+      </p>
+</div>
+<div class="flex items-center gap-space-sm self-start lg:self-center">
+<button class="h-10 px-4 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md flex items-center gap-2 transition-colors shadow-sm" onclick="exportCSV()">
+<span class="material-symbols-outlined text-[18px]">download</span>
+        Export CSV
+      </button>
+<button class="h-10 px-4 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md flex items-center gap-2 transition-colors shadow-sm" onclick="triggerScraperJob()">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+        Trigger Scraper Job
+      </button>
+</div>
+</div>
+<!-- Backend Integration & Health Strip -->
+<div class="mb-space-lg px-4 py-2.5 rounded-lg bg-surface-container-low flex flex-wrap items-center justify-between gap-2">
+<div class="flex items-center gap-3">
+<span class="font-data-mono text-[11px] uppercase tracking-wide text-on-surface-variant font-semibold">Service Endpoints:</span>
+<code class="px-2 py-0.5 rounded bg-surface-container font-data-mono text-[11px] text-primary">GET /api/admin/price-trackers</code>
+<code class="px-2 py-0.5 rounded bg-surface-container font-data-mono text-[11px] text-primary">GET /api/admin/price-trackers/{id}</code>
+<code class="px-2 py-0.5 rounded bg-surface-container font-data-mono text-[11px] text-primary">POST /api/scraper/sync-now</code>
+</div>
+<div class="flex items-center gap-4 text-body-sm font-body-sm text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-emerald-600"></span>Amazon EDU: Healthy</span>
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-emerald-600"></span>Apple EDU: Healthy</span>
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-emerald-600"></span>Best Buy: Healthy</span>
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-amber-600"></span>B&amp;H: Polling (98.4%)</span>
+</div>
+</div>
+<!-- 4 KPI Statistical Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter mb-space-xl">
+<!-- Card 1: Total Trackers -->
+<div class="rounded-xl bg-surface-container p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div class="space-y-1">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Total Trackers</span>
+<div class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight">3,842</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">stacked_line_chart</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-body-sm font-body-sm">
+<span class="inline-flex items-center text-emerald-800 font-label-md font-semibold gap-0.5">
+<span class="material-symbols-outlined text-[16px]">trending_up</span>+8.4%
+        </span>
+<span class="text-on-surface-variant">across 1,290 student users</span>
+</div>
+<!-- Ambient latte glow accent -->
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-primary-fixed/30 rounded-full blur-xl pointer-events-none"></div>
+</div>
+<!-- Card 2: Active Trackers -->
+<div class="rounded-xl bg-surface-container p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div class="space-y-1">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Active Trackers</span>
+<div class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight">3,410</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">radar</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-1.5 w-full">
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 88.7%"></div>
+</div>
+<span class="font-data-mono text-[11px] font-semibold text-primary whitespace-nowrap">88.7%</span>
+</div>
+</div>
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-primary-fixed/20 rounded-full blur-xl pointer-events-none"></div>
+</div>
+<!-- Card 3: Inactive Trackers -->
+<div class="rounded-xl bg-surface-container p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div class="space-y-1">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Inactive Trackers</span>
+<div class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight">284</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[22px]">pause_circle</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Manually paused or expired</span>
+<span class="font-label-sm font-semibold text-outline">7.4% total</span>
+</div>
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-surface-dim/40 rounded-full blur-xl pointer-events-none"></div>
+</div>
+<!-- Card 4: Triggered Alerts -->
+<div class="rounded-xl bg-surface-container p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div class="space-y-1">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Triggered Alerts</span>
+<div class="font-headline-lg text-headline-lg font-bold text-primary tracking-tight">148</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">notifications_active</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-body-sm font-body-sm">
+<span class="inline-flex items-center text-primary font-label-md font-semibold gap-1">
+<span class="material-symbols-outlined text-[15px]">send</span>Dispatched
+        </span>
+<span class="text-on-surface-variant">Within last 24 hours</span>
+</div>
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-primary-fixed/40 rounded-full blur-xl pointer-events-none"></div>
+</div>
+</div>
+<!-- Recently Triggered Price Drops Panel -->
+<section class="mb-space-xl rounded-xl bg-surface-container-low p-space-lg shadow-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between pb-space-md gap-2">
+<div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">bolt</span>
+<h2 class="font-headline-sm text-headline-sm font-semibold text-on-surface">Recently Triggered Price Drops (Last 24 Hours)</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Automated discounts that crossed students' target price thresholds.</p>
+</div>
+<span class="font-data-mono text-[11px] text-primary font-semibold bg-primary-fixed px-3 py-1 rounded-full self-start sm:self-auto">
+        4 Drops Audited
+      </span>
+</div>
+<!-- Responsive Card Grid for Triggered Drops -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-gutter">
+<!-- Item 1: MacBook Air M3 -->
+<div class="rounded-lg bg-surface-container p-space-md flex flex-col justify-between space-y-3 hover:bg-surface-container-high transition-colors shadow-sm">
+<div class="flex items-start gap-3">
+<img class="w-12 h-12 rounded-md object-cover bg-surface" data-alt="Minimalist space gray 15-inch Apple MacBook Air laptop resting open on an aged oak wooden library study table with warm sunlight casting soft reflections on the display" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7jqn2H_hfphaGGX6VjMXwwQ5N55aUTvIWc5kpnpSlrGdL_WBjd4LQltBFFBGS4Ys7cHr-0XjPhT8dEQajRRrxWWki8_j3fuQN16j1B9hHX84cpS75cwrK-sFZZ1zwvtXRAws1dif8sdQdsiU8NltcpVp9F2w-qig_nlnHJiJfd5uybqgJq3ZykYKM1WcgVerAB9KQXDQ4kwRiLLweVha0neKQRgcHZizTEOnNebmlPnIUUH4n47K_iQ">
+<div class="min-w-0 flex-1">
+<span class="px-1.5 py-0.5 rounded text-[10px] font-label-sm uppercase tracking-wide bg-surface-high text-on-surface-variant font-semibold">Apple Store</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold truncate mt-1">Apple MacBook Air M3 15"</h3>
+<span class="font-data-mono text-[11px] text-on-surface-variant">SKU: MBA15-M3-512</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-2.5 rounded flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface-variant line-through">$1,299.00</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">$1,199.00</span>
+</div>
+<div class="text-right">
+<span class="inline-block px-2 py-0.5 rounded bg-primary-fixed text-primary font-data-mono text-[12px] font-bold">-$100.00 (-7.7%)</span>
+<div class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Today, 11:20 AM</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-data-mono text-[11px] text-primary flex items-center gap-1 font-medium">
+<span class="material-symbols-outlined text-[14px]">mark_email_read</span> 42 students notified
+          </span>
+<button class="font-label-sm text-label-sm text-primary hover:text-primary-container font-semibold inline-flex items-center gap-0.5" onclick="openModal('Sony WH-1000XM5 Noise Canceling Headphones')">
+            Audit Drop <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Item 2: Sony WH-1000XM5 -->
+<div class="rounded-lg bg-surface-container p-space-md flex flex-col justify-between space-y-3 hover:bg-surface-container-high transition-colors shadow-sm">
+<div class="flex items-start gap-3">
+<img class="w-12 h-12 rounded-md object-cover bg-surface" data-alt="High-end silver Sony noise canceling over-ear headphones arranged alongside a cup of roasted latte and hardcover academic research journals on a warm beige table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrBnAbGt6Y5w8Qa0fDtmzTJ3NeGA2HpUCr8jXR1GTeskJtPv_jInxZE-WCIvuG54p3oMv5dX2iVwKo2yU_K8G49Fv1SqZBRmh9jG6fOcrHVVK3GS0Gba4nahrISnWU56qMGuyonQfsjRGwREKWSZmRDHcggLe2on_O4WRJe9Io8by6r9GrOYzAmyYWDLvmKsztVArb5ULHimiy4-95RQ6EjHGf76XVhxy09RGLBacXXjDkY-9hViK7ag">
+<div class="min-w-0 flex-1">
+<span class="px-1.5 py-0.5 rounded text-[10px] font-label-sm uppercase tracking-wide bg-surface-high text-on-surface-variant font-semibold">Amazon EDU</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold truncate mt-1">Sony WH-1000XM5 Headphones</h3>
+<span class="font-data-mono text-[11px] text-on-surface-variant">SKU: B09XS7JWHH</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-2.5 rounded flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface-variant line-through">$398.00</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">$328.00</span>
+</div>
+<div class="text-right">
+<span class="inline-block px-2 py-0.5 rounded bg-primary-fixed text-primary font-data-mono text-[12px] font-bold">-$70.00 (-17.6%)</span>
+<div class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Today, 09:45 AM</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-data-mono text-[11px] text-primary flex items-center gap-1 font-medium">
+<span class="material-symbols-outlined text-[14px]">mark_email_read</span> 68 students notified
+          </span>
+<button class="font-label-sm text-label-sm text-primary hover:text-primary-container font-semibold inline-flex items-center gap-0.5" onclick="openModal('Sony WH-1000XM5 Noise Canceling Headphones')">
+            Audit Drop <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Item 3: Dell XPS 13 -->
+<div class="rounded-lg bg-surface-container p-space-md flex flex-col justify-between space-y-3 hover:bg-surface-container-high transition-colors shadow-sm">
+<div class="flex items-start gap-3">
+<img class="w-12 h-12 rounded-md object-cover bg-surface" data-alt="Sleek platinum Dell XPS 13 Copilot+ ultrabook open with glowing keyboard resting beside architectural drafting schematics on an espresso tone executive desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuYv0N6FfSsWZSRQ7w_u81fmamnXWxnKGfBzUNCpk7Yp_zC92qmQfDS_kHd1snAm3Pg3yKdYjSKkir-0YDPStQpXuIt3w2q9POlmZl2W6doVl9Skz9UlHlYNk9ffJbXT6ZEhH90Q4n9FL8h-K6nvkTwzUr_pfjUnr1AE2SBBCsEyVGBWwi7vbEdGZxQSmQouAFQma6E15dz7YzJsMXF-T1wpMqu15-B206qrrbNiy_W9Dok01In9V7Gw">
+<div class="min-w-0 flex-1">
+<span class="px-1.5 py-0.5 rounded text-[10px] font-label-sm uppercase tracking-wide bg-surface-high text-on-surface-variant font-semibold">Best Buy Student</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold truncate mt-1">Dell XPS 13 Copilot+ PC</h3>
+<span class="font-data-mono text-[11px] text-on-surface-variant">SKU: XPS9340-X1E</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-2.5 rounded flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface-variant line-through">$999.00</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">$899.99</span>
+</div>
+<div class="text-right">
+<span class="inline-block px-2 py-0.5 rounded bg-primary-fixed text-primary font-data-mono text-[12px] font-bold">-$99.01 (-9.9%)</span>
+<div class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Today, 08:15 AM</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-data-mono text-[11px] text-primary flex items-center gap-1 font-medium">
+<span class="material-symbols-outlined text-[14px]">mark_email_read</span> 19 students notified
+          </span>
+<button class="font-label-sm text-label-sm text-primary hover:text-primary-container font-semibold inline-flex items-center gap-0.5" onclick="openModal('Dell XPS 13 Copilot+ PC')">
+            Audit Drop <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Item 4: iPad Air 11-inch M2 -->
+<div class="rounded-lg bg-surface-container p-space-md flex flex-col justify-between space-y-3 hover:bg-surface-container-high transition-colors shadow-sm">
+<div class="flex items-start gap-3">
+<img class="w-12 h-12 rounded-md object-cover bg-surface" data-alt="Modern starlight iPad Air tablet with Apple Pencil pro resting adjacent to leather notebook on a soft cream linen workspace" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbJ_EJekZ1wsFmemaCSJ9dTdbtzVGXUd6Chg-uHgX29NAp7aWw3T_g1uFlrEkXP-ZRzUYGFd5a5qPq9qTItaSSomSUNVvYuag-7EX5Xuj2SiPA9FXppQSilMBZYg1v1IU1x890GcjTydYYGLr2WRolkpSU4ki7W1ozsn1nt1Jfv0V3Zt8zl1hmne6gW0komUEsllLB12HV14HZtKXJb4gkje3AmYhViiLvkbR60Zly2ayAlEUSffS_rA">
+<div class="min-w-0 flex-1">
+<span class="px-1.5 py-0.5 rounded text-[10px] font-label-sm uppercase tracking-wide bg-surface-high text-on-surface-variant font-semibold">B&amp;H Photo EDU</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold truncate mt-1">iPad Air 11-inch M2</h3>
+<span class="font-data-mono text-[11px] text-on-surface-variant">SKU: IPAD-AIR-M2-128</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-2.5 rounded flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface-variant line-through">$599.00</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">$549.00</span>
+</div>
+<div class="text-right">
+<span class="inline-block px-2 py-0.5 rounded bg-primary-fixed text-primary font-data-mono text-[12px] font-bold">-$50.00 (-8.3%)</span>
+<div class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Yesterday, 04:30 PM</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-data-mono text-[11px] text-primary flex items-center gap-1 font-medium">
+<span class="material-symbols-outlined text-[14px]">mark_email_read</span> 19 students notified
+          </span>
+<button class="font-label-sm text-label-sm text-primary hover:text-primary-container font-semibold inline-flex items-center gap-0.5" onclick="openModal('iPad Air 11-inch M2')">
+            Audit Drop <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Filter & Search Toolbar -->
+<div class="rounded-xl bg-surface-container-low p-space-md mb-space-md shadow-sm flex flex-col xl:flex-row gap-space-md justify-between items-stretch xl:items-center">
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-sm flex-1">
+<!-- Search Input -->
+<div class="relative flex-1 min-w-[260px]">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg bg-surface-container text-body-sm font-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-primary shadow-none transition-all" id="filter-search" oninput="applyFilters()" placeholder="Search product name, SKU, or student..." type="text">
+</div>
+<!-- Status Filter -->
+<div class="min-w-[140px]">
+<select class="w-full h-10 px-3 rounded-lg bg-surface-container text-body-sm font-body-sm text-on-surface focus:outline-none focus:ring-1 focus:ring-primary" id="filter-status" onchange="applyFilters()">
+<option value="ALL">All Statuses</option>
+<option value="TRIGGERED">Triggered</option>
+<option value="ACTIVE">Active</option>
+<option value="INACTIVE">Inactive</option>
+</select>
+</div>
+<!-- Store Filter -->
+<div class="min-w-[150px]">
+<select class="w-full h-10 px-3 rounded-lg bg-surface-container text-body-sm font-body-sm text-on-surface focus:outline-none focus:ring-1 focus:ring-primary" id="filter-store" onchange="applyFilters()">
+<option value="ALL">All Stores</option>
+<option value="Amazon EDU">Amazon EDU</option>
+<option value="Best Buy Student">Best Buy Student</option>
+<option value="Apple Education">Apple Education</option>
+<option value="B&amp;H Photo EDU">B&amp;H Photo EDU</option>
+</select>
+</div>
+<!-- Category Filter -->
+<div class="min-w-[160px]">
+<select class="w-full h-10 px-3 rounded-lg bg-surface-container text-body-sm font-body-sm text-on-surface focus:outline-none focus:ring-1 focus:ring-primary" id="filter-category" onchange="applyFilters()">
+<option value="ALL">All Categories</option>
+<option value="Laptops">Laptops &amp; Computing</option>
+<option value="Audio">Audio &amp; Tech</option>
+<option value="Tablets">Tablets &amp; E-Readers</option>
+<option value="Gear">Campus Gear &amp; Peripherals</option>
+</select>
+</div>
+</div>
+<div class="flex items-center gap-space-sm justify-end">
+<div class="flex items-center gap-1 bg-surface-container px-3 h-10 rounded-lg text-body-sm font-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<select class="bg-transparent text-on-surface focus:outline-none text-body-sm font-body-sm cursor-pointer pr-2">
+<option>Last 30 Days</option>
+<option>Last 7 Days</option>
+<option>Quarter to Date</option>
+<option>All Academic Term</option>
+</select>
+</div>
+<button class="h-10 px-3 rounded-lg hover:bg-surface-container text-primary font-label-md text-label-md flex items-center gap-1 transition-colors" onclick="resetFilters()">
+<span class="material-symbols-outlined text-[18px]">restart_alt</span>
+        Clear Filters
+      </button>
+</div>
+</div>
+<!-- Loading State Indicator (Hidden by default, triggered during scrapers) -->
+<div class="hidden mb-3 p-3 bg-surface-container rounded-lg flex items-center justify-between text-body-sm font-body-sm text-primary" id="table-loading-bar">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined animate-spin text-[20px]">progress_activity</span>
+<span class="">Loading price trackers &amp; reconciling retail cache across endpoints...</span>
+</div>
+<span class="font-data-mono text-[11px]">Syncing 3,842 items</span>
+</div>
+<!-- Main Comprehensive Price Tracker Table Container -->
+<div class="rounded-xl bg-surface-container overflow-hidden shadow-sm mb-space-xl">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse" id="tracker-table">
+<thead>
+<tr class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider select-none">
+<th class="py-3 px-4 w-10">
+<input class="rounded text-primary focus:ring-primary h-4 w-4 bg-surface" id="select-all" onclick="toggleSelectAll(this)" type="checkbox">
+</th>
+<th class="py-3 px-4">Product</th>
+<th class="py-3 px-4">Student</th>
+<th class="py-3 px-4">Store</th>
+<th class="py-3 px-4">Current</th>
+<th class="py-3 px-4">Target</th>
+<th class="py-3 px-4">Price Difference</th>
+<th class="py-3 px-4">Trend</th>
+<th class="py-3 px-4">Status</th>
+<th class="py-3 px-4">Created / Checked</th>
+<th class="py-3 px-4 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-body-sm font-body-sm text-on-surface" id="table-rows">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-high/60 transition-colors group cursor-pointer" data-category="Audio" data-id="101" data-status="TRIGGERED" data-store="Amazon EDU" onclick="inspectRow(event, 'Sony WH-1000XM5 Noise Canceling Headphones', 'Marcus V.', 'Stanford', 'Amazon EDU', 328.00, 340.00, -12.00, 'TRIGGERED')">
+<td class="py-3.5 px-4" onclick="event.stopPropagation()">
+<input class="row-selector rounded text-primary focus:ring-primary h-4 w-4 bg-surface" type="checkbox">
+</td>
+<td class="py-3.5 px-4 min-w-[240px]">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-md object-cover bg-surface-low flex-shrink-0" data-alt="High quality studio photography of Sony WH-1000XM5 noise cancelling headphones in silver finish displayed against a warm linen backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy_5gOHR7KR8SJdedAKdwnQCMstE96T57ddaoCvQWpjpe1CFj3TuY0Q0LLn1B7LBI5e8ErdxWoCkzr4nkG26YVMRcFcBPYI75qqd0IRNhE5SQ7GXEC7yteeM9pMFhQ-XtIYTyt422nE609VUOw59jibQVwSzFh5r5W19I2GGGXzPNgUgRGWh-M3PRxOtcRDH1EaB9eMprqyvEAIOHndGam412t8xWdFaxZJXJyUZnILBxsrnkGePipSA">
+<div class="flex flex-col">
+<span class="font-title-md text-title-md font-semibold text-on-surface group-hover:text-primary transition-colors">Sony WH-1000XM5 Headphones</span>
+<span class="font-data-mono text-[11px] text-on-surface-variant">SKU: B09XS7JWHH • Audio</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Marcus V.</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">m.vance@stanford.edu</span>
+<span class="inline-block mt-0.5 px-1.5 py-0.2 rounded bg-surface-container-low text-primary font-data-mono text-[10px] w-fit">Stanford University</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-amber-700"></span>
+<span class="font-label-md text-label-md font-medium text-on-surface">Amazon EDU</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-data-mono text-title-md font-bold text-primary">$328.00</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-data-mono text-body-md text-on-surface font-medium">$340.00</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="px-2 py-0.5 rounded-full text-[11px] font-data-mono font-bold bg-primary-fixed text-primary inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">check</span> -$12.00 met
+              </span>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-data-mono text-[12px] font-semibold text-emerald-800 bg-emerald-100 px-1.5 py-0.5 rounded">-17.6%</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="px-2.5 py-1 rounded-full text-[11px] font-label-sm uppercase tracking-wide bg-primary text-on-primary font-bold inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">notifications_active</span> Triggered
+              </span>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex flex-col text-[11px] font-data-mono text-on-surface-variant">
+<span class="">Created: Oct 12, 2024</span>
+<span class="text-primary font-medium">Checked: 12 mins ago</span>
+</div>
+</td>
+<td class="py-3.5 px-4 text-right" onclick="event.stopPropagation()">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded hover:bg-surface-container-highest text-on-surface-variant hover:text-primary transition-colors" onclick="openModal('Sony WH-1000XM5 Noise Canceling Headphones')" title="View Tracker Details">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-highest text-on-surface-variant hover:text-amber-800 transition-colors" onclick="toggleTrackerStatus(this)" title="Pause Tracker">
+<span class="material-symbols-outlined text-[18px]">pause</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-highest text-on-surface-variant hover:text-error transition-colors" onclick="deleteRow(this)" title="Delete Tracker">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-high/60 transition-colors group cursor-pointer" data-category="Laptops" data-id="102" data-status="TRIGGERED" data-store="Apple Education" onclick="inspectRow(event, 'Apple MacBook Air M3 15&quot;', 'Liam S.', 'NYU', 'Apple Education', 1199.00, 1200.00, -1.00, 'TRIGGERED')">
+<td class="py-3.5 px-4" onclick="event.stopPropagation()">
+<input class="row-selector rounded text-primary focus:ring-primary h-4 w-4 bg-surface" type="checkbox">
+</td>
+<td class="py-3.5 px-4 min-w-[240px]">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-md object-cover bg-surface-low flex-shrink-0" data-alt="Apple MacBook Air laptop with M3 chip photographed on a wooden study library carrel with notebook and reading spectacles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCekpYA8_omHOoR4WSZJ8RAmbIIjlBX7COTqJwBWBkdDpwgRKW9C0xwfNGEiw_CqNTv0h2GgDl69KgRbUNUsVFfqVJ7T0KWbBFMBjYi5dALKfgdoIFYNFXB5hcb8c8plcOAS7mgqj8WCBo9BLYJ-so3zeiCfrFMXFxhWeHoElTfTDm7JHXgRcRsgQu6fMil-vchWSCtVdDHEl_Kpsvw_qcUKPZHjY4ckH0GAbJoFmIrQuLoPxCQ3uIOVA">
+<div class="flex flex-col">
+<span class="font-title-md text-title-md font-semibold text-on-surface group-hover:text-primary transition-colors">Apple MacBook Air M3 15"</span>
+<span class="font-data-mono text-[11px] text-on-surface-variant">SKU: MBA15-M3-512 • Laptops</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Liam S.</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">liam.s@nyu.edu</span>
+<span class="inline-block mt-0.5 px-1.5 py-0.2 rounded bg-surface-container-low text-primary font-data-mono text-[10px] w-fit">NYU Stern</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-slate-800"></span>
+<span class="font-label-md text-label-md font-medium text-on-surface">Apple Education</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-data-mono text-title-md font-bold text-primary">$1,199.00</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-data-mono text-body-md text-on-surface font-medium">$1,200.00</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="px-2 py-0.5 rounded-full text-[11px] font-data-mono font-bold bg-primary-fixed text-primary inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">check</span> -$1.00 met
+              </span>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-data-mono text-[12px] font-semibold text-emerald-800 bg-emerald-100 px-1.5 py-0.5 rounded">-7.7%</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="px-2.5 py-1 rounded-full text-[11px] font-label-sm uppercase tracking-wide bg-primary text-on-primary font-bold inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">notifications_active</span> Triggered
+              </span>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex flex-col text-[11px] font-data-mono text-on-surface-variant">
+<span class="">Created: Nov 01, 2024</span>
+<span class="text-primary font-medium">Checked: 18 mins ago</span>
+</div>
+</td>
+<td class="py-3.5 px-4 text-right" onclick="event.stopPropagation()">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded hover:bg-surface-container-highest text-on-surface-variant hover:text-primary transition-colors" onclick="openModal('Apple MacBook Air M3 15&quot;')" title="View Tracker Details">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-highest text-on-surface-variant hover:text-amber-800 transition-colors" onclick="toggleTrackerStatus(this)" title="Pause Tracker">
+<span class="material-symbols-outlined text-[18px]">pause</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-highest text-on-surface-variant hover:text-error transition-colors" onclick="deleteRow(this)" title="Delete Tracker">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-high/60 transition-colors group cursor-pointer" data-category="Laptops" data-id="103" data-status="ACTIVE" data-store="Best Buy Student" onclick="inspectRow(event, 'Dell XPS 13 Copilot+ PC', 'Sophia R.', 'UC Berkeley', 'Best Buy Student', 899.99, 850.00, 49.99, 'ACTIVE')">
+<td class="py-3.5 px-4" onclick="event.stopPropagation()">
+<input class="row-selector rounded text-primary focus:ring-primary h-4 w-4 bg-surface" type="checkbox">
+</td>
+<td class="py-3.5 px-4 min-w-[240px]">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-md object-cover bg-surface-low flex-shrink-0" data-alt="Dell XPS Copilot laptop keyboard and narrow bezel screen resting gracefully on university study cubicle with ceramic espresso mug" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgOoYIkWLjTw9MPZenR7aYdCjAb6HG2oReei2Sxi4rSlGYFTvJtuflBR4VZbQJufjBoBIikzTpH_hfSPeFdzSYkUhyJ8QIquduzQ4XKJJfF71JvqXl_n8mxwEfrldB1ak5dKh4kO8HsGN-WIacwUwDmV9uxUXKf1Eq7BlGcXF93Clpc2Bwbwme_o1Xnsz_fp0Gt_ibTPcCVZeQlpXDjd7I5-D2WglGUKhp46wuSVyatYoELBxv9-ACLg">
+<div class="flex flex-col">
+<span class="font-title-md text-title-md font-semibold text-on-surface group-hover:text-primary transition-colors">Dell XPS 13 Copilot+ PC</span>
+<span class="font-data-mono text-[11px] text-on-surface-variant">SKU: XPS9340-X1E • Laptops</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Sophia R.</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">s.rodriguez@berkeley.edu</span>
+<span class="inline-block mt-0.5 px-1.5 py-0.2 rounded bg-surface-container-low text-primary font-data-mono text-[10px] w-fit">UC Berkeley EECS</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-blue-700"></span>
+<span class="font-label-md text-label-md font-medium text-on-surface">Best Buy Student</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-data-mono text-title-md font-bold text-on-surface">$899.99</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-data-mono text-body-md text-on-surface font-medium">$850.00</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="px-2 py-0.5 rounded-full text-[11px] font-data-mono font-medium bg-surface-container-high text-on-surface-variant inline-flex items-center gap-1">
+                $49.99 away
+              </span>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-data-mono text-[12px] font-semibold text-emerald-800 bg-emerald-100 px-1.5 py-0.5 rounded">-9.9%</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="px-2.5 py-1 rounded-full text-[11px] font-label-sm uppercase tracking-wide bg-primary-fixed text-primary font-bold inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">radar</span> Active
+              </span>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex flex-col text-[11px] font-data-mono text-on-surface-variant">
+<span class="">Created: Nov 10, 2024</span>
+<span class="text-on-surface-variant">Checked: 24 mins ago</span>
+</div>
+</td>
+<td class="py-3.5 px-4 text-right" onclick="event.stopPropagation()">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded hover:bg-surface-container-highest text-on-surface-variant hover:text-primary transition-colors" onclick="openModal('Dell XPS 13 Copilot+ PC')" title="View Tracker Details">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-highest text-on-surface-variant hover:text-amber-800 transition-colors" onclick="toggleTrackerStatus(this)" title="Pause Tracker">
+<span class="material-symbols-outlined text-[18px]">pause</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-highest text-on-surface-variant hover:text-error transition-colors" onclick="deleteRow(this)" title="Delete Tracker">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-high/60 transition-colors group cursor-pointer" data-category="Tablets" data-id="104" data-status="ACTIVE" data-store="B&amp;H Photo EDU" onclick="inspectRow(event, 'iPad Air 11-inch M2', 'Amina K.', 'MIT', 'B&amp;H Photo EDU', 549.00, 520.00, 29.00, 'ACTIVE')">
+<td class="py-3.5 px-4" onclick="event.stopPropagation()">
+<input class="row-selector rounded text-primary focus:ring-primary h-4 w-4 bg-surface" type="checkbox">
+</td>
+<td class="py-3.5 px-4 min-w-[240px]">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-md object-cover bg-surface-low flex-shrink-0" data-alt="Apple iPad Air 11 tablet in purple pastel finish sitting propped on magnetic case next to stylus on wood table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDssN8lahWA9OBdREHZaZTVH7bENs2sP_K14Q1ekK39SIBPQ9Ip6vPSECGB-R0mFoj-byC3j8QpqUVIZQ6DsKwPCwbDF-EvNnueKNQZ3x6K4mB0XTvisO3SOMy1npe4X7IbvwYVcLgI7p2X2JR0VlLHJEfW0u12c8fZsRYDoxAECVn9-n9gY9_S7evUKefiAE3rjmk9g9VlSDe3AD6ugOjQ0JNO7i6wji9RR0qKf-cm-2rtKzA3IIZ-8g">
+<div class="flex flex-col">
+<span class="font-title-md text-title-md font-semibold text-on-surface group-hover:text-primary transition-colors">iPad Air 11-inch M2</span>
+<span class="font-data-mono text-[11px] text-on-surface-variant">SKU: IPAD-AIR-M2-128 • Tablets</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Amina K.</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">amina.k@mit.edu</span>
+<span class="inline-block mt-0.5 px-1.5 py-0.2 rounded bg-surface-container-low text-primary font-data-mono text-[10px] w-fit">MIT Media Lab</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-emerald-700"></span>
+<span class="font-label-md text-label-md font-medium text-on-surface">B&amp;H Photo EDU</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-data-mono text-title-md font-bold text-on-surface">$549.00</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-data-mono text-body-md text-on-surface font-medium">$520.00</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="px-2 py-0.5 rounded-full text-[11px] font-data-mono font-medium bg-surface-container-high text-on-surface-variant inline-flex items-center gap-1">
+                $29.00 away
+              </span>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-data-mono text-[12px] font-semibold text-emerald-800 bg-emerald-100 px-1.5 py-0.5 rounded">-8.3%</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="px-2.5 py-1 rounded-full text-[11px] font-label-sm uppercase tracking-wide bg-primary-fixed text-primary font-bold inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">radar</span> Active
+              </span>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex flex-col text-[11px] font-data-mono text-on-surface-variant">
+<span class="">Created: Oct 28, 2024</span>
+<span class="text-on-surface-variant">Checked: 32 mins ago</span>
+</div>
+</td>
+<td class="py-3.5 px-4 text-right" onclick="event.stopPropagation()">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded hover:bg-surface-container-highest text-on-surface-variant hover:text-primary transition-colors" onclick="openModal('iPad Air 11-inch M2')" title="View Tracker Details">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-highest text-on-surface-variant hover:text-amber-800 transition-colors" onclick="toggleTrackerStatus(this)" title="Pause Tracker">
+<span class="material-symbols-outlined text-[18px]">pause</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-highest text-on-surface-variant hover:text-error transition-colors" onclick="deleteRow(this)" title="Delete Tracker">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5: Inactive Item -->
+<tr class="hover:bg-surface-container-high/60 transition-colors group cursor-pointer opacity-75" data-category="Gear" data-id="105" data-status="INACTIVE" data-store="Amazon EDU" onclick="inspectRow(event, 'Logitech MX Master 3S Mouse', 'Ethan P.', 'UT Austin', 'Amazon EDU', 99.99, 79.00, 20.99, 'INACTIVE')">
+<td class="py-3.5 px-4" onclick="event.stopPropagation()">
+<input class="row-selector rounded text-primary focus:ring-primary h-4 w-4 bg-surface" type="checkbox">
+</td>
+<td class="py-3.5 px-4 min-w-[240px]">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-md object-cover bg-surface-low flex-shrink-0" data-alt="Ergonomic graphite wireless office mouse resting on a clean leather desk pad with coffee cup in warm natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5yhLw8mBldtvS_EY0UXrLpmI8_qVasotW6o-6JhqxYpCwTzzpGFspvp77I9h7SeUy1-ZIY3FOJWAMocizTEiG0e0gg4uPI1HpLx_5XZTpJ6pKw_t4GGQA2jNnY5jHPDVGdSmYqmxZL9I7OKLlEudnuyD8W3AsTKwijpzAi6kTYSXTx8V0Be1vnB9ASOoivmWw9lIKEOSNllBOyvnY_e_x3Kp4vBnoHaEZWLF8GN3Wcfvxa78mdC6OkA">
+<div class="flex flex-col">
+<span class="font-title-md text-title-md font-semibold text-on-surface group-hover:text-primary transition-colors">Logitech MX Master 3S Mouse</span>
+<span class="font-data-mono text-[11px] text-on-surface-variant">SKU: LOGI-MXM3S-GR • Gear</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Ethan P.</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">ethan.p@utexas.edu</span>
+<span class="inline-block mt-0.5 px-1.5 py-0.2 rounded bg-surface-container-low text-primary font-data-mono text-[10px] w-fit">UT Austin McCombs</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-amber-700"></span>
+<span class="font-label-md text-label-md font-medium text-on-surface">Amazon EDU</span>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-data-mono text-title-md font-bold text-on-surface">$99.99</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-data-mono text-body-md text-on-surface font-medium">$79.00</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="px-2 py-0.5 rounded-full text-[11px] font-data-mono font-medium bg-surface-dim text-on-surface-variant inline-flex items-center gap-1">
+                $20.99 away
+              </span>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-data-mono text-[12px] font-semibold text-on-surface-variant bg-surface-dim px-1.5 py-0.5 rounded">0.0%</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="px-2.5 py-1 rounded-full text-[11px] font-label-sm uppercase tracking-wide bg-surface-high text-on-surface-variant font-bold inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">pause</span> Paused
+              </span>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex flex-col text-[11px] font-data-mono text-on-surface-variant">
+<span class="">Created: Sep 15, 2024</span>
+<span class="text-on-surface-variant">Paused 3 days ago</span>
+</div>
+</td>
+<td class="py-3.5 px-4 text-right" onclick="event.stopPropagation()">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded hover:bg-surface-container-highest text-on-surface-variant hover:text-primary transition-colors" onclick="openModal('Logitech MX Master 3S Mouse')" title="View Tracker Details">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-highest text-on-surface-variant hover:text-primary transition-colors" onclick="toggleTrackerStatus(this)" title="Resume Tracker">
+<span class="material-symbols-outlined text-[18px]">play_arrow</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-highest text-on-surface-variant hover:text-error transition-colors" onclick="deleteRow(this)" title="Delete Tracker">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Empty State Fallback (Hidden dynamically unless 0 rows match) -->
+<div class="hidden py-16 px-space-md text-center flex flex-col items-center justify-center" id="table-empty-state">
+<div class="w-14 h-14 rounded-full bg-surface-high flex items-center justify-center text-outline mb-3">
+<span class="material-symbols-outlined text-[28px]">search_off</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface">No price trackers available</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm mt-1">
+        No active trackers match your criteria. Try adjusting the search query, retail store filter, or academic category.
+      </p>
+<button class="mt-4 px-4 h-9 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold" onclick="resetFilters()">
+        Reset All Filters
+      </button>
+</div>
+<!-- Table Pagination & Bulk Action Strip -->
+<div class="px-space-md py-3 bg-surface-container-high/60 flex flex-col sm:flex-row items-center justify-between gap-3 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center gap-3">
+<span class="font-label-md text-label-md text-primary font-semibold hidden" id="selected-counter">0 items selected</span>
+<span class="">Showing <strong class="text-on-surface font-semibold">1-5</strong> of <strong class="text-on-surface font-semibold">3,842</strong> trackers</span>
+</div>
+<div class="flex items-center gap-1">
+<button class="px-2.5 py-1 rounded bg-surface text-on-surface-variant hover:text-on-surface hover:bg-surface-container-lowest disabled:opacity-40 transition-colors" disabled="">
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+</button>
+<button class="px-3 py-1 rounded bg-primary text-on-primary font-semibold font-data-mono text-[12px]">1</button>
+<button class="px-3 py-1 rounded hover:bg-surface text-on-surface font-data-mono text-[12px]">2</button>
+<button class="px-3 py-1 rounded hover:bg-surface text-on-surface font-data-mono text-[12px]">3</button>
+<span class="px-1 text-outline">...</span>
+<button class="px-3 py-1 rounded hover:bg-surface text-on-surface font-data-mono text-[12px]">769</button>
+<button class="px-2.5 py-1 rounded bg-surface text-on-surface-variant hover:text-on-surface hover:bg-surface-container-lowest transition-colors">
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Tracker Details Modal (Previewed prominently or docked inspector card) -->
+<div class="fixed inset-0 z-50 hidden bg-[#1e1b18]/40 backdrop-blur-sm flex items-center justify-center p-4" id="tracker-modal">
+<div class="bg-surface-container-high rounded-xl max-w-2xl w-full shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+<!-- Modal Header -->
+<div class="p-space-lg bg-surface-container flex items-start justify-between">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded text-[11px] font-label-sm uppercase tracking-wide bg-primary-fixed text-primary font-bold">Tracker Inspector</span>
+<span class="font-data-mono text-[11px] text-on-surface-variant">ID: TRK-8829-AMZ</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface" id="modal-title">Sony WH-1000XM5 Noise Canceling Headphones</h2>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<span class="">Student: <strong class="text-on-surface font-medium" id="modal-student">Marcus V. (Stanford University)</strong></span>
+<span class="">•</span>
+<a class="text-primary hover:underline inline-flex items-center gap-0.5" href="https://amazon.com" target="_blank">
+              Amazon EDU Affiliate <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</a>
+</div>
+</div>
+<button class="p-1.5 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface-variant transition-colors" onclick="closeModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Modal Body (Scrollable) -->
+<div class="p-space-lg overflow-y-auto space-y-space-lg">
+<!-- Price Stats Quadrant -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+<div class="bg-surface-container p-3 rounded-lg">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">Current Price</span>
+<div class="font-headline-sm text-headline-sm font-bold text-primary" id="modal-current-price">$328.00</div>
+</div>
+<div class="bg-surface-container p-3 rounded-lg">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">Student Target</span>
+<div class="font-headline-sm text-headline-sm font-bold text-on-surface" id="modal-target-price">$340.00</div>
+</div>
+<div class="bg-surface-container p-3 rounded-lg">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">Target Delta</span>
+<div class="font-headline-sm text-headline-sm font-bold text-emerald-800" id="modal-delta-price">-$12.00 Met</div>
+</div>
+<div class="bg-surface-container p-3 rounded-lg">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">30D Low / High</span>
+<div class="font-data-mono text-[13px] font-bold text-on-surface mt-1">$328 / $399</div>
+</div>
+</div>
+<!-- Price History SVG Sparkline / Trend Chart -->
+<div class="bg-surface-container-low p-space-md rounded-xl space-y-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">show_chart</span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">30-Day Historical Fluctuations</span>
+</div>
+<span class="font-data-mono text-[11px] text-on-surface-variant">Crawled 4x Daily • Retail Engine</span>
+</div>
+<!-- Inline SVG Chart (< 2KB) -->
+<div class="w-full h-36 relative mt-2">
+<svg class="w-full h-full" preserveAspectRatio="none" viewBox="0 0 500 120">
+<defs>
+<linearGradient id="priceGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#523826" stop-opacity="0.25"></stop>
+<stop offset="100%" stop-color="#523826" stop-opacity="0.0"></stop>
+</linearGradient>
+</defs>
+<!-- Horizontal reference guides -->
+<line opacity="0.5" stroke="#d3c4bb" stroke-dasharray="3 3" x1="0" x2="500" y1="20" y2="20"></line>
+<line opacity="0.5" stroke="#d3c4bb" stroke-dasharray="3 3" x1="0" x2="500" y1="65" y2="65"></line>
+<line opacity="0.5" stroke="#d3c4bb" stroke-dasharray="3 3" x1="0" x2="500" y1="105" y2="105"></line>
+<!-- Student Target Threshold horizontal guide -->
+<line stroke="#ba1a1a" stroke-dasharray="4 2" stroke-width="1.2" x1="0" x2="500" y1="85" y2="85"></line>
+<text fill="#ba1a1a" font-family="JetBrains Mono" font-size="9" font-weight="bold" x="4" y="81">Target Line: $340.00</text>
+<!-- Filled curve area -->
+<path d="M 0 25 L 80 25 L 140 45 L 220 55 L 300 75 L 390 75 L 450 108 L 500 108 L 500 120 L 0 120 Z" fill="url(#priceGradient)"></path>
+<!-- Main price line -->
+<path d="M 0 25 L 80 25 L 140 45 L 220 55 L 300 75 L 390 75 L 450 108 L 500 108" fill="none" stroke="#523826" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+<!-- Data Point nodes -->
+<circle cx="0" cy="25" fill="#523826" r="3.5"></circle>
+<circle cx="80" cy="25" fill="#523826" r="3.5"></circle>
+<circle cx="140" cy="45" fill="#523826" r="3.5"></circle>
+<circle cx="220" cy="55" fill="#523826" r="3.5"></circle>
+<circle cx="300" cy="75" fill="#523826" r="3.5"></circle>
+<circle cx="390" cy="75" fill="#523826" r="3.5"></circle>
+<circle cx="450" cy="108" fill="#392312" r="4.5" stroke="#fff8f5" stroke-width="1.5"></circle>
+<circle cx="500" cy="108" fill="#392312" r="4.5" stroke="#fff8f5" stroke-width="1.5"></circle>
+</svg>
+</div>
+<div class="flex justify-between font-data-mono text-[10px] text-on-surface-variant pt-1">
+<span class="">Oct 14 ($399)</span>
+<span class="">Oct 22 ($379)</span>
+<span class="">Nov 02 ($369)</span>
+<span class="">Nov 08 ($348)</span>
+<span class="text-primary font-bold">Today: $328.00 (Low)</span>
+</div>
+</div>
+<!-- Notification Audit Log -->
+<div class="space-y-2">
+<div class="flex items-center justify-between">
+<h4 class="font-label-md text-label-md font-semibold text-on-surface">Notification &amp; Dispatch Audit Log</h4>
+<span class="font-data-mono text-[10px] text-emerald-800 font-semibold bg-emerald-100 px-2 py-0.5 rounded">All Delivered</span>
+</div>
+<div class="bg-surface-container p-3 rounded-lg space-y-2 text-body-sm font-body-sm">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[16px] mt-0.5">check_circle</span>
+<div class="flex-1">
+<span class="text-on-surface font-medium">Email Alert Dispatched:</span>
+<span class="text-on-surface-variant">Sent to m.vance@stanford.edu at 09:45:12 EST (Payload #SS-9921)</span>
+</div>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[16px] mt-0.5">devices</span>
+<div class="flex-1">
+<span class="text-on-surface font-medium">iOS Push Notification:</span>
+<span class="text-on-surface-variant">Delivered to APNS device token token_x8829... status: 200 OK</span>
+</div>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[16px] mt-0.5">bolt</span>
+<div class="flex-1">
+<span class="text-on-surface font-medium">Auto-Affiliate Link Tagging:</span>
+<span class="text-on-surface-variant">Affiliate campaign tag <code class="font-data-mono text-[11px] bg-surface px-1 py-0.5 rounded text-primary">scholar-edu-20</code> injected</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal Footer Controls -->
+<div class="p-space-md bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-2">
+<button class="h-9 px-3 rounded-lg bg-surface hover:bg-surface-container-low text-primary font-label-md text-label-md font-semibold flex items-center gap-1.5 transition-colors" onclick="triggerManualCheck()">
+<span class="material-symbols-outlined text-[16px]">sync</span>
+            Trigger Manual Price Check
+          </button>
+<button class="h-9 px-3 rounded-lg bg-surface hover:bg-surface-container-low text-amber-800 font-label-md text-label-md font-semibold flex items-center gap-1.5 transition-colors" onclick="deactivateFromModal()">
+<span class="material-symbols-outlined text-[16px]">pause_circle</span>
+            Deactivate Tracker
+          </button>
+</div>
+<button class="h-9 px-4 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-semibold transition-colors" onclick="closeModal()">
+          Close
+        </button>
+</div>
+</div>
+</div>
+<!-- Interactive JavaScript Logic -->
+<script>
+    function showToast(msg) {
+      const toast = document.getElementById('toast-banner');
+      const text = document.getElementById('toast-message');
+      if (toast && text) {
+        text.textContent = msg;
+        toast.classList.remove('hidden');
+        setTimeout(() => toast.classList.add('hidden'), 4500);
+      }
+    }
+
+    function triggerScraperJob() {
+      const loader = document.getElementById('table-loading-bar');
+      if (loader) loader.classList.remove('hidden');
+      showToast('Automated retail scraper job triggered across all 4 store engines...');
+      setTimeout(() => {
+        if (loader) loader.classList.add('hidden');
+        showToast('Scraper job completed: 4 retail targets verified, 0 network timeouts.');
+      }, 1600);
+    }
+
+    function exportCSV() {
+      showToast('Exporting 3,842 Price Trackers to CSV (UTF-8 formatted)...');
+    }
+
+    function toggleSelectAll(master) {
+      const checkboxes = document.querySelectorAll('.row-selector');
+      checkboxes.forEach(cb => cb.checked = master.checked);
+      updateSelectedCounter();
+    }
+
+    function updateSelectedCounter() {
+      const checked = document.querySelectorAll('.row-selector:checked').length;
+      const counter = document.getElementById('selected-counter');
+      if (counter) {
+        if (checked > 0) {
+          counter.textContent = `${checked} item${checked > 1 ? 's' : ''} selected`;
+          counter.classList.remove('hidden');
+        } else {
+          counter.classList.add('hidden');
+        }
+      }
+    }
+
+    document.querySelectorAll('.row-selector').forEach(cb => {
+      cb.addEventListener('change', updateSelectedCounter);
+    });
+
+    function applyFilters() {
+      const searchVal = document.getElementById('filter-search').value.toLowerCase();
+      const statusVal = document.getElementById('filter-status').value;
+      const storeVal = document.getElementById('filter-store').value;
+      const catVal = document.getElementById('filter-category').value;
+
+      const rows = document.querySelectorAll('#table-rows tr');
+      let visibleCount = 0;
+
+      rows.forEach(row => {
+        const text = row.innerText.toLowerCase();
+        const rowStatus = row.getAttribute('data-status');
+        const rowStore = row.getAttribute('data-store');
+        const rowCategory = row.getAttribute('data-category');
+
+        const matchSearch = searchVal === '' || text.includes(searchVal);
+        const matchStatus = statusVal === 'ALL' || rowStatus === statusVal;
+        const matchStore = storeVal === 'ALL' || rowStore === storeVal;
+        const matchCategory = catVal === 'ALL' || rowCategory === catVal;
+
+        if (matchSearch && matchStatus && matchStore && matchCategory) {
+          row.style.display = '';
+          visibleCount++;
+        } else {
+          row.style.display = 'none';
+        }
+      });
+
+      const emptyState = document.getElementById('table-empty-state');
+      if (emptyState) {
+        if (visibleCount === 0) {
+          emptyState.classList.remove('hidden');
+        } else {
+          emptyState.classList.add('hidden');
+        }
+      }
+    }
+
+    function resetFilters() {
+      document.getElementById('filter-search').value = '';
+      document.getElementById('filter-status').value = 'ALL';
+      document.getElementById('filter-store').value = 'ALL';
+      document.getElementById('filter-category').value = 'ALL';
+      applyFilters();
+    }
+
+    function openModal(title) {
+      const modal = document.getElementById('tracker-modal');
+      const titleEl = document.getElementById('modal-title');
+      if (title && titleEl) {
+        titleEl.textContent = title;
+      }
+      if (modal) modal.classList.remove('hidden');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('tracker-modal');
+      if (modal) modal.classList.add('hidden');
+    }
+
+    function inspectRow(e, title, studentName, school, store, current, target, diff, status) {
+      const modal = document.getElementById('tracker-modal');
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-student').textContent = `${studentName} (${school})`;
+      document.getElementById('modal-current-price').textContent = `$${current.toFixed(2)}`;
+      document.getElementById('modal-target-price').textContent = `$${target.toFixed(2)}`;
+      
+      const deltaEl = document.getElementById('modal-delta-price');
+      if (diff <= 0) {
+        deltaEl.textContent = `-$${Math.abs(diff).toFixed(2)} Met`;
+        deltaEl.className = 'font-headline-sm text-headline-sm font-bold text-emerald-800';
+      } else {
+        deltaEl.textContent = `$${diff.toFixed(2)} Away`;
+        deltaEl.className = 'font-headline-sm text-headline-sm font-bold text-on-surface-variant';
+      }
+
+      if (modal) modal.classList.remove('hidden');
+    }
+
+    function triggerManualCheck() {
+      showToast('Crawling latest retail SKU price snapshot in real-time...');
+      setTimeout(() => {
+        showToast('Check finished: Price confirmed at $328.00 (In-Stock).');
+      }, 1000);
+    }
+
+    function deactivateFromModal() {
+      showToast('Tracker status updated to Paused.');
+      closeModal();
+    }
+
+    function toggleTrackerStatus(btn) {
+      const row = btn.closest('tr');
+      const isPaused = row.classList.contains('opacity-75');
+      if (isPaused) {
+        row.classList.remove('opacity-75');
+        row.setAttribute('data-status', 'ACTIVE');
+        btn.querySelector('span').textContent = 'pause';
+        showToast('Tracker resumed.');
+      } else {
+        row.classList.add('opacity-75');
+        row.setAttribute('data-status', 'INACTIVE');
+        btn.querySelector('span').textContent = 'play_arrow';
+        showToast('Tracker paused.');
+      }
+    }
+
+    function deleteRow(btn) {
+      const row = btn.closest('tr');
+      if (confirm('Delete this student price tracker permanently?')) {
+        row.remove();
+        showToast('Price tracker deleted.');
+      }
+    }
+  </script>
+</div></main></div>
+
+</body></html>

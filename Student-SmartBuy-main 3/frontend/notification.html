@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-container-lowest":"#ffffff","on-primary-fixed-variant":"#5b412e","surface-variant":"#e9e1dc","secondary-fixed":"#e4e2df","on-primary-container":"#e9c2a9","on-secondary-container":"#636360","error-container":"#ffdad6","primary-fixed-dim":"#e5bfa6","on-background":"#1e1b18","on-surface-variant":"#4f453e","surface-container":"#f5ece7","surface-bright":"#fff8f5","inverse-surface":"#34302c","on-error":"#ffffff","surface-container-highest":"#e9e1dc","outline":"#81756d","surface-container-high":"#efe6e2","primary-fixed":"#ffdcc5","primary-container":"#6b4f3b","primary":"#523826","error":"#ba1a1a","on-primary-fixed":"#2b1707","surface":"#fff8f5","secondary-fixed-dim":"#c8c6c4","outline-variant":"#d3c4bb","inverse-on-surface":"#f8efea","on-error-container":"#93000a","background":"#fff8f5","on-secondary-fixed":"#1b1c1a","on-tertiary-container":"#ddc7a9","on-secondary":"#ffffff","tertiary":"#4a3c26","surface-dim":"#e1d8d4","on-primary":"#ffffff","surface-container-low":"#fbf2ed","tertiary-fixed-dim":"#d9c4a5","surface-tint":"#755844","inverse-primary":"#e5bfa6","on-tertiary-fixed-variant":"#53452e","secondary-container":"#e1dfdc","on-tertiary-fixed":"#251a07","tertiary-fixed":"#f6dfc0","tertiary-container":"#62533b","on-tertiary":"#ffffff","secondary":"#5e5e5c","on-surface":"#1e1b18","on-secondary-fixed-variant":"#474745"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"unit":"8px","margin-mobile":"20px","margin-desktop":"64px","container-max":"1200px","gutter":"24px"},"fontFamily":{"body-md":["Inter"],"display-lg":["Poppins"],"label-sm":["Inter"],"headline-md":["Poppins"],"body-lg":["Inter"],"display-lg-mobile":["Poppins"]},"fontSize":{"body-md":["16px",{"lineHeight":"1.5","fontWeight":"400"}],"display-lg":["48px",{"lineHeight":"1.1","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["13px",{"lineHeight":"1","letterSpacing":"0.05em","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"1.3","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"1.6","fontWeight":"400"}],"display-lg-mobile":["32px",{"lineHeight":"1.2","letterSpacing":"-0.01em","fontWeight":"700"}]}}}}</script><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Poppins:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-on-background"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col py-8 shadow-[4px_0_20px_rgba(107,79,59,0.02)]"><div class="px-8 mb-12 flex items-center gap-3"><div class="w-8 h-8 bg-primary flex items-center justify-center rounded-lg"><span class="material-symbols-outlined text-on-primary text-[18px]">shopping_bag</span></div><span class="font-headline-md text-[20px] text-primary tracking-tight">SmartBuy</span></div><nav class="flex-1 px-4 space-y-2" data-active-classes="bg-primary-container text-on-primary-container font-bold"><a class="flex items-center px-4 py-3 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="overview" href="#"><span class="material-symbols-outlined mr-4">grid_view</span>Dashboard</a><a class="flex items-center px-4 py-3 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="wishlist" href="#"><span class="material-symbols-outlined mr-4">favorite</span>Wishlist</a><a class="flex items-center px-4 py-3 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="history" href="#"><span class="material-symbols-outlined mr-4">history</span>Search History</a></nav><div class="px-4 mt-auto"><div class="p-4 bg-surface rounded-2xl border border-outline-variant/20"><p class="text-label-sm text-on-surface-variant mb-2">Student Status</p><div class="flex items-center gap-2 text-primary font-bold"><span class="material-symbols-outlined text-[18px]">verified</span>Verified</div></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-20 bg-surface/80 backdrop-blur-xl z-40 flex items-center px-8 justify-between"><div class="flex-1 max-w-lg"><div class="relative"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span><input class="w-full bg-surface-container-lowest py-2 pl-10 pr-4 rounded-xl border border-outline-variant/30 text-body-md outline-none focus:border-primary" placeholder="Find something..." type="text"/></div></div><div class="flex items-center gap-6 ml-8"><button class="text-on-surface-variant hover:text-primary transition-colors text-primary"><span class="material-symbols-outlined">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><button class="text-on-surface-variant hover:text-error transition-colors"><span class="material-symbols-outlined">logout</span></button></div></header><main class="relative pt-20 min-h-screen bg-background"><div class="flex flex-col w-full">
+<!-- Header Section -->
+<div class="px-margin-desktop py-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="max-w-2xl">
+<div class="flex items-center gap-3 mb-2">
+<span class="text-primary font-label-sm tracking-widest uppercase">Inbox</span>
+<div class="h-px w-12 bg-outline-variant/30"></div>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-background mb-4">Notifications <span class="text-[40px]">🔔</span></h1>
+<p class="font-body-lg text-on-surface-variant max-w-xl">Stay updated with your latest discounts, price alerts, and account activities in your curated workspace.</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="group flex items-center gap-2 px-6 py-3 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all duration-300 shadow-sm">
+<span class="material-symbols-outlined text-[20px] group-active:scale-90 transition-transform">done_all</span>
+<span class="font-label-sm">Mark All as Read</span>
+</button>
+<button class="group flex items-center gap-2 px-6 py-3 rounded-full bg-surface-container-lowest text-error border border-error/10 hover:bg-error hover:text-on-error transition-all duration-300 shadow-sm">
+<span class="material-symbols-outlined text-[20px] group-active:scale-90 transition-transform">delete_sweep</span>
+<span class="font-label-sm">Clear All</span>
+</button>
+</div>
+</div>
+<!-- Main Content Area -->
+<div class="px-margin-desktop pb-24 grid grid-cols-12 gap-gutter">
+<!-- Filter Sidebar/Tabs -->
+<div class="col-span-12 lg:col-span-3">
+<div class="sticky top-24 space-y-1">
+<button class="filter-tab w-full flex items-center justify-between px-6 py-4 rounded-2xl bg-primary text-on-primary font-bold transition-all duration-200 shadow-md" data-filter="all">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[20px]">apps</span>
+<span class="font-body-md">All</span>
+</div>
+<span class="text-label-sm bg-on-primary/20 px-2 py-0.5 rounded-full">12</span>
+</button>
+<button class="filter-tab w-full flex items-center justify-between px-6 py-4 rounded-2xl text-on-surface-variant hover:bg-surface-container transition-all duration-200" data-filter="price">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[20px]">trending_down</span>
+<span class="font-body-md">Price Alerts</span>
+</div>
+<span class="text-label-sm opacity-50">4</span>
+</button>
+<button class="filter-tab w-full flex items-center justify-between px-6 py-4 rounded-2xl text-on-surface-variant hover:bg-surface-container transition-all duration-200" data-filter="student">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[20px]">school</span>
+<span class="font-body-md">Student Discounts</span>
+</div>
+<span class="text-label-sm opacity-50">3</span>
+</button>
+<button class="filter-tab w-full flex items-center justify-between px-6 py-4 rounded-2xl text-on-surface-variant hover:bg-surface-container transition-all duration-200" data-filter="wishlist">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+<span class="font-body-md">Wishlist Updates</span>
+</div>
+<span class="text-label-sm opacity-50">2</span>
+</button>
+<button class="filter-tab w-full flex items-center justify-between px-6 py-4 rounded-2xl text-on-surface-variant hover:bg-surface-container transition-all duration-200" data-filter="account">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[20px]">shield_person</span>
+<span class="font-body-md">Account</span>
+</div>
+<span class="text-label-sm opacity-50">3</span>
+</button>
+</div>
+</div>
+<!-- Notifications List -->
+<div class="col-span-12 lg:col-span-9 space-y-4">
+<!-- Card 1: Price Drop -->
+<div class="notification-card group relative overflow-hidden bg-surface-container-lowest p-6 rounded-[24px] shadow-sm hover:shadow-xl transition-all duration-500 border border-outline-variant/10">
+<div class="flex gap-6">
+<div class="relative flex-shrink-0">
+<div class="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px]">shopping_cart</span>
+</div>
+<div class="absolute -top-1 -right-1 w-4 h-4 bg-primary rounded-full border-2 border-surface-container-lowest"></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-headline-md text-[18px] text-on-surface truncate">Price Drop Alert</h3>
+<span class="text-label-sm text-on-surface-variant bg-surface-container px-3 py-1 rounded-full">Today, 2:00 PM</span>
+</div>
+<p class="text-body-md text-on-surface-variant mb-4">
+                            Great news! The <span class="font-bold text-primary">ASUS Vivobook</span> you were watching has dropped to <span class="text-primary font-bold">₹64,999</span>. That's a 15% saving from last week.
+                        </p>
+<div class="flex items-center gap-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="px-4 py-2 rounded-xl bg-primary text-on-primary font-label-sm hover:scale-105 transition-transform">Buy Now</button>
+<button class="px-4 py-2 rounded-xl bg-surface-container-high text-on-surface-variant font-label-sm hover:bg-outline-variant/20 transition-colors">Mark as Read</button>
+<button class="p-2 rounded-xl text-error hover:bg-error/10 transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2: Student Discount -->
+<div class="notification-card group relative overflow-hidden bg-surface-container-lowest p-6 rounded-[24px] shadow-sm hover:shadow-xl transition-all duration-500 border border-outline-variant/10">
+<div class="flex gap-6">
+<div class="flex-shrink-0">
+<div class="w-14 h-14 rounded-2xl bg-tertiary/10 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[28px]">workspace_premium</span>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-headline-md text-[18px] text-on-surface truncate">New Student Discount</h3>
+<span class="text-label-sm text-on-surface-variant bg-surface-container px-3 py-1 rounded-full">Yesterday</span>
+</div>
+<p class="text-body-md text-on-surface-variant mb-4">
+                            Unlock your potential. <span class="font-bold">Adobe Creative Cloud</span> now offers a massive <span class="text-tertiary font-bold">65% student discount</span> for verified SmartBuy users.
+                        </p>
+<div class="flex items-center gap-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="px-4 py-2 rounded-xl bg-tertiary text-on-primary font-label-sm hover:scale-105 transition-transform">Claim Offer</button>
+<button class="px-4 py-2 rounded-xl bg-surface-container-high text-on-surface-variant font-label-sm hover:bg-outline-variant/20 transition-colors">Mark as Read</button>
+<button class="p-2 rounded-xl text-error hover:bg-error/10 transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3: Wishlist -->
+<div class="notification-card group relative overflow-hidden bg-surface-container-lowest p-6 rounded-[24px] shadow-sm hover:shadow-xl transition-all duration-500 border border-outline-variant/10">
+<div class="flex gap-6">
+<div class="flex-shrink-0">
+<div class="w-14 h-14 rounded-2xl bg-primary-fixed/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-headline-md text-[18px] text-on-surface truncate">Wishlist Update</h3>
+<span class="text-label-sm text-on-surface-variant bg-surface-container px-3 py-1 rounded-full">2 days ago</span>
+</div>
+<p class="text-body-md text-on-surface-variant mb-4">
+                            The item you've been waiting for, <span class="font-bold">Lenovo IdeaPad Slim 5</span>, is finally <span class="text-primary font-bold">back in stock</span>. Limited quantities available.
+                        </p>
+<div class="flex items-center gap-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="px-4 py-2 rounded-xl bg-primary text-on-primary font-label-sm hover:scale-105 transition-transform">View Item</button>
+<button class="px-4 py-2 rounded-xl bg-surface-container-high text-on-surface-variant font-label-sm hover:bg-outline-variant/20 transition-colors">Mark as Read</button>
+<button class="p-2 rounded-xl text-error hover:bg-error/10 transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 4: Account Activity -->
+<div class="notification-card group relative overflow-hidden bg-surface-container-lowest p-6 rounded-[24px] shadow-sm hover:shadow-xl transition-all duration-500 border border-outline-variant/10">
+<div class="flex gap-6">
+<div class="flex-shrink-0">
+<div class="w-14 h-14 rounded-2xl bg-secondary-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[28px]">verified_user</span>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-headline-md text-[18px] text-on-surface truncate">Account Activity</h3>
+<span class="text-label-sm text-on-surface-variant bg-surface-container px-3 py-1 rounded-full">Oct 24</span>
+</div>
+<p class="text-body-md text-on-surface-variant mb-4">
+                            Your <span class="font-bold">student verification</span> has been successfully approved! You now have access to premium-only educational discounts.
+                        </p>
+<div class="flex items-center gap-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="px-4 py-2 rounded-xl bg-secondary text-on-secondary font-label-sm hover:scale-105 transition-transform">Explore Benefits</button>
+<button class="px-4 py-2 rounded-xl bg-surface-container-high text-on-surface-variant font-label-sm hover:bg-outline-variant/20 transition-colors">Mark as Read</button>
+<button class="p-2 rounded-xl text-error hover:bg-error/10 transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Decorative Visual for empty states / background -->
+<div class="mt-12 p-12 flex flex-col items-center justify-center text-center opacity-40">
+<div class="w-24 h-24 mb-6 relative">
+<div class="absolute inset-0 bg-primary/5 rounded-full animate-ping"></div>
+<div class="relative w-full h-full bg-surface-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-[48px] text-primary">notifications_paused</span>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant italic">That's all for now. We'll alert you when something exciting happens.</p>
+</div>
+</div>
+</div>
+</div>
+<script>
+    // Simple filter interaction logic
+    document.querySelectorAll('.filter-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+            // Reset all tabs
+            document.querySelectorAll('.filter-tab').forEach(t => {
+                t.classList.remove('bg-primary', 'text-on-primary', 'font-bold', 'shadow-md');
+                t.classList.add('text-on-surface-variant');
+            });
+            
+            // Activate selected tab
+            tab.classList.remove('text-on-surface-variant');
+            tab.classList.add('bg-primary', 'text-on-primary', 'font-bold', 'shadow-md');
+            
+            // Add a subtle click animation
+            tab.style.transform = 'scale(0.98)';
+            setTimeout(() => { tab.style.transform = 'scale(1)'; }, 100);
+        });
+    });
+
+    // Remove notification animation
+    document.querySelectorAll('.notification-card .text-error').forEach(btn => {
+        btn.addEventListener('click', function() {
+            const card = this.closest('.notification-card');
+            card.style.opacity = '0';
+            card.style.transform = 'translateX(20px)';
+            setTimeout(() => {
+                card.style.display = 'none';
+            }, 500);
+        });
+    });
+</script></main></div>
+</body></html>
